@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/be3c74fa-e14f-4ca9-8a37-f85e6cde6652/videos/video/480p15/partial_movie_files/RotatingSquare/1185818338_4174995547_223132457.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/be3c74fa-e14f-4ca9-8a37-f85e6cde6652/videos/video/480p15/partial_movie_files/RotatingSquare/624642324_266877379_1844126615.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/be3c74fa-e14f-4ca9-8a37-f85e6cde6652/videos/video/480p15/partial_movie_files/RotatingSquare/624642324_1086232507_952967024.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/be3c74fa-e14f-4ca9-8a37-f85e6cde6652/videos/video/480p15/partial_movie_files/RotatingSquare/624642324_4217992463_2644009859.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/be3c74fa-e14f-4ca9-8a37-f85e6cde6652/videos/video/480p15/partial_movie_files/RotatingSquare/624642324_802315624_3506980928.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/be3c74fa-e14f-4ca9-8a37-f85e6cde6652/videos/video/480p15/partial_movie_files/RotatingSquare/624642324_4217992463_210259938.mp4'

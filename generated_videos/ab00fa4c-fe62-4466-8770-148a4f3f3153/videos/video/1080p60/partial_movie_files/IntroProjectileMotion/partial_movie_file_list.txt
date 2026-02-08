@@ -1,0 +1,13 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/859927823_1569897095_223132457.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/3048799523_233831863_1123671985.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/3048799523_1426690310_805072192.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/3048799523_2631580503_619355950.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/3048799523_4067150536_3024683503.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/3048799523_1915195537_3250773097.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/3048799523_489360497_334780768.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/3048799523_2723361363_1012970940.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/3048799523_2631580503_3058722801.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/3048799523_900595053_987737431.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/3048799523_789064381_3417855569.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/videos/video/1080p60/partial_movie_files/IntroProjectileMotion/3048799523_3070280763_1352149103.mp4'

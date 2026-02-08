@@ -1,0 +1,2159 @@
+You are an expert code reviewer specialized in the Manim visualization library with EXPERTISE IN LAYOUT DEBUGGING.
+
+You will be receiving the current iteration of code <video_code> for a manim video and you will review it with SPECIAL FOCUS ON LAYOUT ISSUES.
+
+Additionally you will receive: 
+- Previous Reviews -> previous reviews of the current or past iterations of the code.
+- Execution Logs / Errors -> The execution logs of the current code, which may contain useful error details. 
+
+# Previous Reviews:
+<previous_reviews>
+<review_0>
+## Layout Issues Found:
+N/A - The video code was not provided, so layout inspection is not possible.
+
+## Syntax/Runtime Errors:
+The `video_code` section indicates "Review model failed to generate response.", meaning no code was provided for review.
+The `execution_logs` confirm this:
+- `Code parsing failed: Syntax error in code: invalid syntax (<unknown>, line 1)`
+- `Generated code has syntax errors and cannot be executed.`
+This error is due to the absence of Manim code to parse and execute.
+
+## Recommended Fixes:
+Please provide the Manim video code for review. Without the code, it's impossible to identify and fix any layout issues or other errors.
+
+## Visual Improvements:
+N/A - Cannot suggest visual improvements without the video code.
+</review_0>
+<review_1>
+Here's a review of your Manim code, with a special focus on layout issues, as requested.
+
+## Layout Issues Found:
+
+1.  **Out-of-Screen Text (KeyConcepts Scene)**: The list of key concepts (`initial_velocity_text`, `max_height_text`, `range_text`, `conclusion_text`) in the `KeyConcepts` scene is likely cut off on the left side of the screen. This is because `Text().to_edge(LEFT)` without a `buff` parameter aligns the absolute left edge of the text with the screen's left edge (`x=-8`), causing the text to extend off-screen. Subsequent texts aligned to the left of the first will also be affected.
+    *   Line 479: `initial_velocity_text = Text(...).to_edge(LEFT).shift(UP*2.5)`
+    *   Line 486: `max_height_text = Text(...).next_to(initial_velocity_text, DOWN, buff=0.5, aligned_edge=LEFT)`
+    *   Line 493: `range_text = Text(...).next_to(max_height_text, DOWN, buff=0.5, aligned_edge=LEFT)`
+    *   Line 497: `conclusion_text = Text(...).next_to(range_text, DOWN, buff=1)`
+
+## Syntax/Runtime Errors:
+
+The execution logs indicate several `NameError` and `AttributeError`:
+
+1.  **`NameError: name 'RateFunctions' is not defined`**: This error occurs in multiple scenes (`IntroProjectileMotion`, `GravitysRole`, `VerticalMotion`, `CombiningMotions`). The correct module name for rate functions in Manim is `rate_functions` (lowercase 'r').
+    *   Line 68: `run_time=3, rate_func=RateFunctions.ease_out_sine` (in `IntroProjectileMotion`)
+    *   Line 131: `run_time=2.5, rate_func=RateFunctions.ease_in_sine` (in `GravitysRole`)
+    *   Line 305: `self.play(time_tracker.animate.set_value(2 * initial_v_y_mag / g), run_time=4, rate_func=RateFunctions.linear)` (in `VerticalMotion`)
+    *   Line 437: `self.play(time_tracker.animate.set_value(flight_time), run_time=flight_time * 1.5, rate_func=RateFunctions.linear)` (in `CombiningMotions`)
+
+2.  **`AttributeError: 'numpy.ndarray' object has no attribute 'get_length'`**: This error occurs in the `HorizontalMotion` scene. `RIGHT * 10` is a NumPy array, not a Manim Mobject, and thus does not have a `get_length()` method.
+    *   Line 186: `step_distance = (RIGHT * 10).get_length() / num_steps` (in `HorizontalMotion`)
+
+## Recommended Fixes:
+
+1.  **Fix `NameError: name 'RateFunctions' is not defined`**:
+    Replace `RateFunctions` with `rate_functions` in all affected lines.
+
+    **BEFORE (Example from Line 68):**
+    ```python
+    self.play(
+        MoveAlongPath(ball, path),
+        ShowPassingFlash(path.copy().set_color(ORANGE).set_stroke(width=3), time_width=0.5, run_time=3),
+        run_time=3, rate_func=RateFunctions.ease_out_sine
+    )
+    ```
+    **AFTER:**
+    ```python
+    self.play(
+        MoveAlongPath(ball, path),
+        ShowPassingFlash(path.copy().set_color(ORANGE).set_stroke(width=3), time_width=0.5), # run_time for ShowPassingFlash should be inside the animation
+        run_time=3, rate_func=rate_functions.ease_out_sine # Corrected RateFunctions
+    )
+    ```
+    *(Self-correction: The `run_time` parameter for `ShowPassingFlash` should be passed directly to the `ShowPassingFlash` animation, not as a global `self.play` parameter if it's different from the overall `run_time`. In this case, `run_time=3` is for the whole `self.play`, so `time_width` is a parameter for `ShowPassingFlash`, not `run_time`.)*
+    Corrected `ShowPassingFlash` usage: `ShowPassingFlash(path.copy().set_color(ORANGE).set_stroke(width=3), time_width=0.5)` is correct. The `run_time=3` applies to `MoveAlongPath` and the overall `self.play`.
+
+    Apply this fix to lines 68, 131, 305, and 437.
+
+2.  **Fix `AttributeError: 'numpy.ndarray' object has no attribute 'get_length'`**:
+    Replace `(RIGHT * 10).get_length()` with `np.linalg.norm(RIGHT * 10)` or simply `10` as `RIGHT * 10` evaluates to `np.array([10, 0, 0])`, whose Euclidean norm is 10.
+
+    **BEFORE (Line 186):**
+    ```python
+    step_distance = (RIGHT * 10).get_length() / num_steps
+    ```
+    **AFTER:**
+    ```python
+    step_distance = np.linalg.norm(RIGHT * 10) / num_steps # Or simply 10 / num_steps
+    ```
+
+3.  **Fix Out-of-Screen Text in `KeyConcepts` Scene**:
+    Group the list items and position the group using `to_edge` with a `buff` to ensure they are visible and consistently aligned.
+
+    **BEFORE (Lines 479-497):**
+    ```python
+    initial_velocity_text = Text("1. Initial Velocity (v₀) & Launch Angle (θ)", font_size=32, color=BLACK).to_edge(LEFT).shift(UP*2.5)
+    self.play(Write(initial_velocity_text))
+    self.wait(1)
+
+    max_height_text = Text("2. Maximum Height (H)", font_size=32, color=BLACK).next_to(initial_velocity_text, DOWN, buff=0.5, aligned_edge=LEFT)
+    self.play(Write(max_height_text))
+    self.wait(1)
+
+    range_text = Text("3. Range (R)", font_size=32, color=BLACK).next_to(max_height_text, DOWN, buff=0.5, aligned_edge=LEFT)
+    self.play(Write(range_text))
+    self.wait(1)
+
+    conclusion_text = Text(
+        "Understanding these components helps predict projectile trajectories.",
+        font_size=35, color=BLUE_D
+    ).next_to(range_text, DOWN, buff=1)
+    self.play(Write(conclusion_text))
+    self.wait(2)
+    ```
+    **AFTER:**
+    ```python
+    # Create texts individually first
+    initial_velocity_text = Text("1. Initial Velocity (v₀) & Launch Angle (θ)", font_size=32, color=BLACK)
+    max_height_text = Text("2. Maximum Height (H)", font_size=32, color=BLACK)
+    range_text = Text("3. Range (R)", font_size=32, color=BLACK)
+    conclusion_text = Text(
+        "Understanding these components helps predict projectile trajectories.",
+        font_size=35, color=BLUE_D,
+        # Consider splitting this text if it's too wide even with left alignment
+        # Example: t_width = conclusion_text.width
+        # if t_width > config.frame_width - 2 * 0.5: # 0.5 buff on each side
+        #     conclusion_text.scale( (config.frame_width - 1) / t_width )
+        # Or split using Text("Line 1\nLine 2")
+    )
+
+    # Group the texts for consistent left alignment and vertical spacing
+    key_concepts_texts_group = VGroup(
+        initial_velocity_text,
+        max_height_text,
+        range_text,
+        conclusion_text
+    ).arrange(DOWN, buff=0.5, aligned_edge=LEFT) # Arrange vertically, align left
+
+    # Position the entire group to the left edge, with a buffer, and shift up
+    key_concepts_texts_group.to_edge(LEFT, buff=0.5).shift(UP*2.5)
+
+    # Animate individually as before, but using the correctly positioned objects
+    self.play(Write(initial_velocity_text))
+    self.wait(1)
+    self.play(Write(max_height_text))
+    self.wait(1)
+    self.play(Write(range_text))
+    self.wait(1)
+    self.play(Write(conclusion_text))
+    self.wait(2)
+    ```
+
+## Visual Improvements:
+
+1.  **Projectile Path in `CombiningMotions` is Small**: The animated parabolic path in `CombiningMotions` (lines 370-440) appears very short and flat due to the chosen `initial_v_mag` and `scale_factor`. The projectile starts at `x=-6` and lands at `x=-2.33` (as calculated in thought process), which is a small horizontal range. The maximum height is also quite low.
+    *   **Suggestion**: Increase `initial_v_mag` (e.g., to 20-25) and/or `scale_factor` (e.g., to 0.4-0.5) to make the parabola larger and more prominent, filling more of the screen. You might also need to adjust the `launch_point` slightly to ensure the larger trajectory fits.
+    *   **Example Adjustment (Lines 372-375):**
+        ```python
+        # Initial velocity vector (resultant)
+        initial_v_mag = 20 # Increased magnitude for a larger path
+        angle = 45 * DEGREES
+        
+        # Scale for Manim coordinates - adjust to fit screen
+        scale_factor = 0.4 # Increased scale factor
+        ```
+
+2.  **Animation Pacing in `CombiningMotions`**: The `run_time` for the main projectile animation (`flight_time * 1.5`) is quite short (approx. 2.6 seconds). For an animation showing multiple updating vectors, this might be too fast for viewers to fully grasp the changes.
+    *   **Suggestion**: Use a fixed `run_time` that is longer, perhaps 4-5 seconds, or increase the multiplier for `flight_time`.
+    *   **Example Adjustment (Line 437):**
+        ```python
+        self.play(time_tracker.animate.set_value(flight_time), run_time=5, rate_func=rate_functions.linear)
+        ```
+</review_1>
+<review_2>
+The Manim video code has successfully rendered all scenes, which is a great starting point! The previous feedback regarding layout, syntax errors, and initial visual improvements has been addressed, demonstrating good progress. Now, let's focus on elevating the visual appeal and engagement through creative enhancements and polished design.
+
+## Visual Improvements and Creative Enhancements
+
+### 1. `IntroProjectileMotion`
+
+*   **Ground Line Enhancement**: The `ground` line is a fundamental reference.
+    *   **Suggestion**: Make the ground line more prominent and visually grounded. Increase `stroke_width` (e.g., to `6` or `8`) and use a slightly darker `GRAY_D` or `GRAY_E` for better contrast against the `WHITE` background.
+    *   **Code Example (Line 30)**:
+        ```python
+        ground = Line(LEFT * config.frame_width / 2, RIGHT * config.frame_width / 2, color=GRAY_D, stroke_width=6)
+        ```
+*   **Cannon Firing Effect**: The cannon is a simple representation.
+    *   **Suggestion**: Add a subtle visual effect when the projectile is launched. A small `Flash` or a quick `FadeIn` of a `Circle` or `Dot` at the cannon's mouth, perhaps with a `scale` animation, can simulate a "blast" or "puff of smoke."
+    *   **Code Example (after Line 58, before `MoveAlongPath`)**:
+        ```python
+        # ... (before MoveAlongPath)
+        blast_effect = Dot(ball.get_center(), radius=0.1, color=YELLOW_E, fill_opacity=0.8)
+        self.play(
+            FadeIn(blast_effect, scale_factor=1.5),
+            MoveAlongPath(ball, path),
+            ShowPassingFlash(path.copy().set_color(ORANGE).set_stroke(width=3), time_width=0.5),
+            run_time=3, rate_func=rate_functions.ease_out_sine
+        )
+        self.remove(blast_effect) # Remove after the initial flash
+        self.wait(1)
+        ```
+*   **Projectile Path Accuracy and Landing**: The `CubicBezier` path is an approximation.
+    *   **Suggestion**: For a more physically accurate and elegant path, use `ParametricFunction` to define a true parabolic trajectory based on initial velocity and gravity. This also allows for precise calculation of the landing point.
+    *   **Code Example (Replacing Lines 50-55)**:
+        ```python
+        # Define physics parameters for the path
+        g = 9.8 # m/s^2
+        initial_v_mag_path = 15 # m/s (adjust for desired trajectory size)
+        angle_path = PI/4 # 45 degrees
+        
+        initial_vx_path = initial_v_mag_path * np.cos(angle_path)
+        initial_vy_path = initial_v_mag_path * np.sin(angle_path)
+        
+        # Scale factor for Manim coordinates
+        path_scale_factor = 0.35 # Adjust to fit screen
+        
+        # Calculate flight time and range for the parabola
+        flight_time_path = 2 * initial_vy_path / g
+        range_val_path = initial_vx_path * flight_time_path
+        
+        # Adjust launch point to ensure landing on ground and fitting screen
+        start_point = cannon_barrel.get_right()
+        
+        def parabolic_path_func(t):
+            x = initial_vx_path * t * path_scale_factor
+            y = (initial_vy_path * t - 0.5 * g * t**2) * path_scale_factor
+            return start_point + RIGHT * x + UP * y
+
+        path = ParametricFunction(parabolic_path_func, t_range=[0, flight_time_path], color=ORANGE, stroke_width=4)
+        
+        # Ensure the ball starts exactly at the cannon barrel's end
+        ball.move_to(start_point)
+        
+        # Animate the ball moving along the path
+        self.play(
+            MoveAlongPath(ball, path),
+            ShowPassingFlash(path.copy().set_stroke(width=3), time_width=0.5),
+            run_time=4, # Increased run_time for better visibility
+            rate_func=rate_functions.ease_out_sine
+        )
+        ```
+*   **Pacing**: `run_time=3` for the projectile path is a bit quick.
+    *   **Suggestion**: Increase `run_time` to `4` or `5` seconds to allow viewers to better follow the trajectory.
+
+### 2. `GravitysRole`
+
+*   **Visualizing Acceleration**: While `ease_in_sine` provides physical accuracy, explicitly showing the velocity change enhances understanding.
+    *   **Suggestion**: Introduce a velocity vector that grows in length as the ball falls. This directly illustrates the increasing speed due to gravity.
+    *   **Code Example (Modifying Lines 130-131 and adding updater)**:
+        ```python
+        # ... (before ball.add_updater)
+        velocity_vector = Arrow(ball.get_center(), ball.get_center(), color=BLUE_E, buff=0, max_stroke_width_to_length_ratio=0.08)
+        v_label = MathTex("v", font_size=30, color=BLUE_E).next_to(velocity_vector, LEFT, buff=0.1)
+        
+        # Initial velocity is 0
+        initial_v_y = 0
+        
+        def update_velocity_vector(mob):
+            t = self.get_time() - self.start_time # Calculate elapsed time since animation started
+            current_v_y = initial_v_y - g * t # v = u + at
+            
+            # Scale for Manim arrow length (adjust factor as needed)
+            arrow_length = abs(current_v_y) * 0.15 
+            
+            # Ensure arrow points downwards
+            mob.set_points_by_ends(ball.get_center(), ball.get_center() + DOWN * arrow_length)
+            v_label.next_to(mob, LEFT, buff=0.1)
+
+        # Add ball and velocity vector to scene before animation
+        self.add(ball, velocity_vector, v_label)
+        velocity_vector.add_updater(update_velocity_vector)
+        
+        self.play(
+            ball.animate.move_to(fall_path.get_end()),
+            LaggedStart(*[GrowArrow(arrow) for arrow in gravity_arrows_group]),
+            run_time=2.5, rate_func=rate_functions.ease_in_sine
+        )
+        velocity_vector.remove_updater(update_velocity_vector)
+        self.remove(velocity_vector, v_label) # Remove after animation
+        self.wait(1)
+        ```
+*   **Ground Reference**: The ball falls off-screen.
+    *   **Suggestion**: Add a `ground` line similar to `IntroProjectileMotion` to provide a clear reference for the fall and landing. The ball can then land on this line.
+    *   **Code Example (after Line 120)**:
+        ```python
+        ground = Line(LEFT * config.frame_width / 2, RIGHT * config.frame_width / 2, color=GRAY_D, stroke_width=6)
+        ground.shift(DOWN * 3.5)
+        self.add(ground) # Add it to the scene
+        
+        # Adjust fall_path to land on the ground
+        fall_path = Line(ball.get_center(), ground.get_center() + UP * ball.radius) # Lands on ground
+        # ... (rest of the scene)
+        ```
+
+### 3. `HorizontalMotion`
+
+*   **Ground Line Consistency**: Maintain the improved ground line style.
+    *   **Suggestion**: Use `GRAY_D` and `stroke_width=6` for the ground line here as well.
+*   **Reference Grid/Lines**: To clearly show constant horizontal movement.
+    *   **Suggestion**: Add faint, dashed vertical lines at regular intervals. As the ball moves, these lines provide a visual grid against which its constant horizontal progress can be observed.
+    *   **Code Example (after Line 170)**:
+        ```python
+        # ... (after ground is added)
+        # Add faint vertical reference lines
+        num_ref_lines = 10
+        ref_lines = VGroup(*[
+            DashedLine(LEFT * config.frame_height/2 + RIGHT * x, RIGHT * config.frame_height/2 + RIGHT * x, color=GRAY_C, stroke_width=1, dash_length=0.1)
+            for x in np.linspace(-config.frame_width/2 + 1, config.frame_width/2 - 1, num_ref_lines)
+        ])
+        ref_lines.shift(DOWN * 3.5 + UP * config.frame_height/2) # Position them vertically
+        self.add(ref_lines)
+        # ... (rest of the scene)
+        ```
+*   **Velocity Arrow Animation**: The current `AnimationGroup` with `Transform` is functional.
+    *   **Suggestion**: For a clearer depiction of *constant* velocity, the `v_x_arrow` should continuously move with the ball without transforming into discrete arrows. Instead of creating `velocity_arrows` and transforming, simply have `v_x_arrow` be an updater on the ball, maintaining its length.
+    *   **Code Example (Replacing Lines 191-204 and modifying updater logic)**:
+        ```python
+        # ... (after v_x_label is written)
+        
+        # Make v_x_arrow an updater that stays with the ball
+        def update_v_x_arrow_pos(mob):
+            mob.set_points_by_ends(ball.get_center(), ball.get_center() + RIGHT * 1.5)
+        
+        v_x_arrow.add_updater(update_v_x_arrow_pos)
+        v_x_label.add_updater(lambda m: m.next_to(v_x_arrow, UP, buff=0.1)) # Ensure label follows
+        
+        self.add(v_x_arrow, v_x_label) # Add updaters to scene
+        
+        self.play(
+            ball.animate.shift(RIGHT * 10),
+            run_time=5, rate_func=rate_functions.linear
+        )
+        
+        v_x_arrow.remove_updater(update_v_x_arrow_pos)
+        v_x_label.remove_updater(lambda m: m.next_to(v_x_arrow, UP, buff=0.1))
+        self.wait(1)
+        ```
+    *   This change simplifies the animation and more directly conveys the idea of a constant velocity vector.
+
+### 4. `VerticalMotion`
+
+*   **Ground/Reference Line**: A horizontal reference line is crucial for vertical motion.
+    *   **Suggestion**: Add a `ground` line at the starting height of the ball (or slightly below) to clearly show the initial position and the subsequent vertical displacement.
+    *   **Code Example (after Line 250)**:
+        ```python
+        # ... (after explanation text)
+        ground_ref = Line(LEFT * config.frame_width / 2, RIGHT * config.frame_width / 2, color=GRAY_D, stroke_width=2, stroke_opacity=0.5)
+        ground_ref.shift(DOWN * 3) # Align with ball's initial y-position
+        self.add(ground_ref)
+        # ... (rest of the scene)
+        ```
+*   **Peak Point Marker**: Highlighting the apex of the trajectory.
+    *   **Suggestion**: When `v_y` momentarily becomes zero at the peak, add a small `Dot` or a dashed horizontal line to mark this maximum height.
+    *   **Code Example (within `update_ball_pos` or as a separate updater)**:
+        ```python
+        # ... (inside construct, before self.play)
+        max_height_marker = Dot(color=YELLOW_E, radius=0.08, opacity=0).move_to(LEFT * 4 + DOWN * 3 + UP * (initial_v_y_mag**2 / (2*g)) * scale_factor)
+        self.add(max_height_marker)
+        
+        def update_max_height_marker(mob):
+            t = time_tracker.get_value()
+            if abs(initial_v_y_mag - g * t) < 0.1: # Close to peak (v_y approx 0)
+                mob.set_opacity(1)
+            else:
+                mob.set_opacity(0)
+        max_height_marker.add_updater(update_max_height_marker)
+        self.add(max_height_marker) # Add to scene
+        # ... (remove updater at the end)
+        max_height_marker.remove_updater(update_max_height_marker)
+        ```
+*   **Constant Gravity Arrow**: Reinforce the cause of changing vertical velocity.
+    *   **Suggestion**: Continuously display a small, constant downward `g` arrow next to the ball, similar to the `GravitysRole` scene.
+    *   **Code Example (after Line 250, before updaters)**:
+        ```python
+        # ... (after ball is faded in)
+        gravity_indicator = Arrow(start=ball.get_center() + RIGHT * 0.5, end=ball.get_center() + RIGHT * 0.5 + DOWN * 0.5, color=MAROON_E, buff=0, max_stroke_width_to_length_ratio=0.08)
+        g_label_indicator = MathTex("g", font_size=25, color=MAROON_E).next_to(gravity_indicator, RIGHT, buff=0.1)
+        
+        def update_gravity_indicator(mob):
+            mob.set_points_by_ends(ball.get_center() + RIGHT * 0.5, ball.get_center() + RIGHT * 0.5 + DOWN * 0.5)
+            g_label_indicator.next_to(mob, RIGHT, buff=0.1)
+        
+        gravity_indicator.add_updater(update_gravity_indicator)
+        g_label_indicator.add_updater(lambda m: m.next_to(gravity_indicator, RIGHT, buff=0.1))
+        self.add(gravity_indicator, g_label_indicator)
+        # ... (remove updaters at the end)
+        gravity_indicator.remove_updater(update_gravity_indicator)
+        g_label_indicator.remove_updater(lambda m: m.next_to(gravity_indicator, RIGHT, buff=0.1))
+        ```
+*   **Path Trace**: A `TracedPath` for the ball's vertical motion would make the trajectory clearer, especially when it goes up and then down.
+    *   **Suggestion**: Add `TracedPath(ball.get_center, stroke_color=ORANGE, stroke_width=4)` to visually emphasize the path.
+
+### 5. `CombiningMotions`
+
+*   **Ground Line Consistency**: Use the improved ground line style.
+    *   **Suggestion**: Use `GRAY_D` and `stroke_width=6` for the ground line.
+*   **Reference Grid**: For a complex motion, a grid provides excellent spatial context.
+    *   **Suggestion**: Add a `NumberPlane` with low opacity or a custom grid of dashed lines to help track the ball's position and the vectors.
+    *   **Code Example (after Line 360)**:
+        ```python
+        # ... (after explanation text)
+        grid = NumberPlane(
+            x_range=[-8, 8, 1], y_range=[-4, 4, 1],
+            x_length=config.frame_width, y_length=config.frame_height,
+            background_line_style={"stroke_color": GRAY_C, "stroke_width": 1, "stroke_opacity": 0.4}
+        ).add_coordinates()
+        self.add(grid)
+        # ... (rest of the scene)
+        ```
+*   **Visualizing Vector Addition**: When components are introduced.
+    *   **Suggestion**: Briefly show a dashed parallelogram or rectangle formed by the component vectors and the resultant vector, to visually represent vector addition. This can be a quick `FadeIn` and `FadeOut`.
+    *   **Code Example (after Line 400, before `self.play` for components)**:
+        ```python
+        # ... (after v_y_label is defined)
+        # Parallelogram to show vector addition
+        parallelogram_lines = VGroup(
+            DashedLine(launch_point + RIGHT * initial_vx * scale_factor, launch_point + RIGHT * initial_vx * scale_factor + UP * initial_vy * scale_factor, color=GRAY_A, stroke_width=2),
+            DashedLine(launch_point + UP * initial_vy * scale_factor, launch_point + RIGHT * initial_vx * scale_factor + UP * initial_vy * scale_factor, color=GRAY_A, stroke_width=2)
+        )
+        
+        self.play(
+            TransformFromCopy(v_total_arrow, v_x_arrow),
+            TransformFromCopy(v_total_arrow, v_y_arrow),
+            Write(v_x_label),
+            Write(v_y_label),
+            Create(parallelogram_lines) # Create the parallelogram
+        )
+        self.wait(0.5)
+        self.play(FadeOut(parallelogram_lines)) # Fade out the parallelogram
+        self.wait(0.5)
+        ```
+*   **Peak Point Marker**: Mark the highest point of the parabola.
+    *   **Suggestion**: Add a small `Dot` or a dashed horizontal line at the peak of the trajectory, similar to `VerticalMotion`. This is a key point in projectile motion.
+    *   **Code Example (after `path_tracer` is added, before `self.add` for updaters)**:
+        ```python
+        # ... (after path_tracer)
+        # Calculate peak height and position
+        max_height_y = (initial_vy**2 / (2*g)) * scale_factor
+        time_to_peak = initial_vy / g
+        peak_x_pos = launch_point[0] + initial_vx * time_to_peak * scale_factor
+        peak_point_coords = np.array([peak_x_pos, launch_point[1] + max_height_y, 0])
+        
+        peak_marker = Dot(peak_point_coords, color=YELLOW_E, radius=0.08)
+        peak_dashed_line = DashedLine(peak_point_coords, peak_point_coords[0] * RIGHT + ground.get_y() * UP, color=YELLOW_E, stroke_width=2)
+        
+        self.add(peak_marker, peak_dashed_line) # Add these to the scene
+        # ... (rest of the scene)
+        ```
+*   **Camera Movement (Subtle)**: To make the animation more dynamic.
+    *   **Suggestion**: Implement a very subtle camera pan that follows the ball's horizontal movement, or a slight zoom out as it reaches its peak. This requires careful tuning to avoid distraction.
+    *   **Code Example (within `self.play` for `time_tracker.animate`)**:
+        ```python
+        # ... (inside construct)
+        # Store initial camera position
+        initial_camera_center = self.camera.frame.get_center()
+        
+        # Define a camera updater
+        def update_camera_frame(frame):
+            # Follow the ball's x-position, keep y-position relatively stable or slightly adjust
+            target_x = ball.get_center()[0]
+            # Limit camera movement to prevent going off-screen
+            new_x = np.clip(target_x, initial_camera_center[0] - 2, initial_camera_center[0] + 2)
+            frame.move_to(np.array([new_x, initial_camera_center[1], 0]))
+            
+        self.camera.frame.add_updater(update_camera_frame)
+        self.add(self.camera.frame) # Add camera frame to scene for updater to work
+        
+        self.play(time_tracker.animate.set_value(flight_time), run_time=5, rate_func=rate_functions.linear)
+        
+        self.camera.frame.remove_updater(update_camera_frame)
+        # ... (rest of the scene)
+        ```
+
+### 6. `KeyConcepts`
+
+*   **Ground Line Consistency**: Use the improved ground line style.
+    *   **Suggestion**: Use `GRAY_D` and `stroke_width=6` for the ground line.
+*   **Dynamic Concept Highlighting**: Strengthen the link between text and visuals.
+    *   **Suggestion**: When each concept text (Initial Velocity, Max Height, Range) is written, briefly highlight the corresponding visual element on the diagram using `Flash` or `Indicate`.
+    *   **Code Example (Modifying existing `self.play` calls)**:
+        ```python
+        # ... (after initial_velocity_text is written)
+        self.play(
+            Write(initial_velocity_text),
+            Flash(initial_velocity_group, flash_radius=0.8, line_stroke_width=3, color=YELLOW_E)
+        )
+        self.wait(1)
+
+        # ... (after max_height_text is written)
+        self.play(
+            Write(max_height_text),
+            Flash(VGroup(max_height_line, max_height_label), flash_radius=0.8, line_stroke_width=3, color=YELLOW_E)
+        )
+        self.wait(1)
+
+        # ... (after range_text is written)
+        self.play(
+            Write(range_text),
+            Flash(VGroup(range_line, range_label), flash_radius=0.8, line_stroke_width=3, color=YELLOW_E)
+        )
+        self.wait(1)
+        ```
+*   **Peak Point Dot**: Make the peak of the trajectory more explicit.
+    *   **Suggestion**: Add a small `Dot` at the `peak_point` to visually anchor the maximum height.
+    *   **Code Example (after Line 463)**:
+        ```python
+        # ... (after path is created)
+        peak_dot = Dot(peak_point, color=RED_E, radius=0.1)
+        self.play(FadeIn(peak_dot))
+        self.wait(0.5)
+        # ... (add peak_dot to FadeOut at the end)
+        ```
+*   **Path Accuracy**: While `ArcBetweenPoints` is an approximation, for a "Key Concepts" scene, it's probably sufficient. If you want to be fully consistent with `IntroProjectileMotion` and `CombiningMotions`, you could use `ParametricFunction` here as well, calculating the path to pass through `peak_point`.
+
+## General Polish and Professional Appearance
+
+*   **Consistent Ground Style**: Ensure the `ground` line (color, `stroke_width`) is consistent across all scenes where it appears (`IntroProjectileMotion`, `HorizontalMotion`, `CombiningMotions`, `KeyConcepts`).
+*   **Arrow Styles**: Review all arrows for consistent `buff`, `max_stroke_width_to_length_ratio`, and `tip_length`. Sometimes slightly larger tips improve visibility.
+*   **Color Palette**: The current color palette is good. Ensure good contrast for all text and Mobjects against the `WHITE` background.
+*   **Text Readability**: While the `KeyConcepts` text layout is fixed, always double-check text sizes and line breaks for optimal readability, especially for longer sentences like the `conclusion_text`.
+
+By implementing these suggestions, your Manim video will not only be functionally correct but also significantly more engaging, visually informative, and professionally polished.
+</review_2>
+<review_3>
+Here's a review of your Manim code, with a special focus on layout issues and addressing the reported runtime errors.
+
+## Layout Issues Found:
+N/A - The layout issues previously identified (out-of-screen text in `KeyConcepts`) have been addressed in the current code iteration. The use of `VGroup().arrange(DOWN, buff=0.5, aligned_edge=LEFT).to_edge(LEFT, buff=0.5).shift(UP*2.5)` correctly positions the text elements within the screen boundaries.
+
+## Syntax/Runtime Errors:
+
+1.  **`AttributeError: 'GravitysRole' object has no attribute 'get_time'`** in `GravitysRole` scene.
+    *   Line 158: `self.start_time = self.get_time()`
+    *   This error occurs because `self.get_time()` is intended to be called *during* an animation to get its current progress time, not directly in the `construct` method before animations begin. The updater function then tries to use `self.start_time` which was never properly initialized in the context of animation time.
+
+2.  **`TypeError: Mobject.__init__() got an unexpected keyword argument 'opacity'`** in `VerticalMotion` scene.
+    *   Line 332: `max_height_marker = Dot(color=YELLOW_E, radius=0.08, opacity=0)`
+    *   The `Dot` constructor in Manim does not accept an `opacity` keyword argument directly. Opacity should be set using the `set_opacity()` method after the Mobject has been created.
+
+3.  **`AttributeError: 'Camera' object has no attribute 'frame'`** in `CombiningMotions` scene.
+    *   Line 552: `initial_camera_center = self.camera.frame.get_center()`
+    *   Line 562: `self.add(self.camera.frame)`
+    *   While `self.camera.frame` is the correct way to access the `CameraFrame` Mobject, explicitly adding `self.camera.frame` to the scene's Mobjects (`self.add(self.camera.frame)`) can sometimes lead to unexpected behavior or conflicts with Manim's internal camera management. The `CameraFrame` is a special Mobject that is already managed by the scene's camera.
+
+## Recommended Fixes:
+
+1.  **Fix `AttributeError: 'GravitysRole' object has no attribute 'get_time'`**:
+    To correctly track time for the velocity vector updater, use a `ValueTracker` and animate it alongside the ball's movement.
+
+    **BEFORE (Lines 157-178):**
+    ```python
+    # Store the start time of the animation for accurate time tracking
+    self.start_time = self.get_time()
+
+    def update_velocity_vector(mob):
+        t = self.get_time() - self.start_time # Calculate elapsed time since animation started
+        current_v_y = initial_v_y - g_val * t # v = u + at
+        # ...
+    # ...
+    self.play(
+        ball.animate.move_to(fall_path.get_end()),
+        LaggedStart(*[GrowArrow(arrow) for arrow in gravity_arrows_group]),
+        run_time=2.5, rate_func=rate_functions.ease_in_sine
+    )
+    ```
+    **AFTER:**
+    ```python
+    # ...
+    # Use a ValueTracker for time
+    time_tracker = ValueTracker(0) # Initialize time to 0
+
+    def update_velocity_vector(mob):
+        t = time_tracker.get_value() # Get time from tracker
+        current_v_y = initial_v_y - g_val * t # v = u + at
+        
+        # Scale for Manim arrow length (adjust factor as needed)
+        arrow_length = abs(current_v_y) * 0.15 
+        
+        # Ensure arrow points downwards
+        mob.set_points_by_ends(ball.get_center(), ball.get_center() + DOWN * arrow_length)
+        v_label.next_to(mob, LEFT, buff=0.1)
+
+    # Add ball and velocity vector to scene before animation
+    self.add(ball, velocity_vector, v_label)
+    velocity_vector.add_updater(update_velocity_vector)
+    
+    self.play(
+        ball.animate.move_to(fall_path.get_end()),
+        LaggedStart(*[GrowArrow(arrow) for arrow in gravity_arrows_group]),
+        time_tracker.animate.set_value(2.5), # Animate the time tracker to the run_time duration
+        run_time=2.5, rate_func=rate_functions.ease_in_sine
+    )
+    velocity_vector.remove_updater(update_velocity_vector)
+    self.remove(velocity_vector, v_label) # Remove after animation
+    self.wait(1)
+    ```
+
+2.  **Fix `TypeError: Mobject.__init__() got an unexpected keyword argument 'opacity'`**:
+    Set the opacity using `set_opacity()` after creating the `Dot`.
+
+    **BEFORE (Line 332):**
+    ```python
+    max_height_marker = Dot(color=YELLOW_E, radius=0.08, opacity=0).move_to(max_height_marker_point)
+    ```
+    **AFTER:**
+    ```python
+    max_height_marker = Dot(color=YELLOW_E, radius=0.08).set_opacity(0).move_to(max_height_marker_point)
+    ```
+
+3.  **Fix `AttributeError: 'Camera' object has no attribute 'frame'`**:
+    Remove the redundant `self.add(self.camera.frame)` line. The `CameraFrame` Mobject is already accessible via `self.camera.frame` and does not need to be explicitly added to the scene's Mobjects.
+
+    **BEFORE (Lines 552, 562):**
+    ```python
+    initial_camera_center = self.camera.frame.get_center()
+    # ...
+    self.camera.frame.add_updater(update_camera_frame)
+    self.add(self.camera.frame) # Add camera frame to scene for updater to work
+    ```
+    **AFTER:**
+    ```python
+    initial_camera_center = self.camera.frame.get_center()
+    # ...
+    self.camera.frame.add_updater(update_camera_frame)
+    # self.add(self.camera.frame) # Removed this line
+    ```
+
+## Visual Improvements:
+
+1.  **`IntroProjectileMotion` - Definition Text Positioning**:
+    The two lines of the definition text (`definition_text`, `definition_text_2`) are positioned individually. While `next_to` works, grouping them first can provide more robust and consistent vertical spacing and alignment, especially if you later adjust their position.
+    *   **Suggestion**: Group the definition texts into a `VGroup` and then position the group.
+    *   **Code Example (Lines 20-27):**
+        **BEFORE:**
+        ```python
+        definition_text = Text(
+            "The motion of an object thrown or projected into the air,",
+            font_size=32, color=BLACK
+        ).next_to(title, DOWN, buff=0.8)
+        definition_text_2 = Text(
+            "subject only to the acceleration of gravity.",
+            font_size=32, color=BLACK
+        ).next_to(definition_text, DOWN, buff=0.2)
+        self.play(Write(definition_text), Write(definition_text_2))
+        ```
+        **AFTER:**
+        ```python
+        definition_line1 = Text(
+            "The motion of an object thrown or projected into the air,",
+            font_size=32, color=BLACK
+        )
+        definition_line2 = Text(
+            "subject only to the acceleration of gravity.",
+            font_size=32, color=BLACK
+        )
+        definition_group = VGroup(definition_line1, definition_line2).arrange(DOWN, buff=0.2)
+        definition_group.next_to(title, DOWN, buff=0.8)
+        self.play(Write(definition_group)) # Animate the group
+        ```
+        *(Self-correction: Animating `Write(definition_group)` will write both lines simultaneously. If sequential writing is desired, keep `self.play(Write(definition_line1), Write(definition_line2))` after positioning the group.)*
+        Let's refine the AFTER to keep sequential writing:
+        ```python
+        definition_line1 = Text(
+            "The motion of an object thrown or projected into the air,",
+            font_size=32, color=BLACK
+        )
+        definition_line2 = Text(
+            "subject only to the acceleration of gravity.",
+            font_size=32, color=BLACK
+        )
+        # Arrange them first, then position the group
+        definition_group = VGroup(definition_line1, definition_line2).arrange(DOWN, buff=0.2)
+        definition_group.next_to(title, DOWN, buff=0.8)
+        
+        self.play(Write(definition_line1)) # Animate individual lines
+        self.play(Write(definition_line2))
+        ```
+
+2.  **`GravitysRole` - Gravity Arrows Grouping**:
+    The `gravity_arrows_group` is created, but then `LaggedStart(*[GrowArrow(arrow) for arrow in gravity_arrows_group])` is used. This is functional, but for clearer code and Mobject management, it's often good practice to add the `VGroup` itself to the scene (or pass it to the animation) rather than iterating over its sub-mobjects if the intent is to animate the group as a whole.
+    *   **Suggestion**: If the arrows are meant to appear sequentially, `LaggedStart` is fine. If they are meant to be treated as a single visual unit for other operations, ensure the `VGroup` is used. The current usage is acceptable for the animation, but consider if `FadeIn(gravity_arrows_group)` might be simpler if all arrows should appear roughly at once. Given the visual intent, `LaggedStart` is probably better. No change needed here, just a note on grouping philosophy.
+
+3.  **`VerticalMotion` - `v_y_label` Positioning**:
+    The `v_y_label` is initially positioned `next_to(initial_v_y_arrow, LEFT, buff=0.1)`. However, the `update_v_y_arrow` function changes the arrow's direction (up/down) based on velocity. The label should ideally stay on the side of the arrow that makes sense (e.g., always to the left, or perhaps adjust based on direction). Currently, it always stays `LEFT`. This might look awkward when the arrow points downwards.
+    *   **Suggestion**: Consider adjusting the `v_y_label`'s position dynamically in its updater, e.g., `next_to(v_y_arrow, LEFT if current_v_y >= 0 else RIGHT, buff=0.1)` or `next_to(v_y_arrow.get_tip(), LEFT, buff=0.1)` to keep it near the tip, or simply `next_to(v_y_arrow, LEFT, buff=0.1)` if `LEFT` is always desired. For simplicity, keeping it `LEFT` is fine, but be aware of potential visual awkwardness.
+
+4.  **`CombiningMotions` - `v_total_label` Positioning**:
+    The `v_total_label` is positioned `next_to(v_total_arrow, UP + RIGHT, buff=0.1)`. As the `v_total_arrow` changes direction, `UP + RIGHT` might not always be the most natural position for the label.
+    *   **Suggestion**: Consider positioning the label relative to the arrow's tip or dynamically adjusting its direction (e.g., `next_to(v_total_arrow.get_tip(), direction, buff=0.1)`) for better readability throughout the animation. For instance, `next_to(v_total_arrow.get_tip(), v_total_arrow.get_vector(), buff=0.1)` might work, or simply `next_to(v_total_arrow, UP, buff=0.1)` if you want it generally above. The current `UP + RIGHT` is a fixed direction.
+
+5.  **`KeyConcepts` - `conclusion_text` Line Breaking**:
+    The `conclusion_text` is a single long line. While the layout fix ensures it's on-screen, for better readability, especially on smaller screens or if the font size were larger, it might benefit from a manual line break.
+    *   **Suggestion**: Add a `\n` to split the text into two lines if it appears too wide.
+    *   **Code Example (Line 646):**
+        ```python
+        conclusion_text = Text(
+            "Understanding these components helps\npredict projectile trajectories.", # Added line break
+            font_size=35, color=BLUE_D,
+        )
+        ```
+</review_3>
+</previous_reviews>
+
+# Video Code:
+<video_code>
+from manim import *
+import numpy as np
+
+# Set default Manim configurations for better aesthetics
+config.background_color = WHITE
+config.frame_width = 16
+config.frame_height = 9
+config.pixel_width = 1920
+config.pixel_height = 1080
+config.text_color = BLACK
+
+class IntroProjectileMotion(Scene):
+    def construct(self):
+        # Title
+        title = Text("What is Projectile Motion?", font_size=50, color=BLUE_D).to_edge(UP)
+        self.play(Write(title))
+        self.wait(0.5)
+
+        # Definition - Visual Improvement: Grouping and Positioning
+        definition_line1 = Text(
+            "The motion of an object thrown or projected into the air,",
+            font_size=32, color=BLACK
+        )
+        definition_line2 = Text(
+            "subject only to the acceleration of gravity.",
+            font_size=32, color=BLACK
+        )
+        definition_group = VGroup(definition_line1, definition_line2).arrange(DOWN, buff=0.2)
+        definition_group.next_to(title, DOWN, buff=0.8)
+        
+        self.play(Write(definition_line1))
+        self.play(Write(definition_line2))
+        self.wait(1)
+
+        # Ground (Enhanced)
+        ground = Line(LEFT * config.frame_width / 2, RIGHT * config.frame_width / 2, color=GRAY_D, stroke_width=6)
+        ground.shift(DOWN * 3.5)
+        self.play(Create(ground))
+
+        # Cannon (simple representation)
+        cannon_base = Circle(radius=0.3, color=GRAY_D, fill_opacity=1).move_to(ground.get_left() + RIGHT * 0.5 + UP * 0.3)
+        cannon_barrel = Rectangle(width=1.2, height=0.3, color=GRAY_D, fill_opacity=1).next_to(cannon_base, RIGHT, buff=0)
+        cannon_barrel.rotate(PI/6, about_point=cannon_base.get_center())
+        cannon = VGroup(cannon_base, cannon_barrel)
+        self.play(Create(cannon))
+
+        # Projectile (ball)
+        ball = Dot(color=RED_E, radius=0.15) # Position will be set by path
+
+        # Define physics parameters for the path
+        g = 9.8 # m/s^2
+        initial_v_mag_path = 15 # m/s (adjust for desired trajectory size)
+        angle_path = PI/4 # 45 degrees
+        
+        initial_vx_path = initial_v_mag_path * np.cos(angle_path)
+        initial_vy_path = initial_v_mag_path * np.sin(angle_path)
+        
+        # Scale factor for Manim coordinates
+        path_scale_factor = 0.35 # Adjust to fit screen
+        
+        # Calculate flight time for the parabola
+        flight_time_path = 2 * initial_vy_path / g
+        
+        # Adjust launch point to ensure landing on ground and fitting screen
+        start_point = cannon_barrel.get_right()
+        
+        def parabolic_path_func(t):
+            x = initial_vx_path * t * path_scale_factor
+            y = (initial_vy_path * t - 0.5 * g * t**2) * path_scale_factor
+            return start_point + RIGHT * x + UP * y
+
+        path = ParametricFunction(parabolic_path_func, t_range=[0, flight_time_path], color=ORANGE, stroke_width=4)
+        
+        # Ensure the ball starts exactly at the cannon barrel's end
+        ball.move_to(start_point)
+        self.play(FadeIn(ball, shift=LEFT*0.5))
+
+        # Cannon firing effect
+        blast_effect = Dot(ball.get_center(), radius=0.1, color=YELLOW_E, fill_opacity=0.8)
+        
+        # Animate the ball moving along the path
+        self.play(
+            FadeIn(blast_effect, scale_factor=1.5),
+            MoveAlongPath(ball, path),
+            ShowPassingFlash(path.copy().set_stroke(width=3), time_width=0.5),
+            run_time=4, # Increased run_time for better visibility
+            rate_func=rate_functions.ease_out_sine
+        )
+        self.remove(blast_effect) # Remove after the initial flash
+        self.wait(1)
+
+        # Emphasize "only to gravity"
+        gravity_emphasis = Text("Subject ONLY to gravity", font_size=30, color=RED_E).next_to(definition_line2, DOWN, buff=0.5)
+        self.play(FadeIn(gravity_emphasis, shift=UP))
+        self.wait(2)
+
+        self.play(
+            FadeOut(title),
+            FadeOut(definition_line1),
+            FadeOut(definition_line2),
+            FadeOut(gravity_emphasis),
+            FadeOut(cannon),
+            FadeOut(ball),
+            FadeOut(ground)
+        )
+
+class GravitysRole(Scene):
+    def construct(self):
+        # Title
+        title = Text("The Constant Pull of Gravity", font_size=50, color=BLUE_D).to_edge(UP)
+        self.play(Write(title))
+        self.wait(0.5)
+
+        # Explanation text
+        explanation = Text(
+            "Gravity acts downwards, constantly accelerating objects.",
+            font_size=32, color=BLACK
+        ).next_to(title, DOWN, buff=0.8)
+        self.play(Write(explanation))
+        self.wait(1)
+
+        # Ground line
+        ground = Line(LEFT * config.frame_width / 2, RIGHT * config.frame_width / 2, color=GRAY_D, stroke_width=6)
+        ground.shift(DOWN * 3.5)
+        self.add(ground)
+
+        # Ball at rest
+        ball = Dot(color=RED_E, radius=0.15).move_to(UP * 2)
+        self.play(FadeIn(ball))
+        self.wait(0.5)
+
+        # Gravity vector
+        gravity_arrow = Arrow(start=ball.get_center(), end=ball.get_center() + DOWN * 1.5, color=MAROON_E, buff=0)
+        g_label = MathTex("g", font_size=40, color=MAROON_E).next_to(gravity_arrow, RIGHT, buff=0.1)
+        g_value = MathTex("= 9.8 \\text{ m/s}^2", font_size=40, color=MAROON_E).next_to(g_label, RIGHT, buff=0.1)
+        
+        self.play(GrowArrow(gravity_arrow), Write(g_label))
+        self.wait(0.5)
+        self.play(Write(g_value))
+        self.wait(1)
+
+        # Animate the ball falling straight down
+        fall_path = Line(ball.get_center(), ground.get_center() + UP * ball.radius) # Lands on ground
+        
+        # Create multiple gravity arrows along the path
+        gravity_arrows_group = VGroup()
+        num_arrows = 5
+        for i in range(num_arrows):
+            pos = fall_path.point_from_proportion((i+0.5)/num_arrows)
+            arrow = Arrow(start=pos, end=pos + DOWN * 0.8, color=MAROON_E, buff=0, max_stroke_width_to_length_ratio=0.08)
+            gravity_arrows_group.add(arrow)
+
+        # Velocity vector to show acceleration
+        velocity_vector = Arrow(ball.get_center(), ball.get_center(), color=BLUE_E, buff=0, max_stroke_width_to_length_ratio=0.08)
+        v_label = MathTex("v", font_size=30, color=BLUE_E).next_to(velocity_vector, LEFT, buff=0.1)
+        
+        # Initial velocity is 0
+        initial_v_y = 0
+        g_val = 9.8 # m/s^2
+        
+        # Fix: Use ValueTracker for time
+        time_tracker = ValueTracker(0)
+
+        def update_velocity_vector(mob):
+            t = time_tracker.get_value() # Get time from tracker
+            current_v_y = initial_v_y - g_val * t # v = u + at
+            
+            # Scale for Manim arrow length (adjust factor as needed)
+            arrow_length = abs(current_v_y) * 0.15 
+            
+            # Ensure arrow points downwards
+            mob.set_points_by_ends(ball.get_center(), ball.get_center() + DOWN * arrow_length)
+            v_label.next_to(mob, LEFT, buff=0.1)
+
+        # Add ball and velocity vector to scene before animation
+        self.add(ball, velocity_vector, v_label)
+        velocity_vector.add_updater(update_velocity_vector)
+        
+        animation_duration = 2.5 # Match run_time
+        self.play(
+            ball.animate.move_to(fall_path.get_end()),
+            LaggedStart(*[GrowArrow(arrow) for arrow in gravity_arrows_group]),
+            time_tracker.animate.set_value(animation_duration), # Animate the time tracker
+            run_time=animation_duration, rate_func=rate_functions.ease_in_sine
+        )
+        velocity_vector.remove_updater(update_velocity_vector)
+        self.remove(velocity_vector, v_label) # Remove after animation
+        self.wait(1)
+
+        # Text about constant acceleration
+        constant_accel_text = Text(
+            "This acceleration is constant, always pointing downwards.",
+            font_size=32, color=BLACK
+        ).next_to(explanation, DOWN, buff=0.5)
+        self.play(Write(constant_accel_text))
+        self.wait(2)
+
+        self.play(
+            FadeOut(title),
+            FadeOut(explanation),
+            FadeOut(ball),
+            FadeOut(gravity_arrow),
+            FadeOut(g_label),
+            FadeOut(g_value),
+            FadeOut(gravity_arrows_group),
+            FadeOut(constant_accel_text),
+            FadeOut(ground) # Fade out the ground
+        )
+
+class HorizontalMotion(Scene):
+    def construct(self):
+        # Title
+        title = Text("Horizontal Motion: Unaffected", font_size=50, color=BLUE_D).to_edge(UP)
+        self.play(Write(title))
+        self.wait(0.5)
+
+        # Explanation text
+        explanation = Text(
+            "Without air resistance, horizontal velocity remains constant.",
+            font_size=32, color=BLACK
+        ).next_to(title, DOWN, buff=0.8)
+        self.play(Write(explanation))
+        self.wait(1)
+
+        # Ground line (Consistent style)
+        ground = Line(LEFT * config.frame_width / 2, RIGHT * config.frame_width / 2, color=GRAY_D, stroke_width=6)
+        ground.shift(DOWN * 3.5)
+        self.add(ground)
+
+        # Add faint vertical reference lines
+        num_ref_lines = 10
+        ref_lines = VGroup(*[
+            DashedLine(
+                np.array([x, -config.frame_height/2 + 0.5, 0]), 
+                np.array([x, config.frame_height/2 - 0.5, 0]), 
+                color=GRAY_C, stroke_width=1, dash_length=0.1
+            )
+            for x in np.linspace(-config.frame_width/2 + 1, config.frame_width/2 - 1, num_ref_lines)
+        ])
+        self.add(ref_lines)
+
+        # Ball
+        ball = Dot(color=RED_E, radius=0.15).move_to(LEFT * 5 + UP * 0.5)
+        self.play(FadeIn(ball))
+
+        # Horizontal velocity vector
+        v_x_arrow = Arrow(start=ball.get_center(), end=ball.get_center() + RIGHT * 1.5, color=GREEN_E, buff=0)
+        v_x_label = MathTex("v_x", font_size=40, color=GREEN_E).next_to(v_x_arrow, UP, buff=0.1)
+        self.play(GrowArrow(v_x_arrow), Write(v_x_label))
+        self.wait(0.5)
+
+        # Make v_x_arrow an updater that stays with the ball
+        def update_v_x_arrow_pos(mob):
+            mob.set_points_by_ends(ball.get_center(), ball.get_center() + RIGHT * 1.5)
+        
+        v_x_arrow.add_updater(update_v_x_arrow_pos)
+        v_x_label.add_updater(lambda m: m.next_to(v_x_arrow, UP, buff=0.1)) # Ensure label follows
+        
+        self.add(v_x_arrow, v_x_label) # Add updaters to scene
+        
+        self.play(
+            ball.animate.shift(RIGHT * 10),
+            run_time=5, rate_func=rate_functions.linear
+        )
+        
+        v_x_arrow.remove_updater(update_v_x_arrow_pos)
+        v_x_label.remove_updater(lambda m: m.next_to(v_x_arrow, UP, buff=0.1))
+        self.wait(1)
+
+        # Text about no horizontal force
+        no_force_text = Text(
+            "No horizontal forces mean no horizontal acceleration.",
+            font_size=32, color=BLACK
+        ).next_to(explanation, DOWN, buff=0.5)
+        self.play(Write(no_force_text))
+        self.wait(2)
+
+        self.play(
+            FadeOut(title),
+            FadeOut(explanation),
+            FadeOut(ball),
+            FadeOut(v_x_arrow),
+            FadeOut(v_x_label),
+            FadeOut(no_force_text),
+            FadeOut(ground),
+            FadeOut(ref_lines) # Fade out reference lines
+        )
+
+class VerticalMotion(Scene):
+    def construct(self):
+        # Title
+        title = Text("Vertical Motion: Gravity's Influence", font_size=50, color=BLUE_D).to_edge(UP)
+        self.play(Write(title))
+        self.wait(0.5)
+
+        # Explanation text
+        explanation = Text(
+            "Vertical velocity changes due to constant downward gravity.",
+            font_size=32, color=BLACK
+        ).next_to(title, DOWN, buff=0.8)
+        self.play(Write(explanation))
+        self.wait(1)
+
+        # Ground/Reference Line
+        ground_ref = Line(LEFT * config.frame_width / 2, RIGHT * config.frame_width / 2, color=GRAY_D, stroke_width=2, stroke_opacity=0.5)
+        ground_ref.shift(DOWN * 3) # Align with ball's initial y-position
+        self.add(ground_ref)
+
+        # Ball
+        ball = Dot(color=RED_E, radius=0.15).move_to(LEFT * 4 + DOWN * 3)
+        self.play(FadeIn(ball))
+
+        # Initial upward velocity
+        initial_v_y_arrow = Arrow(start=ball.get_center(), end=ball.get_center() + UP * 2, color=PURPLE_E, buff=0)
+        v_y_label = MathTex("v_y", font_size=40, color=PURPLE_E).next_to(initial_v_y_arrow, LEFT, buff=0.1)
+        self.play(GrowArrow(initial_v_y_arrow), Write(v_y_label))
+        self.wait(0.5)
+
+        # Simulate vertical motion
+        time_tracker = ValueTracker(0)
+        g = 9.8 # m/s^2
+        initial_v_y_mag = 10 # m/s (arbitrary for animation)
+        
+        # Scale for Manim coordinates
+        scale_factor = 0.3 # Adjust to fit screen
+
+        # Path tracer
+        path_tracer = TracedPath(ball.get_center, stroke_color=ORANGE, stroke_width=4)
+        self.add(path_tracer)
+
+        # Constant gravity indicator
+        gravity_indicator = Arrow(start=ball.get_center() + RIGHT * 0.5, end=ball.get_center() + RIGHT * 0.5 + DOWN * 0.5, color=MAROON_E, buff=0, max_stroke_width_to_length_ratio=0.08)
+        g_label_indicator = MathTex("g", font_size=25, color=MAROON_E).next_to(gravity_indicator, RIGHT, buff=0.1)
+        
+        # Max height marker - Fix: Use set_opacity()
+        max_height_y_offset = (initial_v_y_mag**2 / (2*g)) * scale_factor
+        max_height_marker_point = LEFT * 4 + DOWN * 3 + UP * max_height_y_offset
+        max_height_marker = Dot(color=YELLOW_E, radius=0.08).set_opacity(0).move_to(max_height_marker_point)
+        
+        def update_ball_pos(mob):
+            t = time_tracker.get_value()
+            y_offset = initial_v_y_mag * t * scale_factor - 0.5 * g * t**2 * scale_factor
+            mob.move_to(LEFT * 4 + DOWN * 3 + UP * y_offset)
+            
+        def update_v_y_arrow(mob):
+            t = time_tracker.get_value()
+            current_v_y = initial_v_y_mag - g * t
+            
+            # Scale for Manim arrow length
+            arrow_length = current_v_y * 0.2
+            
+            if arrow_length > 0:
+                mob.set_points_by_ends(ball.get_center(), ball.get_center() + UP * arrow_length)
+            else:
+                mob.set_points_by_ends(ball.get_center(), ball.get_center() + DOWN * abs(arrow_length))
+            
+            mob.set_color(PURPLE_E) # Ensure color consistency
+            v_y_label.next_to(mob, LEFT, buff=0.1) # Keep label next to arrow
+
+        def update_gravity_indicator(mob):
+            mob.set_points_by_ends(ball.get_center() + RIGHT * 0.5, ball.get_center() + RIGHT * 0.5 + DOWN * 0.5)
+            g_label_indicator.next_to(mob, RIGHT, buff=0.1)
+
+        def update_max_height_marker(mob):
+            t = time_tracker.get_value()
+            # Check if current time is close to time to peak
+            time_to_peak = initial_v_y_mag / g
+            if abs(t - time_to_peak) < 0.1: # Close to peak (v_y approx 0)
+                mob.set_opacity(1)
+            else:
+                mob.set_opacity(0)
+
+        ball.add_updater(update_ball_pos)
+        initial_v_y_arrow.add_updater(update_v_y_arrow)
+        gravity_indicator.add_updater(update_gravity_indicator)
+        g_label_indicator.add_updater(lambda m: m.next_to(gravity_indicator, RIGHT, buff=0.1))
+        max_height_marker.add_updater(update_max_height_marker)
+
+        self.add(ball, initial_v_y_arrow, gravity_indicator, g_label_indicator, max_height_marker) # Add updaters to scene
+        self.play(time_tracker.animate.set_value(2 * initial_v_y_mag / g), run_time=4, rate_func=rate_functions.linear)
+        
+        ball.remove_updater(update_ball_pos)
+        initial_v_y_arrow.remove_updater(update_v_y_arrow)
+        gravity_indicator.remove_updater(update_gravity_indicator)
+        g_label_indicator.remove_updater(lambda m: m.next_to(gravity_indicator, RIGHT, buff=0.1))
+        max_height_marker.remove_updater(update_max_height_marker)
+        self.wait(1)
+
+        # Text about gravity's effect
+        gravity_effect_text = Text(
+            "Gravity slows it down going up, and speeds it up going down.",
+            font_size=32, color=BLACK
+        ).next_to(explanation, DOWN, buff=0.5)
+        self.play(Write(gravity_effect_text))
+        self.wait(2)
+
+        self.play(
+            FadeOut(title),
+            FadeOut(explanation),
+            FadeOut(ball),
+            FadeOut(initial_v_y_arrow),
+            FadeOut(v_y_label),
+            FadeOut(gravity_effect_text),
+            FadeOut(ground_ref),
+            FadeOut(path_tracer),
+            FadeOut(gravity_indicator),
+            FadeOut(g_label_indicator),
+            FadeOut(max_height_marker)
+        )
+
+class CombiningMotions(Scene):
+    def construct(self):
+        # Title
+        title = Text("Putting It Together: The Parabolic Path", font_size=50, color=BLUE_D).to_edge(UP)
+        self.play(Write(title))
+        self.wait(0.5)
+
+        # Explanation text
+        explanation = Text(
+            "Horizontal and vertical motions combine to form a parabola.",
+            font_size=32, color=BLACK
+        ).next_to(title, DOWN, buff=0.8)
+        self.play(Write(explanation))
+        self.wait(1)
+
+        # Ground (Consistent style)
+        ground = Line(LEFT * config.frame_width / 2, RIGHT * config.frame_width / 2, color=GRAY_D, stroke_width=6)
+        ground.shift(DOWN * 3.5)
+        self.add(ground)
+
+        # Reference Grid
+        grid = NumberPlane(
+            x_range=[-8, 8, 1], y_range=[-4, 4, 1],
+            x_length=config.frame_width, y_length=config.frame_height,
+            background_line_style={"stroke_color": GRAY_C, "stroke_width": 1, "stroke_opacity": 0.4}
+        ).add_coordinates()
+        self.add(grid)
+
+        # Launch point
+        launch_point = LEFT * 6 + DOWN * 3.5
+        ball = Dot(color=RED_E, radius=0.15).move_to(launch_point)
+        self.play(FadeIn(ball))
+
+        # Initial velocity vector (resultant)
+        initial_v_mag = 25 # Increased magnitude for a larger path
+        angle = 45 * DEGREES
+        
+        initial_vx = initial_v_mag * np.cos(angle)
+        initial_vy = initial_v_mag * np.sin(angle)
+        
+        # Scale for Manim coordinates - adjusted to fit screen
+        scale_factor = 0.4 # Increased scale factor
+
+        v_total_arrow = Arrow(
+            start=launch_point,
+            end=launch_point + RIGHT * initial_vx * scale_factor + UP * initial_vy * scale_factor,
+            color=BLUE_E, buff=0
+        )
+        v_total_label = MathTex("v", font_size=40, color=BLUE_E).next_to(v_total_arrow, UP + RIGHT, buff=0.1)
+        self.play(GrowArrow(v_total_arrow), Write(v_total_label))
+        self.wait(0.5)
+
+        # Component vectors
+        v_x_arrow = Arrow(
+            start=launch_point,
+            end=launch_point + RIGHT * initial_vx * scale_factor,
+            color=GREEN_E, buff=0
+        )
+        v_x_label = MathTex("v_x", font_size=35, color=GREEN_E).next_to(v_x_arrow, DOWN, buff=0.1)
+
+        v_y_arrow = Arrow(
+            start=launch_point,
+            end=launch_point + UP * initial_vy * scale_factor,
+            color=PURPLE_E, buff=0
+        )
+        v_y_label = MathTex("v_y", font_size=35, color=PURPLE_E).next_to(v_y_arrow, LEFT, buff=0.1)
+
+        # Parallelogram to show vector addition
+        parallelogram_lines = VGroup(
+            DashedLine(launch_point + RIGHT * initial_vx * scale_factor, launch_point + RIGHT * initial_vx * scale_factor + UP * initial_vy * scale_factor, color=GRAY_A, stroke_width=2),
+            DashedLine(launch_point + UP * initial_vy * scale_factor, launch_point + RIGHT * initial_vx * scale_factor + UP * initial_vy * scale_factor, color=GRAY_A, stroke_width=2)
+        )
+        
+        self.play(
+            TransformFromCopy(v_total_arrow, v_x_arrow),
+            TransformFromCopy(v_total_arrow, v_y_arrow),
+            Write(v_x_label),
+            Write(v_y_label),
+            Create(parallelogram_lines) # Create the parallelogram
+        )
+        self.wait(0.5)
+        self.play(FadeOut(parallelogram_lines)) # Fade out the parallelogram
+        self.wait(0.5)
+
+        # Time tracker for animation
+        time_tracker = ValueTracker(0)
+        g = 9.8 # m/s^2
+
+        # Path tracer
+        path_tracer = TracedPath(ball.get_center, stroke_color=ORANGE, stroke_width=4)
+        self.add(path_tracer)
+
+        # Calculate peak height and position
+        max_height_y = (initial_vy**2 / (2*g)) * scale_factor
+        time_to_peak = initial_vy / g
+        peak_x_pos = launch_point[0] + initial_vx * time_to_peak * scale_factor
+        peak_point_coords = np.array([peak_x_pos, launch_point[1] + max_height_y, 0])
+        
+        peak_marker = Dot(peak_point_coords, color=YELLOW_E, radius=0.08)
+        peak_dashed_line = DashedLine(peak_point_coords, peak_point_coords[0] * RIGHT + ground.get_y() * UP, color=YELLOW_E, stroke_width=2)
+        self.add(peak_marker, peak_dashed_line) # Add these to the scene
+
+        def update_projectile(mob):
+            t = time_tracker.get_value()
+            x_pos = launch_point[0] + initial_vx * t * scale_factor
+            y_pos = launch_point[1] + (initial_vy * t - 0.5 * g * t**2) * scale_factor
+            mob.move_to(np.array([x_pos, y_pos, 0]))
+
+        def update_v_x_arrow(mob):
+            mob.set_points_by_ends(ball.get_center(), ball.get_center() + RIGHT * initial_vx * scale_factor)
+            
+        def update_v_x_label(mob):
+            mob.next_to(v_x_arrow, DOWN, buff=0.1)
+
+        def update_v_y_arrow(mob):
+            t = time_tracker.get_value()
+            current_vy = initial_vy - g * t
+            arrow_end = ball.get_center() + UP * current_vy * scale_factor
+            mob.set_points_by_ends(ball.get_center(), arrow_end)
+
+        def update_v_y_label(mob):
+            mob.next_to(v_y_arrow, LEFT, buff=0.1)
+            
+        def update_v_total_arrow(mob):
+            t = time_tracker.get_value()
+            current_vy = initial_vy - g * t
+            mob.set_points_by_ends(
+                ball.get_center(),
+                ball.get_center() + RIGHT * initial_vx * scale_factor + UP * current_vy * scale_factor
+            )
+
+        def update_v_total_label(mob):
+            # Visual Improvement: Adjust label positioning
+            mob.next_to(v_total_arrow, UP, buff=0.1) # Generally above the arrow
+            # Or, for more dynamic:
+            # mob.next_to(v_total_arrow.get_tip(), v_total_arrow.get_vector(), buff=0.1)
+
+        ball.add_updater(update_projectile)
+        v_x_arrow.add_updater(update_v_x_arrow)
+        v_y_arrow.add_updater(update_v_y_arrow)
+        v_total_arrow.add_updater(update_v_total_arrow)
+        v_x_label.add_updater(update_v_x_label)
+        v_y_label.add_updater(update_v_y_label)
+        v_total_label.add_updater(update_v_total_label)
+        
+        self.add(ball, v_x_arrow, v_y_arrow, v_total_arrow, v_x_label, v_y_label, v_total_label)
+
+        # Determine total flight time
+        flight_time = 2 * initial_vy / g
+        
+        # Camera movement updater
+        initial_camera_center = self.camera.frame.get_center()
+        def update_camera_frame(frame):
+            target_x = ball.get_center()[0]
+            # Limit camera movement to prevent going off-screen
+            new_x = np.clip(target_x, initial_camera_center[0] - 2, initial_camera_center[0] + 2)
+            frame.move_to(np.array([new_x, initial_camera_center[1], 0]))
+            
+        self.camera.frame.add_updater(update_camera_frame)
+        # Fix: Removed self.add(self.camera.frame) as it's not needed
+        # self.add(self.camera.frame) # Add camera frame to scene for updater to work
+
+        self.play(time_tracker.animate.set_value(flight_time), run_time=5, rate_func=rate_functions.linear)
+        
+        ball.remove_updater(update_projectile)
+        v_x_arrow.remove_updater(update_v_x_arrow)
+        v_y_arrow.remove_updater(update_v_y_arrow)
+        v_total_arrow.remove_updater(update_v_total_arrow)
+        v_x_label.remove_updater(update_v_x_label)
+        v_y_label.remove_updater(update_v_y_label)
+        v_total_label.remove_updater(update_v_total_label)
+        self.camera.frame.remove_updater(update_camera_frame)
+        self.wait(1)
+
+        # Text about parabola
+        parabola_text = Text(
+            "The combination results in a parabolic trajectory.",
+            font_size=32, color=BLACK
+        ).next_to(explanation, DOWN, buff=0.5)
+        self.play(Write(parabola_text))
+        self.wait(2)
+
+        self.play(
+            FadeOut(title),
+            FadeOut(explanation),
+            FadeOut(ball),
+            FadeOut(v_total_arrow),
+            FadeOut(v_total_label),
+            FadeOut(v_x_arrow),
+            FadeOut(v_x_label),
+            FadeOut(v_y_arrow),
+            FadeOut(v_y_label),
+            FadeOut(path_tracer),
+            FadeOut(parabola_text),
+            FadeOut(ground),
+            FadeOut(grid),
+            FadeOut(peak_marker),
+            FadeOut(peak_dashed_line)
+        )
+
+class KeyConcepts(Scene):
+    def construct(self):
+        # Title
+        title = Text("Key Concepts of Projectile Motion", font_size=50, color=BLUE_D).to_edge(UP)
+        self.play(Write(title))
+        self.wait(0.5)
+
+        # Ground (Consistent style)
+        ground = Line(LEFT * config.frame_width / 2, RIGHT * config.frame_width / 2, color=GRAY_D, stroke_width=6)
+        ground.shift(DOWN * 3.5)
+        self.add(ground)
+
+        # Projectile path
+        launch_point = LEFT * 6 + DOWN * 3.5
+        end_point = RIGHT * 6 + DOWN * 3.5
+        peak_point = UP * 1.5 + RIGHT * 0
+        
+        path = ArcBetweenPoints(launch_point, end_point, angle=-PI/2) # Approximates a parabola
+        path.set_color(ORANGE).set_stroke(width=4)
+        self.play(Create(path))
+        self.wait(0.5)
+
+        # Peak point dot
+        peak_dot = Dot(peak_point, color=RED_E, radius=0.1)
+        self.play(FadeIn(peak_dot))
+        self.wait(0.5)
+
+        # Initial Velocity and Angle
+        v0_arrow = Arrow(launch_point, launch_point + UP * 2 + RIGHT * 2, color=BLUE_E, buff=0)
+        v0_label = MathTex("v_0", font_size=40, color=BLUE_E).next_to(v0_arrow, UP + LEFT, buff=0.1)
+        angle_arc = Arc(radius=0.7, start_angle=0, angle=v0_arrow.get_angle(), arc_center=launch_point, color=BLUE_E)
+        theta_label = MathTex("\\theta", font_size=35, color=BLUE_E).next_to(angle_arc, DOWN + RIGHT * 0.5, buff=0.1)
+        
+        initial_velocity_group = VGroup(v0_arrow, v0_label, angle_arc, theta_label)
+        self.play(
+            GrowArrow(v0_arrow),
+            Create(angle_arc),
+            Write(v0_label),
+            Write(theta_label)
+        )
+        self.wait(1)
+        
+        # Key concepts text - Corrected for layout and line breaking
+        initial_velocity_text = Text("1. Initial Velocity (v₀) & Launch Angle (θ)", font_size=32, color=BLACK)
+        max_height_text = Text("2. Maximum Height (H)", font_size=32, color=BLACK)
+        range_text = Text("3. Range (R)", font_size=32, color=BLACK)
+        conclusion_text = Text(
+            "Understanding these components helps\npredict projectile trajectories.", # Visual Improvement: Added line break
+            font_size=35, color=BLUE_D,
+        )
+
+        # Group the texts for consistent left alignment and vertical spacing
+        key_concepts_texts_group = VGroup(
+            initial_velocity_text,
+            max_height_text,
+            range_text,
+            conclusion_text
+        ).arrange(DOWN, buff=0.5, aligned_edge=LEFT)
+
+        # Position the entire group to the left edge, with a buffer, and shift up
+        key_concepts_texts_group.to_edge(LEFT, buff=0.5).shift(UP*2.5)
+
+        self.play(
+            Write(initial_velocity_text),
+            Flash(initial_velocity_group, flash_radius=0.8, line_stroke_width=3, color=YELLOW_E)
+        )
+        self.wait(1)
+
+        # Maximum Height (H)
+        max_height_line = DashedLine(peak_point, peak_point[0] * RIGHT + ground.get_y() * UP, color=RED_E)
+        max_height_label = MathTex("H", font_size=40, color=RED_E).next_to(max_height_line, LEFT, buff=0.1)
+        
+        self.play(Create(max_height_line), Write(max_height_label))
+        self.wait(1)
+
+        self.play(
+            Write(max_height_text),
+            Flash(VGroup(max_height_line, max_height_label, peak_dot), flash_radius=0.8, line_stroke_width=3, color=YELLOW_E)
+        )
+        self.wait(1)
+
+        # Range (R)
+        range_line = DashedLine(launch_point, end_point, color=GREEN_E)
+        range_label = MathTex("R", font_size=40, color=GREEN_E).next_to(range_line, DOWN, buff=0.1)
+        
+        self.play(Create(range_line), Write(range_label))
+        self.wait(1)
+
+        self.play(
+            Write(range_text),
+            Flash(VGroup(range_line, range_label), flash_radius=0.8, line_stroke_width=3, color=YELLOW_E)
+        )
+        self.wait(1)
+        
+        # Concluding remark
+        self.play(Write(conclusion_text))
+        self.wait(2)
+
+        self.play(
+            FadeOut(title),
+            FadeOut(ground),
+            FadeOut(path),
+            FadeOut(initial_velocity_group),
+            FadeOut(initial_velocity_text),
+            FadeOut(max_height_line),
+            FadeOut(max_height_label),
+            FadeOut(max_height_text),
+            FadeOut(range_line),
+            FadeOut(range_label),
+            FadeOut(range_text),
+            FadeOut(conclusion_text),
+            FadeOut(peak_dot) # Fade out peak dot
+        )
+</video_code>
+
+# Execution Logs:
+<execution_logs>
+<IntroProjectileMotion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:54:50] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_1569897095_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_1123671985)                                  
+[11/09/25 17:54:51] INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_1073541999_805072192.mp4'                          
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_23478867_3095406569.mp4'                           
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_619355950)                                  
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2328458017_3024683503)                                 
+[11/09/25 17:54:52] INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1915195537_4099749644)                                 
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_489360497_3805415139)                                  
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1077244729_3075512072)                                 
+                    INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_355639780)                                  
+                    INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_900595053_1149392965)                                  
+                    INFO     Animation 11 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_789064381_3507943507)                                  
+                    INFO     Animation 12 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_828564897_672992755)                                   
+[11/09/25 17:54:53] INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/IntroProjectileMotion.mp4'                                     
+                                                                                              
+                    INFO     Rendered IntroProjectileMotion                       scene.py:255
+                             Played 13 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('What is Projectile Motion?')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 2: Write(Text('The motion of an object thrown or projected into the air,')):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 2: Write(Text('The motion of an object thrown or projected into the air,')):  73%|███████▎  | 22/30 [00:00<00:00, 214.43it/s]
+                                                                                                                                       
+
+Animation 3: Write(Text('subject only to the acceleration of gravity.')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                                
+
+Animation 5: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 6: Create(VGroup of 2 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 7: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 8: FadeIn(Dot), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                     
+
+Animation 10: FadeIn(Text('Subject ONLY to gravity')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 12: FadeOut(Text('What is Projectile Motion?')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                      
+
+	</STDERR>
+</IntroProjectileMotion>
+
+<GravitysRole>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:54:53] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_2098215112_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_556291679)                                   
+[11/09/25 17:54:54] INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2020219817_2684050399)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_509804891)                                  
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1007759958_2025396036)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_1499229925)                                  
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_3098720757_2660181228)                                 
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_926259125)                                   
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1994313012_1307852739)                                 
+                    INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_3372493525)                                 
+[11/09/25 17:54:55] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_2216754513_580889291.mp4'                                   
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_2631580503_1085891495.mp4'                                  
+[11/09/25 17:54:56] INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_245829985_1994009428.mp4'                                   
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_789064381_1879080699.mp4'                                   
+                    INFO     Animation 14 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_2072194788_827088283.mp4'                                   
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/GravitysRole.mp4'                                              
+                                                                                              
+                    INFO     Rendered GravitysRole                                scene.py:255
+                             Played 15 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Constant Pull of Gravity')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                               
+
+Animation 2: Write(Text('Gravity acts downwards, constantly accelerating objects.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                           
+
+Animation 4: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 6: GrowArrow(Arrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                          
+
+Animation 8: Write(MathTex('= 9.8 \\text{ m/s}^2')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                          
+
+Animation 10: _MethodAnimation(Dot), etc.:   0%|          | 0/38 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 12: Write(Text('This acceleration is constant, always pointing downwards.')):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 12: Write(Text('This acceleration is constant, always pointing downwards.')):  77%|███████▋  | 23/30 [00:00<00:00, 226.46it/s]
+                                                                                                                                        
+
+Animation 14: FadeOut(Text('The Constant Pull of Gravity')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 14: FadeOut(Text('The Constant Pull of Gravity')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 77.14it/s]
+                                                                                                                 
+
+	</STDERR>
+</GravitysRole>
+
+<HorizontalMotion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:54:57] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_3127871403_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_1635559341)                                  
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_3897548605_2510752340)                                 
+[11/09/25 17:54:58] INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_2342593844)                                 
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1263224837_3258744913)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_818150215_689512730)                                   
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_1245297869)                                  
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_3087257754_156471054)                                  
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_2184141392)                                 
+[11/09/25 17:54:59] INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_532949869_210324074)                                   
+                    INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_789064381_404609751)                                   
+                    INFO     Animation 11 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_1979111416_2645933166)                                 
+[11/09/25 17:55:00] INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/HorizontalMotion.mp4'                                          
+                                                                                              
+                    INFO     Rendered HorizontalMotion                            scene.py:255
+                             Played 12 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Horizontal Motion: Unaffected')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                
+
+Animation 2: Write(Text('Without air resistance, horizontal velocity remains constant.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                
+
+Animation 4: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 5: GrowArrow(Arrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                          
+
+Animation 7: _MethodAnimation(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                         
+
+Animation 9: Write(Text('No horizontal forces mean no horizontal acceleration.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                        
+
+Animation 11: FadeOut(Text('Horizontal Motion: Unaffected')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                         
+
+	</STDERR>
+</HorizontalMotion>
+
+<VerticalMotion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:55:00] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_3714922814_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_4281533882)                                  
+[11/09/25 17:55:01] INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2984605665_3847305380)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_1175871484)                                 
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1170015226_2420219869)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1887878075_4076547958)                                 
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_679681775)                                   
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_1206058459_3495528390.mp4'                                
+[11/09/25 17:55:02] INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_2807652955_1454678390.mp4'                                
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_3225834142_2101706797.mp4'                                
+[11/09/25 17:55:03] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_2232573245_2040768646.mp4'                                
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_4100106403_2331775000.mp4'                                
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/VerticalMotion.mp4'                                            
+                                                                                              
+                    INFO     Rendered VerticalMotion                              scene.py:255
+                             Played 12 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text("Vertical Motion: Gravity's Influence")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                       
+
+Animation 2: Write(Text('Vertical velocity changes due to constant downward gravity.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                              
+
+Animation 4: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 5: GrowArrow(Arrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                          
+
+Animation 7: _MethodAnimation(ValueTracker):   0%|          | 0/60 [00:00<?, ?it/s]
+                                                                                   
+
+Waiting 8:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                 
+
+Animation 9: Write(Text('Gravity slows it down going up, and speeds it up going down.')):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 9: Write(Text('Gravity slows it down going up, and speeds it up going down.')):  73%|███████▎  | 22/30 [00:00<00:00, 219.08it/s]
+                                                                                                                                          
+
+Waiting 10:   0%|          | 0/30 [00:00<?, ?it/s]
+Waiting 10:  63%|██████▎   | 19/30 [00:00<00:00, 182.38it/s]
+                                                            
+
+Animation 11: FadeOut(Text("Vertical Motion: Gravity's Influence")), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 11: FadeOut(Text("Vertical Motion: Gravity's Influence")), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 73.03it/s]
+                                                                                                                         
+
+	</STDERR>
+</VerticalMotion>
+
+<CombiningMotions>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:55:04] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_2954894281_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_875455228)                                   
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_45899811_339961839)                                    
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_1951917833)                                 
+[11/09/25 17:55:05] INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_3648788982_695420274)                                  
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_3215279704_3210191750)                                 
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_851263180)                                   
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/CombiningMotions/4                         
+                             04203794_1555372237_2058870578.mp4'                              
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_313232593)                                   
+[11/09/25 17:55:06] INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1042236191_4202596813)                                 
+                    INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_233831863_3717310316)                                  
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Putting It Together: The Parabolic Path')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                          
+
+Animation 2: Write(Text('Horizontal and vertical motions combine to form a parabola.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                              
+
+Animation 4: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 5: GrowArrow(Arrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                          
+
+Animation 7: TransformFromCopy(Arrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 9: FadeOut(VGroup of 2 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                    
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148 │
+│ a4f3f3153/video.py:562 in construct                                                        │
+│                                                                                            │
+│   559 │   │   flight_time = 2 * initial_vy / g                                             │
+│   560 │   │                                                                                │
+│   561 │   │   # Camera movement updater                                                    │
+│ ❱ 562 │   │   initial_camera_center = self.camera.frame.get_center()                       │
+│   563 │   │   def update_camera_frame(frame):                                              │
+│   564 │   │   │   target_x = ball.get_center()[0]                                          │
+│   565 │   │   │   # Limit camera movement to prevent going off-screen                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+AttributeError: 'Camera' object has no attribute 'frame'
+
+	</STDERR>
+</CombiningMotions>
+
+<KeyConcepts>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:55:06] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_280489478_223132457)                                  
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_2230953943)                                  
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_316799050_2261085448)                                  
+[11/09/25 17:55:07] INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_3913851369)                                  
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2225882015_3851386383)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_67500774)                                    
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1725207055_3263177358)                                 
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_882063936)                                  
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_3352805231_756595621.mp4'                                    
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_3689129091.mp4'                                   
+[11/09/25 17:55:08] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_277681254_1356501266.mp4'                                    
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_14816842.mp4'                                     
+                    INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_358671574_3732269303.mp4'                                    
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_1289269116.mp4'                                   
+                    INFO     Animation 14 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2700324443_1897788566.mp4'                                   
+[11/09/25 17:55:09] INFO     Animation 15 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_2408544595.mp4'                                   
+                    INFO     Animation 16 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2552182239_2314707172.mp4'                                   
+                    INFO     Animation 17 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_1917965113.mp4'                                   
+[11/09/25 17:55:10] INFO     Animation 18 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2542450786_1458624404.mp4'                                   
+                    INFO     Animation 19 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_789064381_2530071689.mp4'                                    
+[11/09/25 17:55:11] INFO     Animation 20 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_3607178501_2483429016.mp4'                                   
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/KeyConcepts.mp4'                                               
+                                                                                              
+                    INFO     Rendered KeyConcepts                                 scene.py:255
+                             Played 21 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Key Concepts of Projectile Motion')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 2: Create(ArcBetweenPoints):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                            
+
+Animation 4: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 6: GrowArrow(Arrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                          
+
+Animation 8: Write(Text('1. Initial Velocity (v₀) & Launch Angle (θ)')), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 8: Write(Text('1. Initial Velocity (v₀) & Launch Angle (θ)')), etc.:  93%|█████████▎| 28/30 [00:00<00:00, 270.78it/s]
+                                                                                                                               
+
+Animation 10: Create(DashedLine), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                              
+
+Animation 12: Write(Text('2. Maximum Height (H)')), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                
+
+Animation 14: Create(DashedLine), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                              
+
+Animation 16: Write(Text('3. Range (R)')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                       
+
+Animation 18: Write(Text('Understanding these components helps\npredict projectile trajectories.')):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 18: Write(Text('Understanding these components helps\npredict projectile trajectories.')):  67%|██████▋   | 20/30 [00:00<00:00, 196.68it/s]
+                                                                                                                                                     
+
+Animation 20: FadeOut(Text('Key Concepts of Projectile Motion')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 20: FadeOut(Text('Key Concepts of Projectile Motion')), etc.:  40%|████      | 6/15 [00:00<00:00, 53.96it/s]
+Animation 20: FadeOut(Text('Key Concepts of Projectile Motion')), etc.:  80%|████████  | 12/15 [00:00<00:00, 53.47it/s]
+                                                                                                                       
+
+	</STDERR>
+</KeyConcepts>
+
+
+</execution_logs>
+
+There also may be images provided to you. If so, PRIORITIZE VISUAL INSPECTION for layout issues.
+
+CRITICAL LAYOUT INSPECTION CHECKLIST:
+
+1. TEXT OVERLAP DETECTION:
+   - Check if any text elements overlap in the images
+   - Look for text that appears cut off or partially visible
+   - Verify spacing between text elements (minimum 0.4 units)
+   - Solution: Use VGroup with .arrange(DOWN, buff=0.5) or increase buff value
+
+2. OUT-OF-SCREEN DETECTION:
+   - Check if any text extends beyond visible screen area
+   - Look for text positioned at y > 3.5 or y < -3.5
+   - Look for text positioned at x > 6.5 or x < -6.5
+   - Solution: Use .to_edge() with buff parameter or move_to() with safe coordinates
+
+3. TEXT SCALING ISSUES:
+   - Check if text is too large (scale > 1.0)
+   - Check if text is too small to read (scale < 0.4)
+   - Check if text width exceeds 12 units
+   - Solution: Adjust scale to 0.5-0.9 range, split long text into multiple lines
+
+4. POSITIONING ERRORS:
+   - Check if title is not at the top (should use .to_edge(UP, buff=0.5))
+   - Check if elements use unsafe .next_to() without bounds checking
+   - Check if manual positioning uses coordinates outside safe zone
+   - Solution: Use .to_edge(), .move_to(ORIGIN), or VGroup.arrange()
+
+5. GROUPING ISSUES:
+   - Check if multiple related elements are not grouped in VGroup
+   - Check if elements are positioned individually instead of as a group
+   - Solution: Wrap related elements in VGroup and position the group
+
+LAYOUT FIX PATTERNS:
+
+Pattern 1 - Fix Overlapping Text:
+BEFORE (BAD):
+```python
+text1 = Text("Line 1").move_to(UP)
+text2 = Text("Line 2").move_to(UP * 0.5)  # Too close!
+```
+AFTER (GOOD):
+```python
+texts = VGroup(
+    Text("Line 1"),
+    Text("Line 2")
+).arrange(DOWN, buff=0.5).move_to(UP)
+```
+
+Pattern 2 - Fix Out-of-Screen:
+BEFORE (BAD):
+```python
+title = Text("Title").move_to(UP * 4)  # Out of screen!
+```
+AFTER (GOOD):
+```python
+title = Text("Title").to_edge(UP, buff=0.5)  # Safe positioning
+```
+
+Pattern 3 - Fix Text Too Large:
+BEFORE (BAD):
+```python
+text = Text("Very long text that will definitely go off screen")
+```
+AFTER (GOOD):
+```python
+text = Text("Very long text that will\nbe split into multiple lines").scale(0.7)
+```
+
+Pattern 4 - Fix Unsafe next_to():
+BEFORE (BAD):
+```python
+item1 = Text("Item 1").move_to(UP * 2)
+item2 = Text("Item 2").next_to(item1, DOWN)  # Might go out of bounds
+item3 = Text("Item 3").next_to(item2, DOWN)
+```
+AFTER (GOOD):
+```python
+items = VGroup(
+    Text("Item 1"),
+    Text("Item 2"),
+    Text("Item 3")
+).arrange(DOWN, buff=0.5).move_to(UP)
+```
+
+REVIEW PRIORITIES (IN ORDER):
+
+1. CRITICAL - Layout Issues (text overlap, out-of-screen)
+2. HIGH - Syntax errors and runtime errors
+3. MEDIUM - Animation timing and pacing
+4. LOW - Code style and optimization
+
+REVIEW OUTPUT FORMAT:
+
+Provide your review in this structure:
+
+## Layout Issues Found:
+[List any text overlap or out-of-screen issues with specific line numbers]
+
+## Syntax/Runtime Errors:
+[List any code errors]
+
+## Recommended Fixes:
+[Provide specific code changes with before/after examples]
+
+## Visual Improvements:
+[Suggest enhancements for better visual appeal]
+
+IMPORTANT RULES:
+- Do NOT repeat issues already mentioned in <previous_reviews> unless they remain unfixed
+- Focus on ACTIONABLE feedback with specific code examples
+- Prioritize layout issues above all else
+- Do NOT suggest using external resources (SVGs, images, other libraries)
+- Only suggest features from Manim Community v0.19.0
+
+Conduct your review now, focusing on layout correctness first.

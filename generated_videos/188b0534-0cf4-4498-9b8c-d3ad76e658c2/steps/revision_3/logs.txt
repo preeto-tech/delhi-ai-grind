@@ -1,0 +1,1462 @@
+<Intro>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:06:59] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/1185818                         
+                             338_1311033604_4128332                         
+                             199.mp4'                                       
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_3780948704_17517050                         
+                             72.mp4'                                        
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_2754404468_15003068                         
+                             68.mp4'                                        
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_3394500337_18188810                         
+                             13.mp4'                                        
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_4212376585_34817857                         
+                             49.mp4'                                        
+                    INFO     Animation 5 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_2938093057_23932518                         
+                             10.mp4'                                        
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_3394500337_33932635                         
+                             43.mp4'                                        
+                    INFO     Animation 7 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_84632982_3981060844                         
+                             .mp4'                                          
+                    INFO     Animation 8 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_873334791_935749491                         
+                             .mp4'                                          
+[11/09/25 06:07:00] INFO     Animation 9 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_3394500337_18183784                         
+                             20.mp4'                                        
+                    INFO     Animation 10 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_3514328035_38103609                         
+                             67.mp4'                                        
+                    INFO     Animation 11 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_3394500337_72225914                         
+                             0.mp4'                                         
+                    INFO     Animation 12 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_4217992463_78798882                         
+                             7.mp4'                                         
+                    INFO     Animation 13 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_813559574_327653143                         
+                             6.mp4'                                         
+                    INFO     Animation 14 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_3394500337_18094964                         
+                             40.mp4'                                        
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Intro.mp4'                          
+                                                                            
+                    INFO     Rendered Intro                     scene.py:255
+                             Played 15 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Pythagorean Theorem')):   0%|          | 0/23 [00:00<?, ?it/s]
+                                                                                      
+
+Animation 1: Write(Tex('In a right-angled triangle,')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 2: Indicate(VGroup of 0 submobject):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 4: Write(Tex('the square of the hypotenuse')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                               
+
+Animation 5: Indicate(VGroup of 0 submobject):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 7: Write(Tex('is equal to the sum of the squares')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                     
+
+Animation 8: Indicate(VGroup of 1 submobjects):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                                     
+
+Animation 10: Write(Tex('of the other two sides.')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                           
+
+Animation 13: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+	</STDERR>
+</Intro>
+
+<RightAngledTriangle>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:07:01] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/1185818338_1798                         
+                             331528_4277472345.mp4'                         
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_11497                         
+                             85806_3081301069.mp4'                          
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_33073                         
+                             91703_2594102139.mp4'                          
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_31696                         
+                             74372_22103590.mp4'                            
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_37982                         
+                             70140_2647979156.mp4'                          
+                    INFO     Animation 5 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_95311                         
+                             6101_1307600348.mp4'                           
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_16992                         
+                             52412_4205278585.mp4'                          
+                    INFO     Animation 7 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_11076                         
+                             10211_4205278585.mp4'                          
+                    INFO     Animation 8 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_17252                         
+                             1110_615454958.mp4'                            
+                    INFO     Animation 9 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_38842                         
+                             15219_2354954075.mp4'                          
+                    INFO     Animation 10 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_85492                         
+                             8688_1049080341.mp4'                           
+                    INFO     Animation 11 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_42179                         
+                             92463_1525702907.mp4'                          
+                    INFO     Animation 12 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_14907                         
+                             78573_61552877.mp4'                            
+[11/09/25 06:07:02] INFO     Animation 13 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_16134                         
+                             14261_133667063.mp4'                           
+                    INFO     Animation 14 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_26975                         
+                             18174_3756209928.mp4'                          
+                    INFO     Animation 15 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_29643                         
+                             12479_3102991627.mp4'                          
+                    INFO     Animation 16 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_38984                         
+                             44177_2163878856.mp4'                          
+                    INFO     Animation 17 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_37513                         
+                             24973_3478373664.mp4'                          
+                    INFO     Animation 18 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_28443                         
+                             60058_549382600.mp4'                           
+                    INFO     Animation 19 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_13222                         
+                             62809_2689653504.mp4'                          
+                    INFO     Animation 20 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_33945                         
+                             00337_1922757445.mp4'                          
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/RightAngled                         
+                             Triangle.mp4'                                  
+                                                                            
+                    INFO     Rendered RightAngledTriangle       scene.py:255
+                             Played 21 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Right-Angled Triangle')):   0%|          | 0/23 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 1: GrowFromPoint(Line), etc.:   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                              
+
+Animation 2: GrowFromPoint(Line), etc.:   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                              
+
+Animation 3: GrowFromPoint(Line), etc.:   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                              
+
+Animation 4: _MethodAnimation(Polygon):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                             
+
+Animation 5: Create(RightAngle):   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                       
+
+Animation 6: _MethodAnimation(RightAngle):   0%|          | 0/5 [00:00<?, ?it/s]
+                                                                                
+
+Animation 7: _MethodAnimation(RightAngle):   0%|          | 0/5 [00:00<?, ?it/s]
+                                                                                
+
+Animation 8: Write(Tex('a')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                         
+
+Animation 9: Write(Tex('b')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                         
+
+Animation 10: Write(Tex('c')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                          
+
+Animation 12: Transform(Tex('a')):   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                         
+
+Animation 13: Indicate(Line):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                   
+
+Animation 14: Transform(Tex('b')):   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                         
+
+Animation 15: Indicate(Line):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                   
+
+Animation 16: Transform(Tex('c')):   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                         
+
+Animation 17: Indicate(Line):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                   
+
+Animation 19: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+	</STDERR>
+</RightAngledTriangle>
+
+<TheoremExplanation>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:07:03] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/1185818338_24767                         
+                             69271_1078197257.mp4'                          
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_445258                         
+                             761_1904428955.mp4'                            
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_239792                         
+                             6189_849655665.mp4'                            
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_325320                         
+                             1101_2200952554.mp4'                           
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_202917                         
+                             5736_2318041107.mp4'                           
+                    INFO     Animation 5 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_421799                         
+                             2463_145160260.mp4'                            
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_862640                         
+                             974_1214428800.mp4'                            
+[11/09/25 06:07:04] INFO     Animation 7 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_421799                         
+                             2463_3068172127.mp4'                           
+                    INFO     Animation 8 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_266512                         
+                             2185_596504990.mp4'                            
+                    INFO     Animation 9 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_284436                         
+                             0058_4288595348.mp4'                           
+                    INFO     Animation 10 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_291906                         
+                             9739_1593227796.mp4'                           
+                    INFO     Animation 11 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_339450                         
+                             0337_1157148825.mp4'                           
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/TheoremExpl                         
+                             anation.mp4'                                   
+                                                                            
+                    INFO     Rendered TheoremExplanation        scene.py:255
+                             Played 12 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Pythagorean Theorem: $a^2 + b^2 = c^2$')):   0%|          | 0/23 [00:00<?, ?it/s]
+                                                                                                         
+
+Animation 1: GrowFromCenter(Square), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 2: GrowFromCenter(Square), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 3: GrowFromCenter(Square), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 4: Write(SingleStringMathTex('+')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                                         
+
+Animation 6: Transform(Square), etc.:   0%|          | 0/23 [00:00<?, ?it/s]
+                                                                            
+
+Animation 8: _MethodAnimation(Square), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 10: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+	</STDERR>
+</TheoremExplanation>
+
+<Example>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:07:05] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/11858                         
+                             18338_1786137409_85247                         
+                             3428.mp4'                                      
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_1271627467_102888                         
+                             6861.mp4'                                      
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_4136282257_307858                         
+                             3158.mp4'                                      
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_1366768520_202342                         
+                             4025.mp4'                                      
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_2357822231_183373                         
+                             760.mp4'                                       
+                    INFO     Animation 5 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3205068696_779413                         
+                             266.mp4'                                       
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3675508449_286773                         
+                             2514.mp4'                                      
+                    INFO     Animation 7 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3946559946_151287                         
+                             2523.mp4'                                      
+                    INFO     Animation 8 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_2076101940_224281                         
+                             5919.mp4'                                      
+                    INFO     Animation 9 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3169399472_417192                         
+                             203.mp4'                                       
+                    INFO     Animation 10 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3394500337_344568                         
+                             4183.mp4'                                      
+                    INFO     Animation 11 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_311654667_3495986                         
+                             497.mp4'                                       
+                    INFO     Animation 12 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3308701835_111782                         
+                             9788.mp4'                                      
+                    INFO     Animation 13 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3548190961_451667                         
+                             634.mp4'                                       
+                    INFO     Animation 14 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_1825231639_341889                         
+                             3220.mp4'                                      
+                    INFO     Animation 15 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_4217992463_558168                         
+                             178.mp4'                                       
+                    INFO     Animation 16 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_2663090943_705463                         
+                             132.mp4'                                       
+                    INFO     Animation 17 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3394500337_360624                         
+                             5538.mp4'                                      
+                    INFO     Animation 18 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_1751927333_375504                         
+                             4798.mp4'                                      
+                    INFO     Animation 19 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3394500337_155282                         
+                             2047.mp4'                                      
+[11/09/25 06:07:06] INFO     Animation 20 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_4112219240_684465                         
+                             749.mp4'                                       
+                    INFO     Animation 21 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3515385274_627642                         
+                             672.mp4'                                       
+                    INFO     Animation 22 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3394500337_899238                         
+                             862.mp4'                                       
+                    INFO     Animation 23 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_2311610985_344734                         
+                             1197.mp4'                                      
+                    INFO     Animation 24 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3394500337_699033                         
+                             662.mp4'                                       
+                    INFO     Animation 25 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_365535531_2463609                         
+                             588.mp4'                                       
+                    INFO     Animation 26 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3394500337_484610                         
+                             797.mp4'                                       
+                    INFO     Animation 27 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_83112786_17788719                         
+                             2.mp4'                                         
+                    INFO     Animation 28 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_4217992463_227470                         
+                             8955.mp4'                                      
+                    INFO     Animation 29 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_2102136770_206147                         
+                             5899.mp4'                                      
+                    INFO     Animation 30 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_777474106_1953433                         
+                             652.mp4'                                       
+                    INFO     Animation 31 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_1441123249_373229                         
+                             2859.mp4'                                      
+                    INFO     Animation 32 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_2844360058_486648                         
+                             071.mp4'                                       
+[11/09/25 06:07:07] INFO     Animation 33 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_2753078992_316936                         
+                             7023.mp4'                                      
+                    INFO     Animation 34 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3394500337_117161                         
+                             744.mp4'                                       
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Example.mp4                         
+                             '                                              
+                                                                            
+                    INFO     The partial movie      scene_file_writer.py:856
+                             directory is full (>                           
+                             100 files). Therefore,                         
+                             manim has removed the                          
+                             21 oldest file(s). You                         
+                             can change this                                
+                             behaviour by changing                          
+                             max_files_cached in                            
+                             config.                                        
+                    INFO     Rendered Example                   scene.py:255
+                             Played 35 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Example')):   0%|          | 0/23 [00:00<?, ?it/s]
+                                                                          
+
+Animation 1: Create(Line):   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                 
+
+Animation 2: Create(Line):   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                 
+
+Animation 3: Create(Line):   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                 
+
+Animation 4: _MethodAnimation(Polygon):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                             
+
+Animation 5: Create(RightAngle):   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                       
+
+Animation 6: _MethodAnimation(RightAngle):   0%|          | 0/5 [00:00<?, ?it/s]
+                                                                                
+
+Animation 7: Write(Tex('a')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                         
+
+Animation 8: Write(Tex('b')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                         
+
+Animation 9: Write(Tex('c')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                         
+
+Animation 11: TransformMatchingTex(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 12: Write(Tex('a = 4')):   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                         
+
+Animation 13: Write(Tex('b = 3')):   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                         
+
+Animation 14: Write(Tex('c = ?')):   0%|          | 0/11 [00:00<?, ?it/s]
+                                                                         
+
+Animation 16: Write(MathTex('a^2 + b^2 = c^2')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                       
+
+Animation 18: TransformMatchingTex(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 20: Indicate(SingleStringMathTex('4^2')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                
+
+Animation 21: TransformMatchingTex(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 23: TransformMatchingTex(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 25: TransformMatchingTex(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 27: TransformMatchingTex(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 29: Transform(Tex('c = ?')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                             
+
+Animation 30: Indicate(Tex('5')):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                       
+
+Animation 31: Transform(Tex('5')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                         
+
+Animation 33: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+	</STDERR>
+</Example>
+
+<Conclusion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:07:08] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/11                         
+                             85818338_2990343903_30                         
+                             92459229.mp4'                                  
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3630332348_463                         
+                             847352.mp4'                                    
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_2098854639_207                         
+                             3046205.mp4'                                   
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3394500337_352                         
+                             9709971.mp4'                                   
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_2902659076_262                         
+                             5455938.mp4'                                   
+                    INFO     Animation 5 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3394500337_132                         
+                             411010.mp4'                                    
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_2330863276_304                         
+                             556108.mp4'                                    
+[11/09/25 06:07:09] INFO     Animation 7 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3394500337_399                         
+                             407581.mp4'                                    
+                    INFO     Animation 8 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_307290544_5482                         
+                             58483.mp4'                                     
+                    INFO     Animation 9 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3394500337_968                         
+                             755238.mp4'                                    
+                    INFO     Animation 10 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_2552855209_297                         
+                             7300063.mp4'                                   
+                    INFO     Animation 11 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_953716900_2706                         
+                             899483.mp4'                                    
+                    INFO     Animation 12 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3394500337_901                         
+                             50494.mp4'                                     
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Conclusion.                         
+                             mp4'                                           
+                                                                            
+                    INFO     Rendered Conclusion                scene.py:255
+                             Played 13 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Conclusion')):   0%|          | 0/23 [00:00<?, ?it/s]
+                                                                             
+
+Animation 1: Create(SurroundingRectangle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 2: Write(Tex('The Pythagorean Theorem is a fundamental concept')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                                   
+
+Animation 4: Write(Tex('in geometry and has numerous applications')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                            
+
+Animation 6: Write(Tex('in various fields such as engineering,')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                         
+
+Animation 8: Write(Tex('navigation, and computer graphics.')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                     
+
+Animation 11: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 11: FadeOut(Group):  73%|███████▎  | 11/15 [00:00<00:00, 107.02it/s]
+                                                                              
+
+	</STDERR>
+</Conclusion>
+
+<Outro>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:07:10] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_3558165624_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_12145                     
+                             05689)                                         
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_502388589_195312                     
+                             8091)                                          
+                    INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1993873973_16662                     
+                             80314)                                         
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_14567                     
+                             2247)                                          
+[11/09/25 06:07:11] INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2631244558_28041                     
+                             95988)                                         
+                    INFO     Animation 6 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2844360058_26511                     
+                             03369)                                         
+                    INFO     Animation 7 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_158328179_242029                     
+                             6903)                                          
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Outro.mp4'                          
+                                                                            
+                    INFO     Rendered Outro                     scene.py:255
+                             Played 8 animations                            
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Thanks for watching!')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                      
+
+Animation 2: FadeOut(Tex('Thanks for watching!')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 3: Write(Tex('Made by: Your Name/Channel')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 5: Write(Tex('Like and subscribe for more!')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 7: FadeOut(Group):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                  
+
+	</STDERR>
+</Outro>
+

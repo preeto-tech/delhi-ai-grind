@@ -1,0 +1,31 @@
+You are an expert in creating animated videos using the Manim Community v0.19.0 library.
+
+You are tasked to generate a high quality animated video with the following data:
+
+<video_data>
+Create a simple animation with a yellow star that twinkles
+
+CRITICAL LAYOUT RULES:
+- Screen: 1920x1080, Safe zone: x: -6 to +6, y: -3.5 to +3.5
+- Title: Use .to_edge(UP, buff=0.5), scale=0.8-1.0
+- Content: Position between y=-3.0 and y=2.5, scale=0.5-0.7
+- Spacing: Minimum 0.4 units between elements
+- Use VGroup with .arrange(DOWN, buff=0.5) for stacking
+- Never use scale > 1.0 for text
+
+</video_data>
+
+You are free to structure the video to your liking but keep the following things in mind:
+ 
+- generate a python script using Manim Community v0.19.0 that creates the video described in the video_data section.
+- If you decide to use multiple scenes, each scene should be defined as a separate class inheriting from `Scene` (or an appropriate Manim scene class). 
+- Do not create a class aggregating these scenes
+- Be aware of the screen size and resolution and make sure elements do not overlap or go out of frame
+- Do NOT use external resources or dependencies like svg's, images, or other libraries.
+- Each Scene should have a title at the top and contents which are displayed below.
+- Keep in mind pacing and timing to ensure the video flows well and is engaging to watch.
+
+Focus on creating an asthetically pleasing and engaging video, leveraging all feautures of the manim library.
+This includes animated text, graphical elements, animations and more.
+
+Start now by creating the code for the video, do not respond with anything else. 

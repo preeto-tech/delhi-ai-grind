@@ -1,0 +1,106 @@
+<PythagoreanTheorem>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 04:48:16] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/42                         
+                             8d4a6c-02e5-4b8f-9f83-                         
+                             6c5454cfcb20/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/PythagoreanTh                         
+                             eorem/1185818338_30206                         
+                             62018_223132457.mp4'                           
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/42                         
+                             8d4a6c-02e5-4b8f-9f83-                         
+                             6c5454cfcb20/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/PythagoreanTh                         
+                             eorem/624642324_421799                         
+                             2463_253619988.mp4'                            
+                    INFO     Writing a to            tex_file_writing.py:111
+                             generated_videos/428d4a                        
+                             6c-02e5-4b8f-9f83-6c545                        
+                             4cfcb20/Tex/0916b89cf9a                        
+                             240b8.tex                                      
+[11/09/25 04:48:17] INFO     Writing b to            tex_file_writing.py:111
+                             generated_videos/428d4a                        
+                             6c-02e5-4b8f-9f83-6c545                        
+                             4cfcb20/Tex/d3d5ce2272a                        
+                             a2a5c.tex                                      
+                    INFO     Writing c to            tex_file_writing.py:111
+                             generated_videos/428d4a                        
+                             6c-02e5-4b8f-9f83-6c545                        
+                             4cfcb20/Tex/9e361883f04                        
+                             3a950.tex                                      
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Pythagorean Theorem')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                       
+╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c- │
+│ 02e5-4b8f-9f83-6c5454cfcb20/video.py:17 in construct                     │
+│                                                                          │
+│   14 │   │   b_label = Tex("b", font_size=24).move_to([-0.4, 1.5, 0])    │
+│   15 │   │   c_label = Tex("c", font_size=24).move_to([2, 1.5, 0])       │
+│   16 │   │                                                               │
+│ ❱ 17 │   │   right_angle = RightAngle(triangle.get_corner(UR), triangle. │
+│   18 │   │                                                               │
+│   19 │   │   triangle_group = VGroup(triangle, a_label, b_label, c_label │
+│   20                                                                     │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/m │
+│ object/geometry/line.py:1189 in __init__                                 │
+│                                                                          │
+│   1186 │   │   length: float | None = None,                              │
+│   1187 │   │   **kwargs: Any,                                            │
+│   1188 │   ) -> None:                                                    │
+│ ❱ 1189 │   │   super().__init__(line1, line2, radius=length, elbow=True, │
+│   1190                                                                   │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/m │
+│ object/geometry/line.py:974 in __init__                                  │
+│                                                                          │
+│    971 │   │   self.dot_distance = dot_distance                          │
+│    972 │   │   self.elbow = elbow                                        │
+│    973 │   │   inter = line_intersection(                                │
+│ ❱  974 │   │   │   [line1.get_start(), line1.get_end()],                 │
+│    975 │   │   │   [line2.get_start(), line2.get_end()],                 │
+│    976 │   │   )                                                         │
+│    977                                                                   │
+╰──────────────────────────────────────────────────────────────────────────╯
+AttributeError: 'numpy.ndarray' object has no attribute 'get_start'
+
+	</STDERR>
+</PythagoreanTheorem>
+

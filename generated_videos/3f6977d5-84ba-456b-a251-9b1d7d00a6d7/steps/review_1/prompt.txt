@@ -1,0 +1,153 @@
+You are an expert code reviewer specialized in the manim visualization library.
+
+You will be receiving the current iteration of code <video_code> for a manim video that has rendered successfully with 100.0% of scenes working (1 of 1). Since the code is functionally working well, focus on VISUAL IMPROVEMENTS and CREATIVE ENHANCEMENTS.
+
+Additionally you will receive: 
+- Previous Reviews -> previous reviews of the current or past iterations of the code.
+- Execution Logs / Errors -> The execution logs of the current code, which may contain useful error details. 
+
+# Previous Reviews:
+<previous_reviews>
+
+</previous_reviews>
+
+# Video Code:
+<video_code>
+from manim import *
+
+class GrowingCircle(Scene):
+    def construct(self):
+        # Title
+        title = Text("Growing Circle Animation", font_size=36)
+        title.to_edge(UP, buff=0.5)
+        self.play(Write(title))
+
+        # Circle
+        circle = Circle(radius=0.5, color=BLUE, fill_opacity=0.5)
+        circle.move_to(ORIGIN)
+        self.add(circle)
+
+        # Animation: Grow the circle
+        self.play(circle.animate.become(Circle(radius=3, color=BLUE, fill_opacity=0.5).move_to(ORIGIN)), run_time=3)
+        self.wait(1)
+
+        # Fade out
+        self.play(FadeOut(circle, title))
+        self.wait(1)
+</video_code>
+
+# Execution Logs:
+<execution_logs>
+<GrowingCircle>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 04:18:39] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/GrowingCircle                         
+                             /1185818338_1281782892                         
+                             _223132457.mp4'                                
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/GrowingCircle                         
+                             /624642324_3528910709_                         
+                             325080195.mp4'                                 
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/GrowingCircle                         
+                             /624642324_4217992463_                         
+                             2111887906.mp4'                                
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/GrowingCircle                         
+                             /624642324_683573928_2                         
+                             873729818.mp4'                                 
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/GrowingCircle                         
+                             /624642324_4217992463_                         
+                             210259938.mp4'                                 
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/GrowingCirc                         
+                             le.mp4'                                        
+                                                                            
+                    INFO     Rendered GrowingCircle             scene.py:255
+                             Played 5 animations                            
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Growing Circle Animation')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 1: _MethodAnimation(Circle):   0%|          | 0/45 [00:00<?, ?it/s]
+                                                                             
+
+Animation 3: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                   
+
+	</STDERR>
+</GrowingCircle>
+
+
+</execution_logs>
+
+There also may be images provided to you, if so, please make them a priority in your review: Provide visual feedback for every scene / image you receive.
+
+Since the code is working well technically, conduct a thorough review focused on VISUAL ENHANCEMENTS and provide creative suggestions to make the animation more engaging, polished, and visually appealing.
+
+If there are scenes that are not working yet, focus on fixing these critical issues first, while making only minor suggestions for the visual improvements.
+
+IMPORTANT: Do not include things that were already mentioned in <previous_reviews>. Except for things that were not fixed.
+
+Put special focus on the following aspects:
+
+- Visual composition and layout improvements
+- Creative use of manim features (transforms, morphing, camera movements)
+- Visual hierarchy
+- Background elements, decorative components
+- Scene transitions and continuity
+- Overall visual polish and professional appearance
+- Be tasteful, do not overdo it, keep the styling minimal but elegant, according to modern design principles
+
+Do NOT propose to use external resources or dependencies like svg's, images, or other libraries.
+
+Give feedback that will make the video more visually appealing and engaging, even if the current version works correctly. 

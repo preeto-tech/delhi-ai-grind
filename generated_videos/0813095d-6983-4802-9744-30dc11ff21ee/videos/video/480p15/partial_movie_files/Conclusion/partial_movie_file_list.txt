@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/Conclusion/1185818338_605623736_223132457.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/Conclusion/624642324_3715024068_1957651218.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/Conclusion/624642324_1038707267_2183089199.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/Conclusion/624642324_1992893178_40948583.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/Conclusion/624642324_3559738535_3169183488.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/Conclusion/624642324_3394500337_210259938.mp4'

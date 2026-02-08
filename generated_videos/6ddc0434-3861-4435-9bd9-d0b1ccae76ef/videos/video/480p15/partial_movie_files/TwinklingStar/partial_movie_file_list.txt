@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/6ddc0434-3861-4435-9bd9-d0b1ccae76ef/videos/video/480p15/partial_movie_files/TwinklingStar/1185818338_1206366921_223132457.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/6ddc0434-3861-4435-9bd9-d0b1ccae76ef/videos/video/480p15/partial_movie_files/TwinklingStar/624642324_2197889462_2187455623.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/6ddc0434-3861-4435-9bd9-d0b1ccae76ef/videos/video/480p15/partial_movie_files/TwinklingStar/624642324_2718419154_3249647263.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/6ddc0434-3861-4435-9bd9-d0b1ccae76ef/videos/video/480p15/partial_movie_files/TwinklingStar/624642324_4217992463_2779353143.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/6ddc0434-3861-4435-9bd9-d0b1ccae76ef/videos/video/480p15/partial_movie_files/TwinklingStar/624642324_1125665616_1101682277.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/6ddc0434-3861-4435-9bd9-d0b1ccae76ef/videos/video/480p15/partial_movie_files/TwinklingStar/624642324_4217992463_210259938.mp4'

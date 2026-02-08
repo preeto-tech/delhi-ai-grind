@@ -1,0 +1,220 @@
+{
+	"info": {
+		"_postman_id": "manim-video-api-collection",
+		"name": "Manim Video Generation API",
+		"description": "API for generating animated educational videos using AI and Manim.\n\n**Base URL:** `http://localhost:5002`\n\n**Features:**\n- AI-powered video generation\n- Enhanced layout control (prevents text overlap)\n- Real-time job status tracking\n- Direct video download\n\n**Workflow:**\n1. POST /api/v1/generate - Create video job\n2. GET /api/v1/status/{job_id} - Monitor progress\n3. GET /api/v1/video/{job_id} - Download video when finished",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Health Check",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/health",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"health"
+					]
+				},
+				"description": "Check if the API server is running and healthy.\n\n**Response:**\n```json\n{\n  \"status\": \"healthy\"\n}\n```"
+			},
+			"response": []
+		},
+		{
+			"name": "Generate Video",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"prompt\": \"Create an animation explaining the Pythagorean theorem. Show a right triangle with sides a, b, and hypotenuse c. Display the formula a² + b² = c².\",\n  \"enable_audio\": false,\n  \"review_cycles\": 2\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/api/v1/generate",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"generate"
+					]
+				},
+				"description": "Create a new video generation job.\n\n**Request Body:**\n- `prompt` (string, required): Description of the video to generate\n- `enable_audio` (boolean, optional): Enable AI narration (default: false)\n- `review_cycles` (integer, optional): Number of review iterations (default: 3, range: 1-5)\n\n**Response (202 Accepted):**\n```json\n{\n  \"job_id\": \"uuid-string\",\n  \"status\": \"queued\",\n  \"message\": \"Video generation started\",\n  \"status_url\": \"/api/v1/status/{job_id}\",\n  \"video_url\": \"/api/v1/video/{job_id}\"\n}\n```\n\n**Generation Time:** 1-3 minutes depending on complexity and review_cycles"
+			},
+			"response": []
+		},
+		{
+			"name": "Check Job Status",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/v1/status/{{job_id}}",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"status",
+						"{{job_id}}"
+					]
+				},
+				"description": "Get the current status of a video generation job.\n\n**Path Parameters:**\n- `job_id` (string, required): Job ID returned from /generate endpoint\n\n**Response:**\n```json\n{\n  \"job_id\": \"uuid-string\",\n  \"status\": \"started\",\n  \"progress\": \"Review cycle 1/2\",\n  \"created_at\": \"2025-11-09T04:18:34.425700\",\n  \"prompt\": \"Your video description\"\n}\n```\n\n**Status Values:**\n- `queued`: Job is waiting to start\n- `started`: Job is being processed\n- `finished`: Video is ready for download\n- `failed`: Generation failed (check error field)\n\n**When Finished:**\n```json\n{\n  \"job_id\": \"uuid-string\",\n  \"status\": \"finished\",\n  \"progress\": \"Complete\",\n  \"video_path\": \"generated_videos/{job_id}/final_video.mp4\",\n  \"created_at\": \"2025-11-09T04:18:34.425700\",\n  \"prompt\": \"Your video description\"\n}\n```\n\n**Poll this endpoint every 5-10 seconds until status is 'finished' or 'failed'**"
+			},
+			"response": []
+		},
+		{
+			"name": "Download Video",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/v1/video/{{job_id}}",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"video",
+						"{{job_id}}"
+					]
+				},
+				"description": "Download the generated video file.\n\n**Path Parameters:**\n- `job_id` (string, required): Job ID from /generate endpoint\n\n**Response:**\n- **200 OK**: Returns video file (video/mp4)\n- **202 Accepted**: Video not ready yet (returns JSON with status)\n- **404 Not Found**: Job not found or video file missing\n\n**Success Response:**\n- Content-Type: `video/mp4`\n- Content-Disposition: `attachment; filename=\"video_{job_id}.mp4\"`\n- Body: Binary video file\n\n**Not Ready Response (202):**\n```json\n{\n  \"error\": \"Video not ready\",\n  \"status\": \"started\",\n  \"progress\": \"Review cycle 1/2\"\n}\n```\n\n**Usage:**\n1. Check status first to ensure video is finished\n2. Then call this endpoint to download\n3. Save response as .mp4 file"
+			},
+			"response": []
+		},
+		{
+			"name": "List All Jobs",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/v1/jobs",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"jobs"
+					]
+				},
+				"description": "Get a list of all video generation jobs.\n\n**Response:**\n```json\n{\n  \"jobs\": [\n    {\n      \"job_id\": \"uuid-1\",\n      \"status\": \"finished\",\n      \"progress\": \"Complete\",\n      \"created_at\": \"2025-11-09T04:18:34.425700\",\n      \"prompt\": \"Video description\",\n      \"video_path\": \"generated_videos/uuid-1/final_video.mp4\"\n    },\n    {\n      \"job_id\": \"uuid-2\",\n      \"status\": \"started\",\n      \"progress\": \"Generating code\",\n      \"created_at\": \"2025-11-09T04:20:15.123456\",\n      \"prompt\": \"Another video\"\n    }\n  ],\n  \"count\": 2\n}\n```\n\n**Use Cases:**\n- View all jobs created in current session\n- Check status of multiple jobs\n- Get list of completed videos"
+			},
+			"response": []
+		},
+		{
+			"name": "List Videos With Audio",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/v1/videos/with-audio",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"videos",
+						"with-audio"
+					]
+				},
+				"description": "Get a list of all completed videos that have audio narration.\n\n**Response:**\n```json\n{\n  \"videos\": [\n    {\n      \"id\": \"e1f92b69-2238-4be1-a2b3-91530b40afc8\",\n      \"filename\": \"final_video.mp4\",\n      \"size_bytes\": 2936832,\n      \"size_mb\": 2.8,\n      \"created_at\": 1699520934.425700,\n      \"has_audio\": true,\n      \"video_url\": \"/api/v1/stream/e1f92b69-2238-4be1-a2b3-91530b40afc8\",\n      \"download_url\": \"/api/v1/video/e1f92b69-2238-4be1-a2b3-91530b40afc8\"\n    }\n  ],\n  \"count\": 1\n}\n```\n\n**Use Cases:**\n- Get videos for audio-enabled gallery\n- Frontend video player with narration\n- Educational content with explanations"
+			},
+			"response": []
+		},
+		{
+			"name": "List Videos Without Audio",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/v1/videos/without-audio",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"videos",
+						"without-audio"
+					]
+				},
+				"description": "Get a list of all completed videos that don't have audio narration.\n\n**Response:**\n```json\n{\n  \"videos\": [\n    {\n      \"id\": \"3f6977d5-84ba-456b-a251-9b1d7d00a6d7\",\n      \"filename\": \"final_video.mp4\",\n      \"size_bytes\": 325632,\n      \"size_mb\": 0.31,\n      \"created_at\": 1699520834.123456,\n      \"has_audio\": false,\n      \"video_url\": \"/api/v1/stream/3f6977d5-84ba-456b-a251-9b1d7d00a6d7\",\n      \"download_url\": \"/api/v1/video/3f6977d5-84ba-456b-a251-9b1d7d00a6d7\"\n    }\n  ],\n  \"count\": 1\n}\n```\n\n**Use Cases:**\n- Get silent videos for quick previews\n- Videos for background display\n- Pure visual animations"
+			},
+			"response": []
+		},
+		{
+			"name": "Stream Video",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/v1/stream/{{video_id}}",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"stream",
+						"{{video_id}}"
+					]
+				},
+				"description": "Stream video directly for frontend playback (no download prompt).\n\n**Path Parameters:**\n- `video_id` (string, required): Video ID from generate or list endpoints\n\n**Response:**\n- **200 OK**: Returns video stream (video/mp4)\n- **404 Not Found**: Video not found\n\n**Success Response:**\n- Content-Type: `video/mp4`\n- Body: Video stream (not attachment)\n\n**Usage in Frontend:**\n```html\n<video controls>\n  <source src=\"http://localhost:5002/api/v1/stream/{{video_id}}\" type=\"video/mp4\">\n</video>\n```\n\n**Perfect for:**\n- HTML5 video players\n- Direct browser playback\n- Frontend video galleries\n- No download prompts"
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Video",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/v1/delete/{{video_id}}",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"delete",
+						"{{video_id}}"
+					]
+				},
+				"description": "Delete a video and all its associated files permanently.\n\n**Path Parameters:**\n- `video_id` (string, required): Video ID to delete\n\n**Response:**\n\n**Success (200 OK):**\n```json\n{\n  \"message\": \"Video deleted successfully\",\n  \"video_id\": \"e1f92b69-2238-4be1-a2b3-91530b40afc8\"\n}\n```\n\n**Error (404 Not Found):**\n```json\n{\n  \"error\": \"Video not found\"\n}\n```\n\n**Error (500 Internal Server Error):**\n```json\n{\n  \"error\": \"Failed to delete video\",\n  \"details\": \"Permission denied\"\n}\n```\n\n**What gets deleted:**\n- Video file (final_video.mp4)\n- Audio files (if any)\n- All workflow artifacts\n- Job data from memory\n\n**⚠️ Warning:** This action is permanent and cannot be undone!"
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:5002",
+			"type": "string"
+		},
+		{
+			"key": "job_id",
+			"value": "paste-job-id-here",
+			"type": "string"
+		},
+		{
+			"key": "video_id",
+			"value": "paste-video-id-here",
+			"type": "string"
+		}
+	]
+}

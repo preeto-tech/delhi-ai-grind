@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manim Generator - Web Interface</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+            font-size: 1.1em;
+        }
+        
+        textarea {
+            width: 100%;
+            min-height: 150px;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1em;
+            font-family: inherit;
+            resize: vertical;
+            transition: border-color 0.3s;
+        }
+        
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        input[type="text"],
+        input[type="number"] {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+        
+        input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            font-weight: 600;
+            border-radius: 10px;
+            cursor: pointer;
+            width: 100%;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        
+        .status {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            display: none;
+        }
+        
+        .status.active {
+            display: block;
+        }
+        
+        .status.info {
+            background: #e3f2fd;
+            color: #1976d2;
+            border-left: 4px solid #1976d2;
+        }
+        
+        .status.success {
+            background: #e8f5e9;
+            color: #388e3c;
+            border-left: 4px solid #388e3c;
+        }
+        
+        .status.error {
+            background: #ffebee;
+            color: #c62828;
+            border-left: 4px solid #c62828;
+        }
+        
+        .output {
+            margin-top: 20px;
+            padding: 20px;
+            background: #f5f5f5;
+            border-radius: 10px;
+            max-height: 400px;
+            overflow-y: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            white-space: pre-wrap;
+            display: none;
+        }
+        
+        .output.active {
+            display: block;
+        }
+        
+        .spinner {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #667eea;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+            margin-right: 10px;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .examples {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 10px;
+        }
+        
+        .examples h3 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .example-btn {
+            display: inline-block;
+            margin: 5px;
+            padding: 8px 15px;
+            background: #e0e0e0;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: background 0.2s;
+        }
+        
+        .example-btn:hover {
+            background: #d0d0d0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎬 Manim Generator</h1>
+            <p>Create animated videos using AI</p>
+        </div>
+        
+        <div class="content">
+            <form id="generateForm">
+                <div class="form-group">
+                    <label for="video_data">Video Description *</label>
+                    <textarea 
+                        id="video_data" 
+                        name="video_data" 
+                        placeholder="Describe the video you want to create...&#10;&#10;Example: Create a simple animation showing a circle transforming into a square with smooth transitions."
+                        required
+                    ></textarea>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="manim_model">Code Generation Model</label>
+                        <input 
+                            type="text" 
+                            id="manim_model" 
+                            name="manim_model" 
+                            value="gemini/gemini-2.5-flash"
+                            placeholder="gemini/gemini-2.5-flash"
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="review_model">Review Model</label>
+                        <input 
+                            type="text" 
+                            id="review_model" 
+                            name="review_model" 
+                            value="gemini/gemini-2.5-flash"
+                            placeholder="gemini/gemini-2.5-flash"
+                        >
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="review_cycles">Review Cycles</label>
+                    <input 
+                        type="number" 
+                        id="review_cycles" 
+                        name="review_cycles" 
+                        value="4" 
+                        min="1" 
+                        max="10"
+                    >
+                </div>
+                
+                <button type="submit" class="btn" id="submitBtn">
+                    Generate Video
+                </button>
+            </form>
+            
+            <div id="status" class="status"></div>
+            <div id="output" class="output"></div>
+            
+            <div class="examples">
+                <h3>💡 Example Prompts</h3>
+                <button class="example-btn" onclick="setExample('Create a simple animation showing a circle transforming into a square')">
+                    Circle to Square
+                </button>
+                <button class="example-btn" onclick="setExample('Explain the concept of neural networks with visual examples')">
+                    Neural Networks
+                </button>
+                <button class="example-btn" onclick="setExample('Create a video about what Manim is and its creative possibilities')">
+                    What is Manim?
+                </button>
+                <button class="example-btn" onclick="setExample('Animate a bouncing ball with physics')">
+                    Bouncing Ball
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        const form = document.getElementById('generateForm');
+        const statusDiv = document.getElementById('status');
+        const outputDiv = document.getElementById('output');
+        const submitBtn = document.getElementById('submitBtn');
+        let statusInterval = null;
+        
+        function setExample(text) {
+            document.getElementById('video_data').value = text;
+        }
+        
+        function showStatus(message, type) {
+            statusDiv.textContent = message;
+            statusDiv.className = `status active ${type}`;
+        }
+        
+        function hideStatus() {
+            statusDiv.className = 'status';
+        }
+        
+        function showOutput(text) {
+            outputDiv.textContent = text;
+            outputDiv.classList.add('active');
+        }
+        
+        function hideOutput() {
+            outputDiv.classList.remove('active');
+        }
+        
+        function checkStatus() {
+            fetch('/status')
+                .then(res => res.json())
+                .then(data => {
+                    if (data.running) {
+                        showStatus(`<span class="spinner"></span>Generation in progress...`, 'info');
+                        if (data.output) {
+                            showOutput(data.output);
+                        }
+                    } else if (data.error) {
+                        showStatus(`Error: ${data.error}`, 'error');
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = 'Generate Video';
+                        if (statusInterval) {
+                            clearInterval(statusInterval);
+                            statusInterval = null;
+                        }
+                    } else if (data.output_dir) {
+                        showStatus(`✅ Generation complete! Output saved to: ${data.output_dir}`, 'success');
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = 'Generate Video';
+                        if (statusInterval) {
+                            clearInterval(statusInterval);
+                            statusInterval = null;
+                        }
+                    }
+                })
+                .catch(err => {
+                    console.error('Status check error:', err);
+                });
+        }
+        
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const formData = {
+                video_data: document.getElementById('video_data').value,
+                manim_model: document.getElementById('manim_model').value,
+                review_model: document.getElementById('review_model').value,
+                review_cycles: parseInt(document.getElementById('review_cycles').value)
+            };
+            
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Generating...';
+            hideStatus();
+            hideOutput();
+            
+            try {
+                const response = await fetch('/generate', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(formData)
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    showStatus('🚀 Generation started!', 'info');
+                    // Start polling for status
+                    statusInterval = setInterval(checkStatus, 2000);
+                    checkStatus(); // Check immediately
+                } else {
+                    showStatus(`Error: ${data.error}`, 'error');
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Generate Video';
+                }
+            } catch (error) {
+                showStatus(`Error: ${error.message}`, 'error');
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Generate Video';
+            }
+        });
+    </script>
+</body>
+</html>
+

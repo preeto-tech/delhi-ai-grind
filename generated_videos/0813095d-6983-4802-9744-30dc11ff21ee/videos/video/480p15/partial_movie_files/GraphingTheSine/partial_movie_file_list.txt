@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/GraphingTheSine/1185818338_2969415943_223132457.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/GraphingTheSine/624642324_601630370_3418426037.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/GraphingTheSine/624642324_963698909_107190367.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/GraphingTheSine/624642324_2552855209_15299125.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/GraphingTheSine/624642324_2720672059_1226642418.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/GraphingTheSine/624642324_2552855209_2011411236.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/GraphingTheSine/624642324_1503327408_140422791.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/GraphingTheSine/624642324_1466136743_2003462645.mp4'
+file 'file:/Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/videos/video/480p15/partial_movie_files/GraphingTheSine/624642324_3394500337_3278671325.mp4'

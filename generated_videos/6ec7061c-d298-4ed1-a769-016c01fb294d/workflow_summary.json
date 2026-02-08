@@ -1,0 +1,141 @@
+{
+  "timestamp": "2025-11-09T11:55:06.229988",
+  "models": {
+    "manim_model": "gemini/gemini-2.5-flash",
+    "review_model": "gemini/gemini-2.5-flash"
+  },
+  "input": {
+    "video_data": "Explain generate a video for learning even adn odd numbers with clear explanations using clear visual animations. Focus on step-by-step understanding.",
+    "args": {
+      "manim_model": "gemini/gemini-2.5-flash",
+      "review_model": "gemini/gemini-2.5-flash",
+      "review_cycles": 4,
+      "output_dir": "generated_videos/6ec7061c-d298-4ed1-a769-016c01fb294d",
+      "manim_logs": false,
+      "streaming": false,
+      "temperature": 0.4,
+      "vision_enabled": true,
+      "reasoning": null,
+      "provider": null,
+      "success_threshold": 100,
+      "frame_extraction_mode": "highest_density",
+      "frame_count": 3,
+      "headless": true,
+      "scene_timeout": 120,
+      "enable_audio": false,
+      "tts_provider": "openai",
+      "tts_voice": "alloy",
+      "tts_model": "tts-1",
+      "audio_model": null,
+      "audio_temperature": 0.7,
+      "audio_speed": 1.0,
+      "max_retries": Infinity,
+      "retry_backoff": 1.5
+    }
+  },
+  "execution_stats": {
+    "review_cycles_completed": 4,
+    "total_executions": 5,
+    "successful_executions": 2,
+    "initial_success": true,
+    "final_success": true
+  },
+  "timing": {
+    "total_workflow_time_seconds": 455.7995569705963,
+    "total_workflow_time_human": "7m 35.8s",
+    "llm_request_time_seconds": 333.11974692344666,
+    "rendering_and_other_time_seconds": 122.67981004714966
+  },
+  "usage": {
+    "total_prompt_tokens": 185181,
+    "total_completion_tokens": 73744,
+    "total_tokens": 258925,
+    "total_cost_usd": 0.23914030000000003,
+    "steps": [
+      {
+        "step": "Initial Code Generation",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 311,
+        "completion_tokens": 13817,
+        "total_tokens": 14128,
+        "cost": 0.0346358,
+        "llm_time": 60.67522597312927
+      },
+      {
+        "step": "Review Cycle 1",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 40556,
+        "completion_tokens": 6706,
+        "total_tokens": 47262,
+        "cost": 0.0286222,
+        "llm_time": 36.145642042160034
+      },
+      {
+        "step": "Code Revision 1",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 9753,
+        "completion_tokens": 8408,
+        "total_tokens": 18161,
+        "cost": 0.023945900000000003,
+        "llm_time": 33.30486702919006
+      },
+      {
+        "step": "Review Cycle 2",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 39632,
+        "completion_tokens": 7178,
+        "total_tokens": 46810,
+        "cost": 0.029679800000000003,
+        "llm_time": 42.56506085395813
+      },
+      {
+        "step": "Code Revision 2",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 9129,
+        "completion_tokens": 7770,
+        "total_tokens": 16899,
+        "cost": 0.0221637,
+        "llm_time": 30.210182189941406
+      },
+      {
+        "step": "Review Cycle 3",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 17784,
+        "completion_tokens": 3751,
+        "total_tokens": 21535,
+        "cost": 0.0147127,
+        "llm_time": 19.862634897232056
+      },
+      {
+        "step": "Code Revision 3",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 8701,
+        "completion_tokens": 7564,
+        "total_tokens": 16265,
+        "cost": 0.021520300000000003,
+        "llm_time": 29.114098072052002
+      },
+      {
+        "step": "Review Cycle 4",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 48147,
+        "completion_tokens": 8588,
+        "total_tokens": 56735,
+        "cost": 0.035604500000000004,
+        "llm_time": 44.26082396507263
+      },
+      {
+        "step": "Code Revision 4",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 11168,
+        "completion_tokens": 9962,
+        "total_tokens": 21130,
+        "cost": 0.0282554,
+        "llm_time": 36.98121190071106
+      }
+    ]
+  },
+  "output": {
+    "video_path": "generated_videos/6ec7061c-d298-4ed1-a769-016c01fb294d/final_video.mp4"
+  }
+}

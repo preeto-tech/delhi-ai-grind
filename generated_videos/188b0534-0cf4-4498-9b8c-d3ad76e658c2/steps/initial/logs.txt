@@ -1,0 +1,634 @@
+<Intro>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:01:14] INFO     Writing Pythagorean     tex_file_writing.py:111
+                             Theorem to                                     
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/77bdf6d9dd4                        
+                             606fd.tex                                      
+[11/09/25 06:01:15] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/1185818                         
+                             338_338279969_22313245                         
+                             7.mp4'                                         
+                    INFO     Writing In a            tex_file_writing.py:111
+                             right-angled triangle,                         
+                             to                                             
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/335be82975a                        
+                             3a96d.tex                                      
+                    INFO     Writing the square of   tex_file_writing.py:111
+                             the hypotenuse to                              
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/cb1d3b8f67c                        
+                             3ca79.tex                                      
+[11/09/25 06:01:16] INFO     Writing is equal to the tex_file_writing.py:111
+                             sum of the squares to                          
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/d1a636b062c                        
+                             172c4.tex                                      
+                    INFO     Writing of the other    tex_file_writing.py:111
+                             two sides. to                                  
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/e0bb619b618                        
+                             f9123.tex                                      
+[11/09/25 06:01:17] INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_1199975348_12403707                         
+                             47.mp4'                                        
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_2552855209_23387467                         
+                             30.mp4'                                        
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_3453638794_20553716                         
+                             89.mp4'                                        
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Intro/6246423                         
+                             24_4217992463_17678817                         
+                             20.mp4'                                        
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Intro.mp4'                          
+                                                                            
+                    INFO     Rendered Intro                     scene.py:255
+                             Played 5 animations                            
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Pythagorean Theorem')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                      
+
+Animation 1: Write(VGroup of 4 submobjects):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 1: Write(VGroup of 4 submobjects):  67%|██████▋   | 20/30 [00:00<00:00, 191.34it/s]
+                                                                                             
+
+Animation 3: FadeOut(VGroup of 4 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                     
+
+	</STDERR>
+</Intro>
+
+<RightAngledTriangle>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:01:18] INFO     Writing Right-Angled    tex_file_writing.py:111
+                             Triangle to                                    
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/69d88b9e02b                        
+                             2449e.tex                                      
+[11/09/25 06:01:19] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/1185818338_1148                         
+                             057155_223132457.mp4'                          
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Right-Angled Triangle')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                        
+╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/188b0534- │
+│ 0cf4-4498-9b8c-d3ad76e658c2/video.py:26 in construct                     │
+│                                                                          │
+│    23 │   │   self.play(Write(title))                                    │
+│    24 │   │                                                              │
+│    25 │   │   triangle = Polygon([0, 0, 0], [4, 0, 0], [4, 3, 0], fill_c │
+│ ❱  26 │   │   right_angle = RightAngle(triangle.get_corner(DOWN + RIGHT) │
+│    27 │   │                                                              │
+│    28 │   │   labels = VGroup(                                           │
+│    29 │   │   │   Tex("a", color=RED).scale(0.6).next_to(Line([0, 0, 0], │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/m │
+│ object/geometry/line.py:1189 in __init__                                 │
+│                                                                          │
+│   1186 │   │   length: float | None = None,                              │
+│   1187 │   │   **kwargs: Any,                                            │
+│   1188 │   ) -> None:                                                    │
+│ ❱ 1189 │   │   super().__init__(line1, line2, radius=length, elbow=True, │
+│   1190                                                                   │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/m │
+│ object/geometry/line.py:974 in __init__                                  │
+│                                                                          │
+│    971 │   │   self.dot_distance = dot_distance                          │
+│    972 │   │   self.elbow = elbow                                        │
+│    973 │   │   inter = line_intersection(                                │
+│ ❱  974 │   │   │   [line1.get_start(), line1.get_end()],                 │
+│    975 │   │   │   [line2.get_start(), line2.get_end()],                 │
+│    976 │   │   )                                                         │
+│    977                                                                   │
+╰──────────────────────────────────────────────────────────────────────────╯
+AttributeError: 'numpy.ndarray' object has no attribute 'get_start'
+
+	</STDERR>
+</RightAngledTriangle>
+
+<TheoremExplanation>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:01:20] INFO     Writing Pythagorean     tex_file_writing.py:111
+                             Theorem: $a^2 + b^2 =                          
+                             c^2$ to                                        
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/06f5cb0bb2a                        
+                             b080d.tex                                      
+                    INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/1185818338_28013                         
+                             06143_223132457.mp4'                           
+                    INFO     Writing $a^2$ to        tex_file_writing.py:111
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/63286291a11                        
+                             b9366.tex                                      
+[11/09/25 06:01:21] INFO     Writing $b^2$ to        tex_file_writing.py:111
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/c4ab252a55b                        
+                             05fbd.tex                                      
+                    INFO     Writing $c^2$ to        tex_file_writing.py:111
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/abe538ea4b4                        
+                             07cf4.tex                                      
+[11/09/25 06:01:22] INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_803500                         
+                             317_2513743628.mp4'                            
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_145907                         
+                             104_99983955.mp4'                              
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_559281                         
+                             520_53076428.mp4'                              
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_284436                         
+                             0058_2764839803.mp4'                           
+                    INFO     Writing a^2 + b^2 = c^2 tex_file_writing.py:111
+                             to                                             
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/e4be163a00c                        
+                             f424f.tex                                      
+                    INFO     Writing a^2 to          tex_file_writing.py:111
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/4cd880482a2                        
+                             6144d.tex                                      
+[11/09/25 06:01:23] INFO     Writing + to            tex_file_writing.py:111
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/9f38976a758                        
+                             de16a.tex                                      
+                    INFO     Writing b^2 to          tex_file_writing.py:111
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/252a5211176                        
+                             8029a.tex                                      
+[11/09/25 06:01:24] INFO     Writing = to            tex_file_writing.py:111
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/383d1fb9b7d                        
+                             92e82.tex                                      
+                    INFO     Writing c^2 to          tex_file_writing.py:111
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/e2b185d5b70                        
+                             67717.tex                                      
+[11/09/25 06:01:25] INFO     Animation 5 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_266309                         
+                             0943_2258864535.mp4'                           
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_255285                         
+                             5209_166567343.mp4'                            
+                    INFO     Animation 7 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_198783                         
+                             2730_2687267172.mp4'                           
+                    INFO     Animation 8 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_255285                         
+                             5209_1796149379.mp4'                           
+                    INFO     Animation 9 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_227121                         
+                             9107_249867832.mp4'                            
+                    INFO     Animation 10 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_421799                         
+                             2463_3420934840.mp4'                           
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/TheoremExpl                         
+                             anation.mp4'                                   
+                                                                            
+                    INFO     Rendered TheoremExplanation        scene.py:255
+                             Played 11 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Pythagorean Theorem: $a^2 + b^2 = c^2$')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                         
+
+Animation 1: Create(Square), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                         
+
+Animation 2: Create(Square), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                         
+
+Animation 3: Create(Square), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                         
+
+Animation 5: Write(MathTex('a^2 + b^2 = c^2')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                      
+
+Animation 7: _MethodAnimation(Square), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 9: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                   
+
+	</STDERR>
+</TheoremExplanation>
+
+<Example>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:01:26] INFO     Writing Example to      tex_file_writing.py:111
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/25a7c3de39c                        
+                             0b9b3.tex                                      
+                    INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/11858                         
+                             18338_2649270117_22313                         
+                             2457.mp4'                                      
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Example')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                          
+╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/188b0534- │
+│ 0cf4-4498-9b8c-d3ad76e658c2/video.py:90 in construct                     │
+│                                                                          │
+│    87 │   │   self.play(Write(title))                                    │
+│    88 │   │                                                              │
+│    89 │   │   triangle = Polygon([0, 0, 0], [4, 0, 0], [4, 3, 0], fill_c │
+│ ❱  90 │   │   right_angle = RightAngle(triangle.get_corner(DOWN + RIGHT) │
+│    91 │   │                                                              │
+│    92 │   │   a_val = 4                                                  │
+│    93 │   │   b_val = 3                                                  │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/m │
+│ object/geometry/line.py:1189 in __init__                                 │
+│                                                                          │
+│   1186 │   │   length: float | None = None,                              │
+│   1187 │   │   **kwargs: Any,                                            │
+│   1188 │   ) -> None:                                                    │
+│ ❱ 1189 │   │   super().__init__(line1, line2, radius=length, elbow=True, │
+│   1190                                                                   │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/m │
+│ object/geometry/line.py:974 in __init__                                  │
+│                                                                          │
+│    971 │   │   self.dot_distance = dot_distance                          │
+│    972 │   │   self.elbow = elbow                                        │
+│    973 │   │   inter = line_intersection(                                │
+│ ❱  974 │   │   │   [line1.get_start(), line1.get_end()],                 │
+│    975 │   │   │   [line2.get_start(), line2.get_end()],                 │
+│    976 │   │   )                                                         │
+│    977                                                                   │
+╰──────────────────────────────────────────────────────────────────────────╯
+AttributeError: 'numpy.ndarray' object has no attribute 'get_start'
+
+	</STDERR>
+</Example>
+
+<Conclusion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:01:27] INFO     Writing Conclusion to   tex_file_writing.py:111
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/20f75d40421                        
+                             6371b.tex                                      
+                    INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/11                         
+                             85818338_3208553353_22                         
+                             3132457.mp4'                                   
+                    INFO     Writing The Pythagorean tex_file_writing.py:111
+                             Theorem is a                                   
+                             fundamental concept to                         
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/31917089613                        
+                             4fd54.tex                                      
+[11/09/25 06:01:28] INFO     Writing in geometry and tex_file_writing.py:111
+                             has numerous                                   
+                             applications to                                
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/83e4f1fe1e9                        
+                             bb08a.tex                                      
+                    INFO     Writing in various      tex_file_writing.py:111
+                             fields such as                                 
+                             engineering, to                                
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/460d9a49da9                        
+                             d2eaa.tex                                      
+                    INFO     Writing navigation, and tex_file_writing.py:111
+                             computer graphics. to                          
+                             generated_videos/188b05                        
+                             34-0cf4-4498-9b8c-d3ad7                        
+                             6e658c2/Tex/84b5bbdfa8e                        
+                             5f875.tex                                      
+[11/09/25 06:01:30] INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_682266796_2958                         
+                             471032.mp4'                                    
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_1038707267_175                         
+                             7043386.mp4'                                   
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3564338921_328                         
+                             6537708.mp4'                                   
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_4217992463_252                         
+                             7974812.mp4'                                   
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Conclusion.                         
+                             mp4'                                           
+                                                                            
+                    INFO     Rendered Conclusion                scene.py:255
+                             Played 5 animations                            
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Conclusion')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                             
+
+Animation 1: Write(VGroup of 4 submobjects):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 1: Write(VGroup of 4 submobjects):  53%|█████▎    | 16/30 [00:00<00:00, 157.19it/s]
+                                                                                             
+
+Animation 3: FadeOut(VGroup of 4 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 3: FadeOut(VGroup of 4 submobjects):  80%|████████  | 12/15 [00:00<00:00, 118.34it/s]
+                                                                                               
+
+	</STDERR>
+</Conclusion>
+

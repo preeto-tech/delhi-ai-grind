@@ -1,0 +1,53 @@
+<TwinklingStar>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:01:17] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_1582908353_2231                     
+                             32457)                                         
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: FadeIn(Text('Twinkling Star')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                  
+╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/6ddc0434- │
+│ 3861-4435-9bd9-d0b1ccae76ef/video.py:15 in construct                     │
+│                                                                          │
+│   12 │   │   star.set_stroke(color=YELLOW, width=3) # Explicitly set str │
+│   13 │   │                                                               │
+│   14 │   │   # Glow                                                      │
+│ ❱ 15 │   │   glow = Glow(star, color=YELLOW, width=1)                    │
+│   16 │   │   self.add(glow, star) # Add glow behind the star             │
+│   17 │   │                                                               │
+│   18 │   │   # Background Stars                                          │
+╰──────────────────────────────────────────────────────────────────────────╯
+NameError: name 'Glow' is not defined
+
+	</STDERR>
+</TwinklingStar>
+

@@ -1,0 +1,89 @@
+<PythagoreanTheorem>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 07:13:13] INFO     Animation 0 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             1185818338_843730344_223132                     
+                             457)                                            
+                    INFO     Animation 1 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_4217992463_215309                     
+                             9788)                                           
+                    INFO     Animation 2 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_1607626439_295852                     
+                             6847)                                           
+                    INFO     Animation 3 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_2844360058_338267                     
+                             6909)                                           
+[11/09/25 07:13:14] INFO     Animation 4 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3068614459_147687                     
+                             1743)                                           
+                    INFO     Animation 5 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_4217992463_246426                     
+                             8789)                                           
+                    INFO     Animation 6 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_4093005398_359492                     
+                             6530)                                           
+                    INFO     Animation 7 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_4217992463_230704                     
+                             817)                                            
+[11/09/25 07:13:15] INFO     Animation 8 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3063100499_161269                     
+                             1520)                                           
+[11/09/25 07:13:18] INFO     Animation 9 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_2844360058_824532                     
+                             113)                                            
+[11/09/25 07:13:20] INFO     Animation 10 : Using cached cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_1109335172_221705                     
+                             0310)                                           
+[11/09/25 07:13:23] INFO     Combining to Movie      scene_file_writer.py:739
+                             file.                                           
+                    INFO                             scene_file_writer.py:886
+                             File ready at                                   
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/80921                         
+                             2a9-a097-418e-82c9-5477                         
+                             25303cc3/videos/video/4                         
+                             80p15/PythagoreanTheore                         
+                             m.mp4'                                          
+                                                                             
+                    INFO     Rendered PythagoreanTheorem         scene.py:255
+                             Played 11 animations                            
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Create(Text('Pythagorean Theorem')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                       
+
+Animation 2: FadeIn(Text('The Pythagorean Theorem states that in a right triangle,\nthe square of the length of the hypotenuse (c) is equal to\nthe sum of the squares of the lengths of the other two sides (a and b).\nWe can write this as \\(a^2 + b^2 = c^2\\).')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                                                                                                                                                                              
+
+Animation 4: Create(Polygon), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                         
+
+Animation 6: Create(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                        
+
+Animation 8: Transform(Text('The Pythagorean Theorem states that in a right triangle,\nthe square of the length of the hypotenuse (c) is equal to\nthe sum of the squares of the lengths of the other two sides (a and b).\nWe can write this as \\(a^2 + b^2 = c^2\\).')):   0%|          | 0/1 [00:00<?, ?it/s]
+Animation 8: Transform(Text('The Pythagorean Theorem states that in a right triangle,\nthe square of the length of the hypotenuse (c) is equal to\nthe sum of the squares of the lengths of the other two sides (a and b).\nWe can write this as \\(a^2 + b^2 = c^2\\).')): 100%|██████████| 1/1 [00:00<00:00,  9.27it/s]
+                                                                                                                                                                                                                                                                                                                         
+
+Animation 10: FadeOut(VGroup of 10 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+Animation 10: FadeOut(VGroup of 10 submobjects): 100%|██████████| 1/1 [00:00<00:00,  8.59it/s]
+                                                                                              
+
+	</STDERR>
+</PythagoreanTheorem>
+

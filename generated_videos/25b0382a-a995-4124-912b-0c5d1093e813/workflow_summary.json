@@ -1,0 +1,159 @@
+{
+  "timestamp": "2025-11-09T16:10:58.064596",
+  "models": {
+    "manim_model": "gemini/gemini-2.5-flash",
+    "review_model": "gemini/gemini-2.5-flash"
+  },
+  "input": {
+    "video_data": "Explain tell me difference between integration andd differentiation from absolute basics using clear visual animations. Focus on step-by-step understanding.",
+    "args": {
+      "manim_model": "gemini/gemini-2.5-flash",
+      "review_model": "gemini/gemini-2.5-flash",
+      "review_cycles": 5,
+      "output_dir": "generated_videos/25b0382a-a995-4124-912b-0c5d1093e813",
+      "manim_logs": false,
+      "streaming": false,
+      "temperature": 0.4,
+      "vision_enabled": true,
+      "reasoning": null,
+      "provider": null,
+      "success_threshold": 100,
+      "frame_extraction_mode": "highest_density",
+      "frame_count": 3,
+      "headless": true,
+      "scene_timeout": 120,
+      "enable_audio": true,
+      "tts_provider": "system",
+      "tts_voice": "Samantha",
+      "tts_model": "tts-1",
+      "audio_model": "gemini/gemini-2.5-flash",
+      "audio_temperature": 0.7,
+      "audio_speed": 1.0,
+      "max_retries": Infinity,
+      "retry_backoff": 1.5
+    }
+  },
+  "execution_stats": {
+    "review_cycles_completed": 5,
+    "total_executions": 6,
+    "successful_executions": 0,
+    "initial_success": false,
+    "final_success": false
+  },
+  "timing": {
+    "total_workflow_time_seconds": 4621.039117097855,
+    "total_workflow_time_human": "1h 17m 1.0s",
+    "llm_request_time_seconds": 324.04012632369995,
+    "rendering_and_other_time_seconds": 4296.998990774155
+  },
+  "usage": {
+    "total_prompt_tokens": 152848,
+    "total_completion_tokens": 72016,
+    "total_tokens": 224864,
+    "total_cost_usd": 0.2231872,
+    "steps": [
+      {
+        "step": "Initial Code Generation",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 309,
+        "completion_tokens": 13273,
+        "total_tokens": 13582,
+        "cost": 0.033275200000000005,
+        "llm_time": 60.472049951553345
+      },
+      {
+        "step": "Review Cycle 1",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 18954,
+        "completion_tokens": 19764,
+        "total_tokens": 38718,
+        "cost": 0.0549414,
+        "llm_time": 84.73288226127625
+      },
+      {
+        "step": "Code Revision 1",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 12427,
+        "completion_tokens": 7015,
+        "total_tokens": 19442,
+        "cost": 0.021265600000000003,
+        "llm_time": 28.26993489265442
+      },
+      {
+        "step": "Review Cycle 2",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 23186,
+        "completion_tokens": 4876,
+        "total_tokens": 28062,
+        "cost": 0.018991,
+        "llm_time": 24.4186851978302
+      },
+      {
+        "step": "Code Revision 2",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 7093,
+        "completion_tokens": 7709,
+        "total_tokens": 14802,
+        "cost": 0.0214004,
+        "llm_time": 32.86734223365784
+      },
+      {
+        "step": "Review Cycle 3",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 19266,
+        "completion_tokens": 2943,
+        "total_tokens": 22209,
+        "cost": 0.013137300000000001,
+        "llm_time": 16.622760772705078
+      },
+      {
+        "step": "Code Revision 3",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 6539,
+        "completion_tokens": 5753,
+        "total_tokens": 12292,
+        "cost": 0.0163442,
+        "llm_time": 23.44371199607849
+      },
+      {
+        "step": "Review Cycle 4",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 22753,
+        "completion_tokens": 2099,
+        "total_tokens": 24852,
+        "cost": 0.0099854,
+        "llm_time": 11.669311046600342
+      },
+      {
+        "step": "Code Revision 4",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 6583,
+        "completion_tokens": 5804,
+        "total_tokens": 12387,
+        "cost": 0.0164849,
+        "llm_time": 24.24605107307434
+      },
+      {
+        "step": "Review Cycle 5",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 35738,
+        "completion_tokens": 2780,
+        "total_tokens": 38518,
+        "cost": 0.0173618,
+        "llm_time": 17.297396898269653
+      },
+      {
+        "step": "Code Revision 5",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "cost": 0.0,
+        "llm_time": 0.0
+      }
+    ]
+  },
+  "output": {
+    "video_path": null
+  }
+}

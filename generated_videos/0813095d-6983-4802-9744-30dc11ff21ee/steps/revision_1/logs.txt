@@ -1,0 +1,702 @@
+<Intro>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:16:33] INFO     Animation 0 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             1185818338_780803427_223132                     
+                             457)                                            
+                    INFO     Animation 1 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_4217992463_342180                     
+                             5400)                                           
+                    INFO     Animation 2 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_1309891274_124023                     
+                             9451)                                           
+                    INFO     Animation 3 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_2844360058_365923                     
+                             2059)                                           
+[11/09/25 06:16:34] INFO     Animation 4 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3195558605_418439                     
+                             1340)                                           
+                    INFO     Animation 5 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_4217992463_227004                     
+                             3961)                                           
+                    INFO     Animation 6 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3640517709_426536                     
+                             8361)                                           
+                    INFO     Animation 7 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3394500337_396896                     
+                             1708)                                           
+                    INFO     Combining to Movie      scene_file_writer.py:739
+                             file.                                           
+                    INFO                             scene_file_writer.py:886
+                             File ready at                                   
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/Intro.mp4'                                
+                                                                             
+                    INFO     Rendered Intro                      scene.py:255
+                             Played 8 animations                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Understanding the Sine Curve')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                               
+
+Animation 2: Write(VGroup of 2 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 4: FadeOut(VGroup of 2 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 6: FadeOut(Text('Understanding the Sine Curve')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                 
+
+	</STDERR>
+</Intro>
+
+<UnitCircleDefinition>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:16:34] INFO     Animation 0 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             1185818338_766097603_223132                     
+                             457)                                            
+                    INFO     Animation 1 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3225186566_269073                     
+                             8315)                                           
+                    INFO     Animation 2 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_688391072_1764474                     
+                             804)                                            
+                    INFO     Animation 3 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_299999635_3101491                     
+                             372)                                            
+[11/09/25 06:16:35] INFO     Animation 4 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_1627922903_127105                     
+                             6780)                                           
+                    INFO     Animation 5 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3279647681_218872                     
+                             1196)                                           
+                    INFO     Animation 6 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_2552855209_203515                     
+                             5099)                                           
+                    INFO     Animation 7 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3023893911_680897                     
+                             140)                                            
+                    INFO     Animation 8 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_4006653257_147431                     
+                             0653)                                           
+                    INFO     Animation 9 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3394500337_210259                     
+                             938)                                            
+                    INFO     Combining to Movie      scene_file_writer.py:739
+                             file.                                           
+                    INFO                             scene_file_writer.py:886
+                             File ready at                                   
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/UnitCircleDefinit                         
+                             ion.mp4'                                        
+                                                                             
+                    INFO     Rendered UnitCircleDefinition       scene.py:255
+                             Played 10 animations                            
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Unit Circle')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 1: Create(Circle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                  
+
+Animation 2: Create(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 3: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 4: Write(Tex('Radius = 1')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                            
+
+Animation 5: Write(VGroup of 2 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 7: FadeOut(Group):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                  
+
+Animation 8: FadeOut(Text('The Unit Circle')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                    
+
+	</STDERR>
+</UnitCircleDefinition>
+
+<AngleAndSine>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:16:36] INFO     Animation 0 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             1185818338_1232826348_22313                     
+                             2457)                                           
+                    INFO     Animation 1 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3225186566_395443                     
+                             4585)                                           
+                    INFO     Animation 2 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_688391072_2016305                     
+                             099)                                            
+                    INFO     Animation 3 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_2938590963_152929                     
+                             6408)                                           
+                    INFO     Animation 4 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_2300156363_377080                     
+                             9986)                                           
+                    INFO     Animation 5 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_2380588907_196169                     
+                             012)                                            
+                    INFO     Writing sin(\theta) to   tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/b13086d608d22e                        
+                             93.tex                                          
+                    ERROR    LaTeX compilation error: tex_file_writing.py:314
+                             Missing $ inserted.                             
+                                                                             
+                    ERROR    Context of error:        tex_file_writing.py:348
+                             \usepackage{amssymb}                            
+                             \begin{document}                                
+                             -> \begin{center}                               
+                             sin(\theta)                                     
+                             \end{center}                                    
+                             \end{document}                                  
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Angle and Sine')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 1: Create(Circle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                  
+
+Animation 2: Create(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 3: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 4: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 5: Create(Arc), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                     
+╭──────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/cl │
+│ i/render/commands.py:125 in render                                        │
+│                                                                           │
+│   122 │   │   │   try:                                                    │
+│   123 │   │   │   │   with tempconfig({}):                                │
+│   124 │   │   │   │   │   scene = SceneClass()                            │
+│ ❱ 125 │   │   │   │   │   scene.render()                                  │
+│   126 │   │   │   except Exception:                                       │
+│   127 │   │   │   │   error_console.print_exception()                     │
+│   128 │   │   │   │   sys.exit(1)                                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/sc │
+│ ene/scene.py:237 in render                                                │
+│                                                                           │
+│    234 │   │   """                                                        │
+│    235 │   │   self.setup()                                               │
+│    236 │   │   try:                                                       │
+│ ❱  237 │   │   │   self.construct()                                       │
+│    238 │   │   except EndSceneEarlyException:                             │
+│    239 │   │   │   pass                                                   │
+│    240 │   │   except RerunSceneException:                                │
+│                                                                           │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6 │
+│ 983-4802-9744-30dc11ff21ee/video.py:74 in construct                       │
+│                                                                           │
+│    71 │   │   angle_label = Tex(r"$\theta$", font_size=24).move_to(angle_ │
+│    72 │   │   self.play(Create(angle_arc), Write(angle_label))            │
+│    73 │   │                                                               │
+│ ❱  74 │   │   sine_label = Tex("sin(\\theta)", font_size=24).next_to(sine │
+│    75 │   │   self.play(Write(sine_label))                                │
+│    76 │   │                                                               │
+│    77 │   │   explanation = VGroup(                                       │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:452 in __init__                                 │
+│                                                                           │
+│   449 │   def __init__(                                                   │
+│   450 │   │   self, *tex_strings, arg_separator="", tex_environment="cent │
+│   451 │   ):                                                              │
+│ ❱ 452 │   │   super().__init__(                                           │
+│   453 │   │   │   *tex_strings,                                           │
+│   454 │   │   │   arg_separator=arg_separator,                            │
+│   455 │   │   │   tex_environment=tex_environment,                        │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:298 in __init__                                 │
+│                                                                           │
+│   295 │   │   │   │   │   │   """,                                        │
+│   296 │   │   │   │   │   ),                                              │
+│   297 │   │   │   │   )                                                   │
+│ ❱ 298 │   │   │   raise compilation_error                                 │
+│   299 │   │   self.set_color_by_tex_to_color_map(self.tex_to_color_map)   │
+│   300 │   │                                                               │
+│   301 │   │   if self.organize_left_to_right:                             │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:277 in __init__                                 │
+│                                                                           │
+│   274 │   │   self.brace_notation_split_occurred = False                  │
+│   275 │   │   self.tex_strings = self._break_up_tex_strings(tex_strings)  │
+│   276 │   │   try:                                                        │
+│ ❱ 277 │   │   │   super().__init__(                                       │
+│   278 │   │   │   │   self.arg_separator.join(self.tex_strings),          │
+│   279 │   │   │   │   tex_environment=self.tex_environment,               │
+│   280 │   │   │   │   tex_template=self.tex_template,                     │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:80 in __init__                                  │
+│                                                                           │
+│    77 │   │                                                               │
+│    78 │   │   assert isinstance(tex_string, str)                          │
+│    79 │   │   self.tex_string = tex_string                                │
+│ ❱  80 │   │   file_name = tex_to_svg_file(                                │
+│    81 │   │   │   self._get_modified_expression(tex_string),              │
+│    82 │   │   │   environment=self.tex_environment,                       │
+│    83 │   │   │   tex_template=self.tex_template,                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/ut │
+│ ils/tex_file_writing.py:65 in tex_to_svg_file                             │
+│                                                                           │
+│    62 │   if svg_file.exists():                                           │
+│    63 │   │   return svg_file                                             │
+│    64 │                                                                   │
+│ ❱  65 │   dvi_file = compile_tex(                                         │
+│    66 │   │   tex_file,                                                   │
+│    67 │   │   tex_template.tex_compiler,                                  │
+│    68 │   │   tex_template.output_format,                                 │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/ut │
+│ ils/tex_file_writing.py:212 in compile_tex                                │
+│                                                                           │
+│   209 │   │   if cp.returncode != 0:                                      │
+│   210 │   │   │   log_file = tex_file.with_suffix(".log")                 │
+│   211 │   │   │   print_all_tex_errors(log_file, tex_compiler, tex_file)  │
+│ ❱ 212 │   │   │   raise ValueError(                                       │
+│   213 │   │   │   │   f"{tex_compiler} error converting to"               │
+│   214 │   │   │   │   f" {output_format[1:]}. See log output above or"    │
+│   215 │   │   │   │   f" the log file: {log_file}",                       │
+╰───────────────────────────────────────────────────────────────────────────╯
+ValueError: latex error converting to dvi. See log output above or the log 
+file: 
+generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/Tex/b13086d608d22e93.lo
+g
+
+	</STDERR>
+</AngleAndSine>
+
+<GraphingTheSine>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:16:36] INFO     Animation 0 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             1185818338_2969415943_22313                     
+                             2457)                                           
+                    INFO     Writing \theta to        tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/0cec1e994feab6                        
+                             0e.tex                                          
+[11/09/25 06:16:37] INFO     Writing sin(\theta) to   tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/6ca2a58d486e04                        
+                             a5.tex                                          
+[11/09/25 06:16:38] INFO     Animation 1 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/GraphingTheSine/6246                         
+                             42324_601630370_3418426                         
+                             037.mp4'                                        
+                    INFO     Animation 2 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/GraphingTheSine/6246                         
+                             42324_963698909_1071903                         
+                             67.mp4'                                         
+                    INFO     Animation 3 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/GraphingTheSine/6246                         
+                             42324_2552855209_152991                         
+                             25.mp4'                                         
+                    INFO     Animation 4 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/GraphingTheSine/6246                         
+                             42324_2720672059_122664                         
+                             2418.mp4'                                       
+                    INFO     Animation 5 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/GraphingTheSine/6246                         
+                             42324_2552855209_201141                         
+                             1236.mp4'                                       
+[11/09/25 06:16:39] INFO     Animation 6 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/GraphingTheSine/6246                         
+                             42324_1503327408_140422                         
+                             791.mp4'                                        
+                    INFO     Animation 7 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/GraphingTheSine/6246                         
+                             42324_1466136743_200346                         
+                             2645.mp4'                                       
+                    INFO     Animation 8 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/GraphingTheSine/6246                         
+                             42324_3394500337_327867                         
+                             1325.mp4'                                       
+                    INFO     Combining to Movie      scene_file_writer.py:739
+                             file.                                           
+                    INFO                             scene_file_writer.py:886
+                             File ready at                                   
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/GraphingTheSine.m                         
+                             p4'                                             
+                                                                             
+                    INFO     Rendered GraphingTheSine            scene.py:255
+                             Played 9 animations                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Graphing the Sine Function')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 1: Create(Axes of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 2: Create(ParametricFunction):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                               
+
+Animation 4: Write(VGroup of 2 submobjects):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 6: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 6: FadeOut(Group):  67%|██████▋   | 10/15 [00:00<00:00, 95.97it/s]
+                                                                            
+
+Animation 7: FadeOut(Text('Graphing the Sine Function')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                
+
+	</STDERR>
+</GraphingTheSine>
+
+<SineWaveProperties>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:16:40] INFO     Animation 0 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             1185818338_1097552385_22313                     
+                             2457)                                           
+[11/09/25 06:16:41] INFO     Animation 1 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/SineWaveProperties/6                         
+                             24642324_3618916923_403                         
+                             1685924.mp4'                                    
+                    INFO     Animation 2 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/SineWaveProperties/6                         
+                             24642324_2338456218_369                         
+                             063857.mp4'                                     
+                    INFO     Writing Period = 2π to   tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/57cd51fe7fbd72                        
+                             37.tex                                          
+                    ERROR    LaTeX compilation error: tex_file_writing.py:314
+                             LaTeX Error: Unicode                            
+                             character π (U+03C0)                            
+                                                                             
+                    ERROR    Context of error:        tex_file_writing.py:348
+                             \usepackage{amssymb}                            
+                             \begin{document}                                
+                             -> \begin{center}                               
+                             Period = 2π                                     
+                             \end{center}                                    
+                             \end{document}                                  
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Properties of the Sine Wave')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 1: Create(Axes of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 1: Create(Axes of 2 submobjects), etc.:  93%|█████████▎| 14/15 [00:00<00:00, 137.92it/s]
+                                                                                                  
+
+Animation 2: Create(ParametricFunction):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                               
+╭──────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/cl │
+│ i/render/commands.py:125 in render                                        │
+│                                                                           │
+│   122 │   │   │   try:                                                    │
+│   123 │   │   │   │   with tempconfig({}):                                │
+│   124 │   │   │   │   │   scene = SceneClass()                            │
+│ ❱ 125 │   │   │   │   │   scene.render()                                  │
+│   126 │   │   │   except Exception:                                       │
+│   127 │   │   │   │   error_console.print_exception()                     │
+│   128 │   │   │   │   sys.exit(1)                                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/sc │
+│ ene/scene.py:237 in render                                                │
+│                                                                           │
+│    234 │   │   """                                                        │
+│    235 │   │   self.setup()                                               │
+│    236 │   │   try:                                                       │
+│ ❱  237 │   │   │   self.construct()                                       │
+│    238 │   │   except EndSceneEarlyException:                             │
+│    239 │   │   │   pass                                                   │
+│    240 │   │   except RerunSceneException:                                │
+│                                                                           │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6 │
+│ 983-4802-9744-30dc11ff21ee/video.py:171 in construct                      │
+│                                                                           │
+│   168 │   │   self.play(Create(sine_graph))                               │
+│   169 │   │                                                               │
+│   170 │   │   period_line = Line(start=axes.c2p(0, 0), end=axes.c2p(2*PI, │
+│ ❱ 171 │   │   period_label = Tex("Period = 2π", font_size=24).next_to(per │
+│   172 │   │   self.play(Create(period_line), Write(period_label))         │
+│   173 │   │                                                               │
+│   174 │   │   amplitude_line = Line(start=axes.c2p(0, 0), end=axes.c2p(0, │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:452 in __init__                                 │
+│                                                                           │
+│   449 │   def __init__(                                                   │
+│   450 │   │   self, *tex_strings, arg_separator="", tex_environment="cent │
+│   451 │   ):                                                              │
+│ ❱ 452 │   │   super().__init__(                                           │
+│   453 │   │   │   *tex_strings,                                           │
+│   454 │   │   │   arg_separator=arg_separator,                            │
+│   455 │   │   │   tex_environment=tex_environment,                        │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:298 in __init__                                 │
+│                                                                           │
+│   295 │   │   │   │   │   │   """,                                        │
+│   296 │   │   │   │   │   ),                                              │
+│   297 │   │   │   │   )                                                   │
+│ ❱ 298 │   │   │   raise compilation_error                                 │
+│   299 │   │   self.set_color_by_tex_to_color_map(self.tex_to_color_map)   │
+│   300 │   │                                                               │
+│   301 │   │   if self.organize_left_to_right:                             │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:277 in __init__                                 │
+│                                                                           │
+│   274 │   │   self.brace_notation_split_occurred = False                  │
+│   275 │   │   self.tex_strings = self._break_up_tex_strings(tex_strings)  │
+│   276 │   │   try:                                                        │
+│ ❱ 277 │   │   │   super().__init__(                                       │
+│   278 │   │   │   │   self.arg_separator.join(self.tex_strings),          │
+│   279 │   │   │   │   tex_environment=self.tex_environment,               │
+│   280 │   │   │   │   tex_template=self.tex_template,                     │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:80 in __init__                                  │
+│                                                                           │
+│    77 │   │                                                               │
+│    78 │   │   assert isinstance(tex_string, str)                          │
+│    79 │   │   self.tex_string = tex_string                                │
+│ ❱  80 │   │   file_name = tex_to_svg_file(                                │
+│    81 │   │   │   self._get_modified_expression(tex_string),              │
+│    82 │   │   │   environment=self.tex_environment,                       │
+│    83 │   │   │   tex_template=self.tex_template,                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/ut │
+│ ils/tex_file_writing.py:65 in tex_to_svg_file                             │
+│                                                                           │
+│    62 │   if svg_file.exists():                                           │
+│    63 │   │   return svg_file                                             │
+│    64 │                                                                   │
+│ ❱  65 │   dvi_file = compile_tex(                                         │
+│    66 │   │   tex_file,                                                   │
+│    67 │   │   tex_template.tex_compiler,                                  │
+│    68 │   │   tex_template.output_format,                                 │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/ut │
+│ ils/tex_file_writing.py:212 in compile_tex                                │
+│                                                                           │
+│   209 │   │   if cp.returncode != 0:                                      │
+│   210 │   │   │   log_file = tex_file.with_suffix(".log")                 │
+│   211 │   │   │   print_all_tex_errors(log_file, tex_compiler, tex_file)  │
+│ ❱ 212 │   │   │   raise ValueError(                                       │
+│   213 │   │   │   │   f"{tex_compiler} error converting to"               │
+│   214 │   │   │   │   f" {output_format[1:]}. See log output above or"    │
+│   215 │   │   │   │   f" the log file: {log_file}",                       │
+╰───────────────────────────────────────────────────────────────────────────╯
+ValueError: latex error converting to dvi. See log output above or the log 
+file: 
+generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/Tex/57cd51fe7fbd7237.lo
+g
+
+	</STDERR>
+</SineWaveProperties>
+
+<Conclusion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:16:41] INFO     Animation 0 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             1185818338_605623736_223132                     
+                             457)                                            
+[11/09/25 06:16:42] INFO     Animation 1 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3715024068_195765                     
+                             1218)                                           
+                    INFO     Animation 2 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_1038707267_218308                     
+                             9199)                                           
+                    INFO     Animation 3 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_1992893178_409485                     
+                             83)                                             
+                    INFO     Animation 4 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3559738535_316918                     
+                             3488)                                           
+                    INFO     Animation 5 : Using cached  cairo_renderer.py:89
+                             data (hash :                                    
+                             624642324_3394500337_210259                     
+                             938)                                            
+                    INFO     Combining to Movie      scene_file_writer.py:739
+                             file.                                           
+                    INFO                             scene_file_writer.py:886
+                             File ready at                                   
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/Conclusion.mp4'                           
+                                                                             
+                    INFO     Rendered Conclusion                 scene.py:255
+                             Played 6 animations                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Conclusion')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                             
+
+Animation 1: Write(VGroup of 3 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 3: FadeOut(VGroup of 3 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 4: FadeOut(Text('Conclusion')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                               
+
+	</STDERR>
+</Conclusion>
+

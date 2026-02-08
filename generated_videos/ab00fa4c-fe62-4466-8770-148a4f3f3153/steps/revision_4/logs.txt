@@ -1,0 +1,609 @@
+<IntroProjectileMotion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:54:50] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_1569897095_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_1123671985)                                  
+[11/09/25 17:54:51] INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_1073541999_805072192.mp4'                          
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_23478867_3095406569.mp4'                           
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_619355950)                                  
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2328458017_3024683503)                                 
+[11/09/25 17:54:52] INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1915195537_4099749644)                                 
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_489360497_3805415139)                                  
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1077244729_3075512072)                                 
+                    INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_355639780)                                  
+                    INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_900595053_1149392965)                                  
+                    INFO     Animation 11 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_789064381_3507943507)                                  
+                    INFO     Animation 12 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_828564897_672992755)                                   
+[11/09/25 17:54:53] INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/IntroProjectileMotion.mp4'                                     
+                                                                                              
+                    INFO     Rendered IntroProjectileMotion                       scene.py:255
+                             Played 13 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('What is Projectile Motion?')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 2: Write(Text('The motion of an object thrown or projected into the air,')):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 2: Write(Text('The motion of an object thrown or projected into the air,')):  73%|███████▎  | 22/30 [00:00<00:00, 214.43it/s]
+                                                                                                                                       
+
+Animation 3: Write(Text('subject only to the acceleration of gravity.')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                                
+
+Animation 5: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 6: Create(VGroup of 2 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 7: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 8: FadeIn(Dot), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                     
+
+Animation 10: FadeIn(Text('Subject ONLY to gravity')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 12: FadeOut(Text('What is Projectile Motion?')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                      
+
+	</STDERR>
+</IntroProjectileMotion>
+
+<GravitysRole>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:54:53] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_2098215112_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_556291679)                                   
+[11/09/25 17:54:54] INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2020219817_2684050399)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_509804891)                                  
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1007759958_2025396036)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_1499229925)                                  
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_3098720757_2660181228)                                 
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_926259125)                                   
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1994313012_1307852739)                                 
+                    INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_3372493525)                                 
+[11/09/25 17:54:55] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_2216754513_580889291.mp4'                                   
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_2631580503_1085891495.mp4'                                  
+[11/09/25 17:54:56] INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_245829985_1994009428.mp4'                                   
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_789064381_1879080699.mp4'                                   
+                    INFO     Animation 14 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_2072194788_827088283.mp4'                                   
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/GravitysRole.mp4'                                              
+                                                                                              
+                    INFO     Rendered GravitysRole                                scene.py:255
+                             Played 15 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Constant Pull of Gravity')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                               
+
+Animation 2: Write(Text('Gravity acts downwards, constantly accelerating objects.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                           
+
+Animation 4: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 6: GrowArrow(Arrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                          
+
+Animation 8: Write(MathTex('= 9.8 \\text{ m/s}^2')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                          
+
+Animation 10: _MethodAnimation(Dot), etc.:   0%|          | 0/38 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 12: Write(Text('This acceleration is constant, always pointing downwards.')):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 12: Write(Text('This acceleration is constant, always pointing downwards.')):  77%|███████▋  | 23/30 [00:00<00:00, 226.46it/s]
+                                                                                                                                        
+
+Animation 14: FadeOut(Text('The Constant Pull of Gravity')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 14: FadeOut(Text('The Constant Pull of Gravity')), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 77.14it/s]
+                                                                                                                 
+
+	</STDERR>
+</GravitysRole>
+
+<HorizontalMotion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:54:57] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_3127871403_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_1635559341)                                  
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_3897548605_2510752340)                                 
+[11/09/25 17:54:58] INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_2342593844)                                 
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1263224837_3258744913)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_818150215_689512730)                                   
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_1245297869)                                  
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_3087257754_156471054)                                  
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_2184141392)                                 
+[11/09/25 17:54:59] INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_532949869_210324074)                                   
+                    INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_789064381_404609751)                                   
+                    INFO     Animation 11 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_1979111416_2645933166)                                 
+[11/09/25 17:55:00] INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/HorizontalMotion.mp4'                                          
+                                                                                              
+                    INFO     Rendered HorizontalMotion                            scene.py:255
+                             Played 12 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Horizontal Motion: Unaffected')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                
+
+Animation 2: Write(Text('Without air resistance, horizontal velocity remains constant.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                
+
+Animation 4: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 5: GrowArrow(Arrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                          
+
+Animation 7: _MethodAnimation(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                         
+
+Animation 9: Write(Text('No horizontal forces mean no horizontal acceleration.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                        
+
+Animation 11: FadeOut(Text('Horizontal Motion: Unaffected')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                         
+
+	</STDERR>
+</HorizontalMotion>
+
+<VerticalMotion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:55:00] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_3714922814_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_4281533882)                                  
+[11/09/25 17:55:01] INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2984605665_3847305380)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_1175871484)                                 
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1170015226_2420219869)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1887878075_4076547958)                                 
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_679681775)                                   
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_1206058459_3495528390.mp4'                                
+[11/09/25 17:55:02] INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_2807652955_1454678390.mp4'                                
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_3225834142_2101706797.mp4'                                
+[11/09/25 17:55:03] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_2232573245_2040768646.mp4'                                
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_4100106403_2331775000.mp4'                                
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/VerticalMotion.mp4'                                            
+                                                                                              
+                    INFO     Rendered VerticalMotion                              scene.py:255
+                             Played 12 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text("Vertical Motion: Gravity's Influence")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                       
+
+Animation 2: Write(Text('Vertical velocity changes due to constant downward gravity.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                              
+
+Animation 4: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 5: GrowArrow(Arrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                          
+
+Animation 7: _MethodAnimation(ValueTracker):   0%|          | 0/60 [00:00<?, ?it/s]
+                                                                                   
+
+Waiting 8:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                 
+
+Animation 9: Write(Text('Gravity slows it down going up, and speeds it up going down.')):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 9: Write(Text('Gravity slows it down going up, and speeds it up going down.')):  73%|███████▎  | 22/30 [00:00<00:00, 219.08it/s]
+                                                                                                                                          
+
+Waiting 10:   0%|          | 0/30 [00:00<?, ?it/s]
+Waiting 10:  63%|██████▎   | 19/30 [00:00<00:00, 182.38it/s]
+                                                            
+
+Animation 11: FadeOut(Text("Vertical Motion: Gravity's Influence")), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 11: FadeOut(Text("Vertical Motion: Gravity's Influence")), etc.:  53%|█████▎    | 8/15 [00:00<00:00, 73.03it/s]
+                                                                                                                         
+
+	</STDERR>
+</VerticalMotion>
+
+<CombiningMotions>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:55:04] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_2954894281_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_875455228)                                   
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_45899811_339961839)                                    
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_1951917833)                                 
+[11/09/25 17:55:05] INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_3648788982_695420274)                                  
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_3215279704_3210191750)                                 
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_851263180)                                   
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/CombiningMotions/4                         
+                             04203794_1555372237_2058870578.mp4'                              
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_313232593)                                   
+[11/09/25 17:55:06] INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1042236191_4202596813)                                 
+                    INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             404203794_233831863_3717310316)                                  
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Putting It Together: The Parabolic Path')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                          
+
+Animation 2: Write(Text('Horizontal and vertical motions combine to form a parabola.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                              
+
+Animation 4: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 5: GrowArrow(Arrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                          
+
+Animation 7: TransformFromCopy(Arrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 9: FadeOut(VGroup of 2 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                    
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148 │
+│ a4f3f3153/video.py:562 in construct                                                        │
+│                                                                                            │
+│   559 │   │   flight_time = 2 * initial_vy / g                                             │
+│   560 │   │                                                                                │
+│   561 │   │   # Camera movement updater                                                    │
+│ ❱ 562 │   │   initial_camera_center = self.camera.frame.get_center()                       │
+│   563 │   │   def update_camera_frame(frame):                                              │
+│   564 │   │   │   target_x = ball.get_center()[0]                                          │
+│   565 │   │   │   # Limit camera movement to prevent going off-screen                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+AttributeError: 'Camera' object has no attribute 'frame'
+
+	</STDERR>
+</CombiningMotions>
+
+<KeyConcepts>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:55:06] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_280489478_223132457)                                  
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_2230953943)                                  
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_316799050_2261085448)                                  
+[11/09/25 17:55:07] INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_3913851369)                                  
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2225882015_3851386383)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_67500774)                                    
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1725207055_3263177358)                                 
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_882063936)                                  
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_3352805231_756595621.mp4'                                    
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_3689129091.mp4'                                   
+[11/09/25 17:55:08] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_277681254_1356501266.mp4'                                    
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_14816842.mp4'                                     
+                    INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_358671574_3732269303.mp4'                                    
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_1289269116.mp4'                                   
+                    INFO     Animation 14 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2700324443_1897788566.mp4'                                   
+[11/09/25 17:55:09] INFO     Animation 15 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_2408544595.mp4'                                   
+                    INFO     Animation 16 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2552182239_2314707172.mp4'                                   
+                    INFO     Animation 17 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_1917965113.mp4'                                   
+[11/09/25 17:55:10] INFO     Animation 18 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2542450786_1458624404.mp4'                                   
+                    INFO     Animation 19 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_789064381_2530071689.mp4'                                    
+[11/09/25 17:55:11] INFO     Animation 20 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_3607178501_2483429016.mp4'                                   
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/KeyConcepts.mp4'                                               
+                                                                                              
+                    INFO     Rendered KeyConcepts                                 scene.py:255
+                             Played 21 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Key Concepts of Projectile Motion')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 2: Create(ArcBetweenPoints):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                            
+
+Animation 4: FadeIn(Dot):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                               
+
+Animation 6: GrowArrow(Arrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                          
+
+Animation 8: Write(Text('1. Initial Velocity (v₀) & Launch Angle (θ)')), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 8: Write(Text('1. Initial Velocity (v₀) & Launch Angle (θ)')), etc.:  93%|█████████▎| 28/30 [00:00<00:00, 270.78it/s]
+                                                                                                                               
+
+Animation 10: Create(DashedLine), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                              
+
+Animation 12: Write(Text('2. Maximum Height (H)')), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                
+
+Animation 14: Create(DashedLine), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                              
+
+Animation 16: Write(Text('3. Range (R)')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                       
+
+Animation 18: Write(Text('Understanding these components helps\npredict projectile trajectories.')):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 18: Write(Text('Understanding these components helps\npredict projectile trajectories.')):  67%|██████▋   | 20/30 [00:00<00:00, 196.68it/s]
+                                                                                                                                                     
+
+Animation 20: FadeOut(Text('Key Concepts of Projectile Motion')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 20: FadeOut(Text('Key Concepts of Projectile Motion')), etc.:  40%|████      | 6/15 [00:00<00:00, 53.96it/s]
+Animation 20: FadeOut(Text('Key Concepts of Projectile Motion')), etc.:  80%|████████  | 12/15 [00:00<00:00, 53.47it/s]
+                                                                                                                       
+
+	</STDERR>
+</KeyConcepts>
+

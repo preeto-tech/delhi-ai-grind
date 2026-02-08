@@ -1,0 +1,46 @@
+<CircleAnimation>
+	<STDOUT>
+		Manim Community v0.19.0
+
+
+	</STDOUT>
+	<STDERR>
+		╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/1fa4c42f- │
+│ 034d-424b-aaba-ee5bc44b3c4b/video.py:12 in construct                     │
+│                                                                          │
+│    9 │   │   title_group = VGroup(title_bg, title).arrange(DOWN)         │
+│   10 │   │   title_group.to_edge(UP, buff=0.5)                           │
+│   11 │   │                                                               │
+│ ❱ 12 │   │   self.play(FadeInFrom(title_group, direction=UP))            │
+│   13 │   │   self.wait(0.5)                                              │
+│   14 │   │                                                               │
+│   15 │   │   # Create a circle                                           │
+╰──────────────────────────────────────────────────────────────────────────╯
+NameError: name 'FadeInFrom' is not defined
+
+	</STDERR>
+</CircleAnimation>
+

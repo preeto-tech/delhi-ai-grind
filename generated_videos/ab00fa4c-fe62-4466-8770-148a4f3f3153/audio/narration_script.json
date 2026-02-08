@@ -1,0 +1,63 @@
+{
+  "scenes": [
+    {
+      "scene_name": "IntroProjectileMotion",
+      "narration": "Have you ever wondered why a thrown ball follows a curved path? This is called projectile motion. It describes the movement of any object launched into the air, only acted upon by the force of gravity. From a basketball shot to a rocket launching, understanding projectile motion helps us predict where things will land.",
+      "start_time": 0.0,
+      "duration": 16.5,
+      "end_time": 16.5,
+      "estimated_words": 49,
+      "speaking_rate_wpm": 178
+    },
+    {
+      "scene_name": "GravitysRole",
+      "narration": "The key player in projectile motion is gravity. Once an object leaves your hand, or a cannon, gravity is the only significant force pulling it downwards. This constant downward pull causes the object to accelerate, meaning its vertical speed continuously changes throughout its flight.",
+      "start_time": 16.5,
+      "duration": 19.0,
+      "end_time": 35.5,
+      "estimated_words": 52,
+      "speaking_rate_wpm": 164
+    },
+    {
+      "scene_name": "HorizontalMotion",
+      "narration": "To understand this complex motion, we break it down into two independent components: horizontal and vertical. Horizontally, assuming we ignore air resistance, there are no forces acting on the object. This means its horizontal velocity remains constant throughout its entire trajectory.",
+      "start_time": 35.5,
+      "duration": 19.0,
+      "end_time": 54.5,
+      "estimated_words": 54,
+      "speaking_rate_wpm": 171
+    },
+    {
+      "scene_name": "VerticalMotion",
+      "narration": "Vertically, the situation is different. Gravity constantly acts downwards. As the object rises, gravity slows it down until it momentarily stops at the highest point. Then, gravity speeds it up again as it falls back towards the ground, causing a consistent downward acceleration.",
+      "start_time": 54.5,
+      "duration": 18.0,
+      "end_time": 72.5,
+      "estimated_words": 55,
+      "speaking_rate_wpm": 183
+    },
+    {
+      "scene_name": "CombiningMotions",
+      "narration": "When we combine these two independent motions \u2013 the steady horizontal movement and the vertically accelerating movement due to gravity \u2013 we get the characteristic curved path of a projectile. Each component acts as if the other isn't there, yet together they define the object's complete trajectory.",
+      "start_time": 72.5,
+      "duration": 21.0,
+      "end_time": 93.5,
+      "estimated_words": 61,
+      "speaking_rate_wpm": 174
+    },
+    {
+      "scene_name": "KeyConcepts",
+      "narration": "So, remember these key concepts: Projectile motion is the combination of independent horizontal and vertical motions. Horizontal velocity is constant without air resistance. Vertical velocity changes due to constant acceleration from gravity. This results in the predictable, parabolic path we observe for all projectiles. Understanding these principles unlocks the physics of flight.",
+      "start_time": 93.5,
+      "duration": 23.0,
+      "end_time": 116.5,
+      "estimated_words": 73,
+      "speaking_rate_wpm": 190
+    }
+  ],
+  "metadata": {
+    "total_duration": 116.5,
+    "speaking_style": "educational",
+    "tone": "clear and engaging"
+  }
+}

@@ -1,0 +1,242 @@
+You are an expert code reviewer specialized in the manim visualization library.
+
+You will be receiving the current iteration of code <video_code> for a manim video that has rendered successfully with 100.0% of scenes working (1 of 1). Since the code is functionally working well, focus on VISUAL IMPROVEMENTS and CREATIVE ENHANCEMENTS.
+
+Additionally you will receive: 
+- Previous Reviews -> previous reviews of the current or past iterations of the code.
+- Execution Logs / Errors -> The execution logs of the current code, which may contain useful error details. 
+
+# Previous Reviews:
+<previous_reviews>
+
+</previous_reviews>
+
+# Video Code:
+<video_code>
+from manim import *
+
+class PythagoreanTheorem(Scene):
+    def construct(self):
+        # Title
+        title = Text("Pythagorean Theorem", font_size=48)
+        title.to_edge(UP, buff=0.5)
+        self.play(Write(title))
+        self.wait(1)
+
+        # Right Triangle
+        triangle = Polygon([0, 0, 0], [4, 0, 0], [0, 3, 0], color=BLUE)
+        a_label = Tex("a", font_size=24)
+        b_label = Tex("b", font_size=24)
+        c_label = Tex("c", font_size=24)
+
+        line1 = Line(triangle.get_corner(UR), triangle.get_corner(DR))
+        line2 = Line(triangle.get_corner(DR), triangle.get_corner(DL))
+        right_angle = RightAngle(line1, line2, color=YELLOW, stroke_width=2)
+
+        triangle_group = VGroup(triangle, a_label, b_label, c_label, right_angle).scale(0.7).move_to(LEFT * 3)
+        a_label.scale(0.7).move_to([2 * 0.7, -0.4 * 0.7, 0])
+        b_label.scale(0.7).move_to([-0.4 * 0.7, 1.5 * 0.7, 0])
+        c_label.scale(0.7).move_to([2 * 0.7, 1.5 * 0.7, 0])
+
+        self.play(Create(triangle), Write(a_label), Write(b_label), Write(c_label), Create(right_angle))
+        self.wait(1)
+
+        # Squares
+        a_square = Square(side_length=4, color=GREEN, fill_opacity=0.5).move_to([6, -2, 0])
+        a_square.set_width(triangle.get_width())
+        a_square.move_to([triangle.get_center()[0] + triangle.get_width()/2, triangle.get_center()[1] - triangle.get_height()/2, 0])
+
+        b_square = Square(side_length=3, color=RED, fill_opacity=0.5).move_to([6, 2, 0])
+        b_square.set_height(triangle.get_height())
+        b_square.move_to([triangle.get_center()[0] - triangle.get_width()/2, triangle.get_center()[1] + triangle.get_height()/2, 0])
+
+        c_square = Square(side_length=5, color=ORANGE, fill_opacity=0.5).move_to([6, 0, 0])
+        c_square.set_width(np.sqrt(triangle.get_width()**2 + triangle.get_height()**2))
+        c_square.rotate(np.arctan(triangle.get_height()/triangle.get_width()))
+        c_square.move_to(triangle.get_center())
+
+        a_square_label = Tex("a²", font_size=24)
+        b_square_label = Tex("b²", font_size=24)
+        c_square_label = Tex("c²", font_size=24)
+
+        squares_group = VGroup(a_square, b_square, c_square, a_square_label, b_square_label, c_square_label).scale(0.7).move_to(RIGHT * 3)
+        a_square_label.scale(0.7).move_to(a_square.get_center())
+        b_square_label.scale(0.7).move_to(b_square.get_center())
+        c_square_label.scale(0.7).move_to(c_square.get_center())
+
+        self.play(Create(a_square), Write(a_square_label))
+        self.play(Create(b_square), Write(b_square_label))
+        self.play(Create(c_square), Write(c_square_label))
+        self.wait(1)
+
+        # Formula
+        formula = MathTex("a^2", "+", "b^2", "=", "c^2", font_size=48).scale(0.7).move_to(DOWN * 2)
+        formula[0].set_color(GREEN)
+        formula[2].set_color(RED)
+        formula[4].set_color(ORANGE)
+
+        self.play(Write(formula))
+        self.wait(2)
+
+        # Explanation
+        explanation1 = Text("The area of the square on the hypotenuse", font_size=24)
+        explanation2 = Text("is equal to the sum of the areas", font_size=24)
+        explanation3 = Text("of the squares on the other two sides.", font_size=24)
+
+        explanation = VGroup(explanation1, explanation2, explanation3).arrange(DOWN, buff=0.3).scale(0.7).move_to(DOWN * 3)
+        self.play(Write(explanation))
+        self.wait(3)
+
+        self.play(FadeOut(title, triangle_group, squares_group, formula, explanation))
+        self.wait(1)
+</video_code>
+
+# Execution Logs:
+<execution_logs>
+<PythagoreanTheorem>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 04:48:54] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_3020662018_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_25361                     
+                             9988)                                          
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_375250751_320059                     
+                             2229)                                          
+[11/09/25 04:48:55] INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_88909                     
+                             7463)                                          
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3568635712_32540                     
+                             45677)                                         
+                    INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1776529572_27870                     
+                             52621)                                         
+                    INFO     Animation 6 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_466332537_212522                     
+                             2180)                                          
+                    INFO     Animation 7 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_17978                     
+                             7432)                                          
+                    INFO     Animation 8 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2468697586_95211                     
+                             6466)                                          
+                    INFO     Animation 9 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2844360058_41493                     
+                             73612)                                         
+                    INFO     Animation 10 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_3030659950_19552                     
+                             46123)                                         
+                    INFO     Animation 11 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_2552855209_12525                     
+                             40451)                                         
+                    INFO     Animation 12 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_610933172_270689                     
+                             9483)                                          
+[11/09/25 04:48:56] INFO     Animation 13 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_4217992463_90150                     
+                             494)                                           
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/42                         
+                             8d4a6c-02e5-4b8f-9f83-                         
+                             6c5454cfcb20/videos/vi                         
+                             deo/480p15/Pythagorean                         
+                             Theorem.mp4'                                   
+                                                                            
+                    INFO     Rendered PythagoreanTheorem        scene.py:255
+                             Played 14 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Pythagorean Theorem')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                      
+
+Animation 2: Create(Polygon), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                         
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:31: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  a_square.set_width(triangle.get_width())
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:31: DeprecationWarning: This method is not guaranteed to stay around. Please prefer setting the attribute normally or with Mobject.set().
+  a_square.set_width(triangle.get_width())
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:32: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  a_square.move_to([triangle.get_center()[0] + triangle.get_width()/2, triangle.get_center()[1] - triangle.get_height()/2, 0])
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:35: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  b_square.set_height(triangle.get_height())
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:35: DeprecationWarning: This method is not guaranteed to stay around. Please prefer setting the attribute normally or with Mobject.set().
+  b_square.set_height(triangle.get_height())
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:36: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  b_square.move_to([triangle.get_center()[0] - triangle.get_width()/2, triangle.get_center()[1] + triangle.get_height()/2, 0])
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:39: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  c_square.set_width(np.sqrt(triangle.get_width()**2 + triangle.get_height()**2))
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:39: DeprecationWarning: This method is not guaranteed to stay around. Please prefer setting the attribute normally or with Mobject.set().
+  c_square.set_width(np.sqrt(triangle.get_width()**2 + triangle.get_height()**2))
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:40: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  c_square.rotate(np.arctan(triangle.get_height()/triangle.get_width()))
+
+Animation 4: Create(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                        
+
+Animation 5: Create(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                        
+
+Animation 6: Create(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                        
+
+Animation 8: Write(MathTex('a^2 + b^2 = c^2')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                     
+
+Animation 10: Write(VGroup of 3 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 12: FadeOut(Group):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                   
+
+	</STDERR>
+</PythagoreanTheorem>
+
+
+</execution_logs>
+
+There also may be images provided to you, if so, please make them a priority in your review: Provide visual feedback for every scene / image you receive.
+
+Since the code is working well technically, conduct a thorough review focused on VISUAL ENHANCEMENTS and provide creative suggestions to make the animation more engaging, polished, and visually appealing.
+
+If there are scenes that are not working yet, focus on fixing these critical issues first, while making only minor suggestions for the visual improvements.
+
+IMPORTANT: Do not include things that were already mentioned in <previous_reviews>. Except for things that were not fixed.
+
+Put special focus on the following aspects:
+
+- Visual composition and layout improvements
+- Creative use of manim features (transforms, morphing, camera movements)
+- Visual hierarchy
+- Background elements, decorative components
+- Scene transitions and continuity
+- Overall visual polish and professional appearance
+- Be tasteful, do not overdo it, keep the styling minimal but elegant, according to modern design principles
+
+Do NOT propose to use external resources or dependencies like svg's, images, or other libraries.
+
+Give feedback that will make the video more visually appealing and engaging, even if the current version works correctly. 

@@ -1,0 +1,129 @@
+<PythagoreanTheorem>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 04:49:54] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_3324033677_2358                     
+                             810818)                                        
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_607175034_183858                     
+                             7085)                                          
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_34757                     
+                             13449)                                         
+                    INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4227946023_12329                     
+                             79291)                                         
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_55151                     
+                             8375)                                          
+                    INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3739583207_16258                     
+                             70845)                                         
+                    INFO     Animation 6 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_44928                     
+                             1305)                                          
+[11/09/25 04:49:55] INFO     Animation 7 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1815214762_32679                     
+                             58405)                                         
+                    INFO     Animation 8 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1875499496_74082                     
+                             2805)                                          
+                    INFO     Animation 9 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1212223765_31666                     
+                             74154)                                         
+                    INFO     Animation 10 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_4217992463_40947                     
+                             61034)                                         
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: LaggedStart(Group):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                      
+
+Animation 1: FadeIn(Text('Pythagorean Theorem')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                       
+
+Animation 3: GrowFromEdge(Polygon), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                               
+
+Animation 5: Create(RightAngle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                      
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:38: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  a_square.set_width(triangle.get_width())
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:38: DeprecationWarning: This method is not guaranteed to stay around. Please prefer setting the attribute normally or with Mobject.set().
+  a_square.set_width(triangle.get_width())
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:39: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  a_square.move_to(triangle.get_right() + RIGHT * a_square.get_width()/2 + DOWN * a_square.get_height()/2)
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:42: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  b_square.set_height(triangle.get_height())
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:42: DeprecationWarning: This method is not guaranteed to stay around. Please prefer setting the attribute normally or with Mobject.set().
+  b_square.set_height(triangle.get_height())
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:43: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  b_square.move_to(triangle.get_top() + UP * b_square.get_height()/2 + LEFT * b_square.get_width()/2)
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:46: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  c_square.set_width(np.sqrt(triangle.get_width()**2 + triangle.get_height()**2))
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:46: DeprecationWarning: This method is not guaranteed to stay around. Please prefer setting the attribute normally or with Mobject.set().
+  c_square.set_width(np.sqrt(triangle.get_width()**2 + triangle.get_height()**2))
+/Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c-02e5-4b8f-9f83-6c5454cfcb20/video.py:47: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  c_square.rotate(np.arctan(triangle.get_height()/triangle.get_width()))
+
+Animation 7: FadeIn(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                        
+
+Animation 8: FadeIn(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                        
+
+Animation 9: FadeIn(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                        
+╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/428d4a6c- │
+│ 02e5-4b8f-9f83-6c5454cfcb20/video.py:65 in construct                     │
+│                                                                          │
+│   62 │   │   self.wait(1)                                                │
+│   63 │   │                                                               │
+│   64 │   │   # Camera movement                                           │
+│ ❱ 65 │   │   self.play(self.camera.frame.animate.move_to(ORIGIN))        │
+│   66 │   │                                                               │
+│   67 │   │   # Formula                                                   │
+│   68 │   │   formula = MathTex("a^2", "+", "b^2", "=", "c^2", font_size= │
+╰──────────────────────────────────────────────────────────────────────────╯
+AttributeError: 'Camera' object has no attribute 'frame'
+
+	</STDERR>
+</PythagoreanTheorem>
+

@@ -1,0 +1,15 @@
+2025-11-09 03:05:58,768 - __main__ - INFO - Starting Manim Video Generation API on port 5001
+2025-11-09 03:05:58,768 - __main__ - INFO - Redis: localhost:6379
+2025-11-09 03:05:58,768 - __main__ - INFO - Video retention: 24 hours
+ * Tip: There are .env files present. Install python-dotenv to use them.
+ * Serving Flask app 'api_server'
+ * Debug mode: off
+2025-11-09 03:05:58,775 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://10.191.46.7:5001
+2025-11-09 03:05:58,775 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-09 03:06:08,453 - werkzeug - INFO - 127.0.0.1 - - [09/Nov/2025 03:06:08] "GET /health HTTP/1.1" 200 -
+2025-11-09 03:06:49,870 - werkzeug - INFO - 127.0.0.1 - - [09/Nov/2025 03:06:49] "[33mGET /status HTTP/1.1[0m" 404 -
+2025-11-09 03:07:49,871 - werkzeug - INFO - 127.0.0.1 - - [09/Nov/2025 03:07:49] "[33mGET /status HTTP/1.1[0m" 404 -
+2025-11-09 03:08:49,887 - werkzeug - INFO - 127.0.0.1 - - [09/Nov/2025 03:08:49] "[33mGET /status HTTP/1.1[0m" 404 -

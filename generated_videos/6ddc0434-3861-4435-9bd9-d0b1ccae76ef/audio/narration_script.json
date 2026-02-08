@@ -1,0 +1,18 @@
+{
+  "scenes": [
+    {
+      "scene_name": "TwinklingStar",
+      "narration": "Let's create a twinkling star animation! First, we write the title, 'Twinkling Star', at the top of the screen. Now, a yellow star appears. Watch as it twinkles, scaling up and down to create a shimmering effect. The animation repeats several times.",
+      "start_time": 0.0,
+      "duration": 7.0,
+      "end_time": 7.0,
+      "estimated_words": 40,
+      "speaking_rate_wpm": 150
+    }
+  ],
+  "metadata": {
+    "total_duration": 8.0,
+    "speaking_style": "educational",
+    "tone": "clear and engaging"
+  }
+}

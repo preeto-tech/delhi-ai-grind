@@ -1,0 +1,546 @@
+<IntroPhotosynthesis>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:41] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_3805722465_223132457)                                 
+[11/09/25 10:55:42] INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_1266336611)                                 
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_3885572804_1343833488)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_1479755757_3946399781)                                 
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4247107814_952564395)                                  
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_2046899392_2070826596)                                 
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_1995039414)                                 
+[11/09/25 10:55:43] INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_2081808944_1625445734)                                 
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4247107814_3169353370)                                 
+                    INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_3042691393_61257058)                                   
+                    INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             624642324_4071516364_3196764103)                                 
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /IntroPhotosynthesis.mp4'                                        
+                                                                                              
+                    INFO     Rendered IntroPhotosynthesis                         scene.py:255
+                             Played 11 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('What is Photosynthesis?')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                          
+
+Animation 2: FadeIn(Text('The process by which green plants and some other organisms')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                              
+
+Animation 3: FadeIn(Text('use sunlight to synthesize foods from carbon dioxide and water.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                   
+
+Animation 5: Create(VGroup of 3 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 7: Write(Text("It's essential for life on Earth!")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 9: FadeOut(VGroup of 5 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                    
+
+	</STDERR>
+</IntroPhotosynthesis>
+
+<PhotosynthesisIngredients>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:44] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_2161843891_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_377021214)                                  
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_4257377245_882953720.mp                         
+                             4'                                                               
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_2341082278_1586103761.m                         
+                             p4'                                                              
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_3909614137_3545039976.m                         
+                             p4'                                                              
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_2341082278_1999820101.m                         
+                             p4'                                                              
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_2509569772_20145611.mp4                         
+                             '                                                                
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_4247107814_3917312187.m                         
+                             p4'                                                              
+[11/09/25 10:55:45] INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_2522090948_4007227714.m                         
+                             p4'                                                              
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_4249682336_1389844399.m                         
+                             p4'                                                              
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_1398877417_2217050310.m                         
+                             p4'                                                              
+                    INFO     Animation 11 : Using cached data (hash :     cairo_renderer.py:89
+                             624642324_4071516364_90150494)                                   
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /PhotosynthesisIngredients.mp4'                                  
+                                                                                              
+                    INFO     Rendered PhotosynthesisIngredients                   scene.py:255
+                             Played 12 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Ingredients for Life')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                           
+
+Animation 2: FadeIn(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 4: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 6: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 8: _MethodAnimation(VGroup of 3 submobjects), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 8: _MethodAnimation(VGroup of 3 submobjects), etc.:  77%|███████▋  | 23/30 [00:00<00:00, 223.41it/s]
+                                                                                                              
+
+Animation 10: FadeOut(VGroup of 5 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                      
+
+	</STDERR>
+</PhotosynthesisIngredients>
+
+<PhotosynthesisLocation>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:46] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_3852725437_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_3155877592)                                 
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_1838238852_1919278853)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_2414352146)                                 
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_3284316885_4059712765)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_2341082278_633689222)                                  
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_3901922484_126212389)                                  
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_2341082278_52745094)                                   
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Photosynthesis Factory')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 2: Create(VGroup of 2 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 4: Write(Text('Leaf')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                       
+
+Animation 6: Create(SurroundingRectangle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                
+/Users/aadityasingh/Documents/manim-generator/generated_videos/d7ac354c-8296-4448-88d2-0f77eab43709/video.py:149: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  cell_cytoplasm.set_width(cell_outline.get_width() * 0.8, stretch=True) # Scale to fit
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/d7ac354c-8296-4448-88d2-0f7 │
+│ 7eab43709/video.py:149 in construct                                                        │
+│                                                                                            │
+│   146 │   │   cell_cytoplasm = VGroup(*[single_dot_template.copy() for _ in range(100)])   │
+│   147 │   │   cell_cytoplasm.arrange_in_grid(rows=10, cols=10, buff=0.2)                   │
+│   148 │   │   cell_cytoplasm.move_to(cell_outline.get_center())                            │
+│ ❱ 149 │   │   cell_cytoplasm.set_width(cell_outline.get_width() * 0.8, stretch=True) # Sca │
+│   150 │   │   cell_cytoplasm.set_height(cell_outline.get_height() * 0.8, stretch=True) # S │
+│   151 │   │   cell_cytoplasm.set_opacity(0.3)                                              │
+│   152                                                                                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.setter() got an unexpected keyword argument 'stretch'
+
+	</STDERR>
+</PhotosynthesisLocation>
+
+<PhotosynthesisProcess>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:47] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_3776767942_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_1280265187)                                 
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_2047391642_751729178.mp4'                           
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4071516364_2368460496.mp4'                          
+                    INFO     Writing \xrightarrow{} to                 tex_file_writing.py:111
+                             generated_videos/d7ac354c-8296-4448-88d2-                        
+                             0f77eab43709/Tex/070ea37fb214b910.tex                            
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_3814842871_2156143736.mp4'                          
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4071516364_1836938802.mp4'                          
+[11/09/25 10:55:48] INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4261358323_536229540.mp4'                           
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4247107814_4162937803.mp4'                          
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_726405733_4238785586.mp4'                           
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4071516364_4108874893.mp4'                          
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_2215734278_3219631542.mp4'                          
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_2341082278_3049905792.mp4'                          
+                    INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_2378009193_722273426.mp4'                           
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4247107814_1483299175.mp4'                          
+[11/09/25 10:55:49] INFO     Animation 14 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_1013576554_1850236102.mp4'                          
+                    INFO     Animation 15 : Using cached data (hash :     cairo_renderer.py:89
+                             624642324_4071516364_154655913)                                  
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /PhotosynthesisProcess.mp4'                                      
+                                                                                              
+                    INFO     Rendered PhotosynthesisProcess                       scene.py:255
+                             Played 16 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Photosynthesis Process')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 2: Write(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 4: Write(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 6: Write(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 8: _MethodAnimation(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 10: Write(Text('Inputs:')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 12: Create(Arrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                         
+
+Animation 14: FadeOut(VGroup of 9 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                      
+
+	</STDERR>
+</PhotosynthesisProcess>
+
+<PhotosynthesisProducts>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:49] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_1977824270_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_194489713)                                  
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_1736932336_164037951)                                  
+[11/09/25 10:55:50] INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4247107814_3659689877)                                 
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_1430903679_3506610125.mp4'                         
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_4247107814_33350557.mp4'                           
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_2819644864_960701110.mp4'                          
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_4071516364_3170639167.mp4'                         
+[11/09/25 10:55:51] INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_1634544772_61257058.mp4'                           
+                    INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_3196764103)                                 
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /PhotosynthesisProducts.mp4'                                     
+                                                                                              
+                    INFO     Rendered PhotosynthesisProducts                      scene.py:255
+                             Played 10 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Products of Photosynthesis')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                 
+
+Animation 2: FadeIn(VGroup of 4 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 4: FadeIn(VGroup of 4 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 6: _MethodAnimation(VGroup of 5 submobjects), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 8: FadeOut(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 8: FadeOut(VGroup of 3 submobjects):  80%|████████  | 12/15 [00:00<00:00, 119.27it/s]
+                                                                                               
+
+	</STDERR>
+</PhotosynthesisProducts>
+
+<PhotosynthesisConclusion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:51] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_941154734_223132457)                                  
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_2057068781)                                 
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Why Photosynthesis Matters')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/d7ac354c-8296-4448-88d2-0f7 │
+│ 7eab43709/video.py:355 in construct                                                        │
+│                                                                                            │
+│   352 │   │   )                                                                            │
+│   353 │   │                                                                                │
+│   354 │   │   importance_texts = VGroup(importance1, importance2, importance3).arrange(DOW │
+│ ❱ 355 │   │   importance_texts.to_center().shift(UP*0.5) # Center the group, then shift up │
+│   356 │   │                                                                                │
+│   357 │   │   self.play(Write(importance1))                                                │
+│   358 │   │   self.wait(1.5)                                                               │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/mobject.py:723 in __getattr__                                                         │
+│                                                                                            │
+│    720 │   │   │   return types.MethodType(setter, self)                                   │
+│    721 │   │                                                                               │
+│    722 │   │   # Unhandled attribute, therefore error                                      │
+│ ❱  723 │   │   raise AttributeError(f"{type(self).__name__} object has no attribute '{attr │
+│    724 │                                                                                   │
+│    725 │   @property                                                                       │
+│    726 │   def width(self) -> float:                                                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+AttributeError: VGroup object has no attribute 'to_center'
+
+	</STDERR>
+</PhotosynthesisConclusion>
+

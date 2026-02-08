@@ -1,0 +1,89 @@
+<GrowingCircle>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 04:18:39] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/GrowingCircle                         
+                             /1185818338_1281782892                         
+                             _223132457.mp4'                                
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/GrowingCircle                         
+                             /624642324_3528910709_                         
+                             325080195.mp4'                                 
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/GrowingCircle                         
+                             /624642324_4217992463_                         
+                             2111887906.mp4'                                
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/GrowingCircle                         
+                             /624642324_683573928_2                         
+                             873729818.mp4'                                 
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/GrowingCircle                         
+                             /624642324_4217992463_                         
+                             210259938.mp4'                                 
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/3f                         
+                             6977d5-84ba-456b-a251-                         
+                             9b1d7d00a6d7/videos/vi                         
+                             deo/480p15/GrowingCirc                         
+                             le.mp4'                                        
+                                                                            
+                    INFO     Rendered GrowingCircle             scene.py:255
+                             Played 5 animations                            
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Growing Circle Animation')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 1: _MethodAnimation(Circle):   0%|          | 0/45 [00:00<?, ?it/s]
+                                                                             
+
+Animation 3: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                   
+
+	</STDERR>
+</GrowingCircle>
+

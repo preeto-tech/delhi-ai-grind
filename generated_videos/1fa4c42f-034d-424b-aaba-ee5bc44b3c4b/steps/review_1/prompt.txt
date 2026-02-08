@@ -1,0 +1,280 @@
+You are an expert code reviewer specialized in the manim visualization library.
+
+You will be receiving the current iteration of code <video_code> for a manim video that has rendered successfully with 100.0% of scenes working (1 of 1). Since the code is functionally working well, focus on VISUAL IMPROVEMENTS and CREATIVE ENHANCEMENTS.
+
+Additionally you will receive: 
+- Previous Reviews -> previous reviews of the current or past iterations of the code.
+- Execution Logs / Errors -> The execution logs of the current code, which may contain useful error details. 
+
+# Previous Reviews:
+<previous_reviews>
+
+</previous_reviews>
+
+# Video Code:
+<video_code>
+from manim import *
+
+class CircleAnimation(Scene):
+    def construct(self):
+        # Title
+        title = Text("A Simple Circle Animation", font_size=36)
+        title.to_edge(UP, buff=0.5)
+        self.play(Write(title))
+        self.wait(1)
+
+        # Create a circle
+        circle = Circle(radius=2, color=BLUE)
+        circle.shift(DOWN)
+
+        # Animation 1: Draw the circle
+        self.play(Create(circle))
+        self.wait(1)
+
+        # Animation 2: Change the color
+        self.play(circle.animate.set_fill(color=BLUE, opacity=0.5))
+        self.wait(1)
+
+        # Animation 3: Move the circle
+        self.play(circle.animate.shift(UP*2))
+        self.wait(1)
+
+        # Animation 4: Scale the circle
+        self.play(circle.animate.scale(0.5))
+        self.wait(1)
+
+        # Animation 5: Rotate the circle
+        self.play(Rotate(circle, angle=PI))
+        self.wait(1)
+
+        # Fade out everything
+        self.play(FadeOut(circle, title))
+        self.wait(1)
+</video_code>
+
+# Execution Logs:
+<execution_logs>
+<CircleAnimation>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 04:12:16] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/1185818338_22692787                         
+                             14_223132457.mp4'                              
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_1796014478.mp4'                              
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_60038033_                         
+                             3607561128.mp4'                                
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_1828272699.mp4'                              
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_417625293                         
+                             7_4248652837.mp4'                              
+                    INFO     Animation 5 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_123697590.mp4'                               
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_888309517                         
+                             _4164986200.mp4'                               
+                    INFO     Animation 7 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_2195429022.mp4'                              
+                    INFO     Animation 8 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_409928466                         
+                             7_165960513.mp4'                               
+                    INFO     Animation 9 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_2616394363.mp4'                              
+                    INFO     Animation 10 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_100069783                         
+                             3_1924297768.mp4'                              
+                    INFO     Animation 11 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_2332069673.mp4'                              
+                    INFO     Animation 12 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_322618176                         
+                             2_3332857079.mp4'                              
+                    INFO     Animation 13 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_1321906516.mp4'                              
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/CircleAnima                         
+                             tion.mp4'                                      
+                                                                            
+                    INFO     Rendered CircleAnimation           scene.py:255
+                             Played 14 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('A Simple Circle Animation')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 2: Create(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                   
+
+Animation 4: _MethodAnimation(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                             
+
+Animation 6: _MethodAnimation(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                             
+
+Animation 8: _MethodAnimation(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                             
+
+Animation 10: Rotate(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+Animation 12: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+	</STDERR>
+</CircleAnimation>
+
+
+</execution_logs>
+
+There also may be images provided to you, if so, please make them a priority in your review: Provide visual feedback for every scene / image you receive.
+
+Since the code is working well technically, conduct a thorough review focused on VISUAL ENHANCEMENTS and provide creative suggestions to make the animation more engaging, polished, and visually appealing.
+
+If there are scenes that are not working yet, focus on fixing these critical issues first, while making only minor suggestions for the visual improvements.
+
+IMPORTANT: Do not include things that were already mentioned in <previous_reviews>. Except for things that were not fixed.
+
+Put special focus on the following aspects:
+
+- Visual composition and layout improvements
+- Creative use of manim features (transforms, morphing, camera movements)
+- Visual hierarchy
+- Background elements, decorative components
+- Scene transitions and continuity
+- Overall visual polish and professional appearance
+- Be tasteful, do not overdo it, keep the styling minimal but elegant, according to modern design principles
+
+Do NOT propose to use external resources or dependencies like svg's, images, or other libraries.
+
+Give feedback that will make the video more visually appealing and engaging, even if the current version works correctly. 

@@ -1,0 +1,817 @@
+<IntroPhotosynthesis>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:53:34] INFO     Animation 0 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/IntroPhotosynthesis                         
+                             /1185818338_3805722465_223132457.mp4'                            
+                    INFO     Animation 1 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/IntroPhotosynthesis                         
+                             /624642324_4071516364_1266336611.mp4'                            
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/IntroPhotosynthesis                         
+                             /624642324_3885572804_1343833488.mp4'                            
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/IntroPhotosynthesis                         
+                             /624642324_1479755757_3946399781.mp4'                            
+[11/09/25 10:53:35] INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/IntroPhotosynthesis                         
+                             /624642324_4247107814_952564395.mp4'                             
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/IntroPhotosynthesis                         
+                             /624642324_2046899392_2070826596.mp4'                            
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/IntroPhotosynthesis                         
+                             /624642324_4071516364_1995039414.mp4'                            
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/IntroPhotosynthesis                         
+                             /624642324_2081808944_1625445734.mp4'                            
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/IntroPhotosynthesis                         
+                             /624642324_4247107814_3169353370.mp4'                            
+[11/09/25 10:53:36] INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/IntroPhotosynthesis                         
+                             /624642324_3042691393_61257058.mp4'                              
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/IntroPhotosynthesis                         
+                             /624642324_4071516364_3196764103.mp4'                            
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /IntroPhotosynthesis.mp4'                                        
+                                                                                              
+                    INFO     Rendered IntroPhotosynthesis                         scene.py:255
+                             Played 11 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('What is Photosynthesis?')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                           
+
+Animation 2: FadeIn(Text('The process by which green plants and some other organisms')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                                               
+
+Animation 3: FadeIn(Text('use sunlight to synthesize foods from carbon dioxide and water.')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                                                    
+
+Animation 5: Create(VGroup of 3 submobjects):   0%|          | 0/23 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 7: Write(Text("It's essential for life on Earth!")):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                     
+
+Animation 9: FadeOut(VGroup of 5 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 9: FadeOut(VGroup of 5 submobjects):  60%|██████    | 9/15 [00:00<00:00, 84.16it/s]
+                                                                                             
+
+	</STDERR>
+</IntroPhotosynthesis>
+
+<PhotosynthesisIngredients>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:53:37] INFO     Animation 0 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/1185818338_2161843891_223132457.m                         
+                             p4'                                                              
+                    INFO     Animation 1 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_4071516364_377021214.mp                         
+                             4'                                                               
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_4246091689_882953720.mp                         
+                             4'                                                               
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_2341082278_1375119370.m                         
+                             p4'                                                              
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_3991281752_3487181536.m                         
+                             p4'                                                              
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_2341082278_2311993753.m                         
+                             p4'                                                              
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_1393369471_3937001804.m                         
+                             p4'                                                              
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_4247107814_7073792.mp4'                         
+[11/09/25 10:53:38] INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_2184639627_4007227714.m                         
+                             p4'                                                              
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_4249682336_3048686868.m                         
+                             p4'                                                              
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_501243153_2217050310.mp                         
+                             4'                                                               
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_4071516364_90150494.mp4                         
+                             '                                                                
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /PhotosynthesisIngredients.mp4'                                  
+                                                                                              
+                    INFO     Rendered PhotosynthesisIngredients                   scene.py:255
+                             Played 12 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Ingredients for Life')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 2: FadeIn(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 4: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 6: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 8: _MethodAnimation(VGroup of 3 submobjects), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 8: _MethodAnimation(VGroup of 3 submobjects), etc.:  77%|███████▋  | 23/30 [00:00<00:00, 223.02it/s]
+                                                                                                              
+
+Animation 10: FadeOut(VGroup of 5 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                      
+
+	</STDERR>
+</PhotosynthesisIngredients>
+
+<PhotosynthesisLocation>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:53:39] INFO     Animation 0 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisLocat                         
+                             ion/1185818338_3852725437_223132457.mp4'                         
+                    INFO     Animation 1 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisLocat                         
+                             ion/624642324_4071516364_3155877592.mp4'                         
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisLocat                         
+                             ion/624642324_1838238852_1919278853.mp4'                         
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisLocat                         
+                             ion/624642324_4071516364_2414352146.mp4'                         
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisLocat                         
+                             ion/624642324_3284316885_4059712765.mp4'                         
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisLocat                         
+                             ion/624642324_2341082278_633689222.mp4'                          
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisLocat                         
+                             ion/624642324_3901922484_126212389.mp4'                          
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisLocat                         
+                             ion/624642324_2341082278_52745094.mp4'                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Photosynthesis Factory')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 2: Create(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 4: Write(Text('Leaf')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                        
+
+Animation 6: Create(SurroundingRectangle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/d7ac354c-8296-4448-88d2-0f7 │
+│ 7eab43709/video.py:136 in construct                                                        │
+│                                                                                            │
+│   133 │   │   # Animate zoom to cell                                                       │
+│   134 │   │   cell_outline = Ellipse(width=4, height=2.5, color=WHITE, stroke_width=3).shi │
+│   135 │   │   cell_nucleus = Circle(radius=0.4, color=RED_B, fill_opacity=0.7).move_to(cel │
+│ ❱ 136 │   │   cell_cytoplasm = Dot(radius=0.05, color=GRAY).replicate(100).arrange_in_grid │
+│   137 │   │   cell_cytoplasm.set_opacity(0.3)                                              │
+│   138 │   │                                                                                │
+│   139 │   │   cell_label = Text("Plant Cell", font_size=36, color=WHITE).next_to(cell_outl │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/mobject.py:723 in __getattr__                                                         │
+│                                                                                            │
+│    720 │   │   │   return types.MethodType(setter, self)                                   │
+│    721 │   │                                                                               │
+│    722 │   │   # Unhandled attribute, therefore error                                      │
+│ ❱  723 │   │   raise AttributeError(f"{type(self).__name__} object has no attribute '{attr │
+│    724 │                                                                                   │
+│    725 │   @property                                                                       │
+│    726 │   def width(self) -> float:                                                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+AttributeError: Dot object has no attribute 'replicate'
+
+	</STDERR>
+</PhotosynthesisLocation>
+
+<PhotosynthesisProcess>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:53:40] INFO     Animation 0 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/1185818338_3776767942_223132457.mp4'                          
+                    INFO     Animation 1 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4071516364_1280265187.mp4'                          
+                    INFO     Writing 6CO_2 to                          tex_file_writing.py:111
+                             generated_videos/d7ac354c-8296-4448-88d2-                        
+                             0f77eab43709/Tex/073476903612f685.tex                            
+                    INFO     Writing 6H_2O to                          tex_file_writing.py:111
+                             generated_videos/d7ac354c-8296-4448-88d2-                        
+                             0f77eab43709/Tex/b72d9b4707a8b417.tex                            
+[11/09/25 10:53:41] INFO     Writing + to                              tex_file_writing.py:111
+                             generated_videos/d7ac354c-8296-4448-88d2-                        
+                             0f77eab43709/Tex/9f38976a758de16a.tex                            
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_1827387857_751729178.mp4'                           
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4071516364_12036490.mp4'                            
+                    INFO     Writing \xrightarrow{\text{Sunlight}} to  tex_file_writing.py:111
+                             generated_videos/d7ac354c-8296-4448-88d2-                        
+                             0f77eab43709/Tex/1c9042729fab1c2d.tex                            
+[11/09/25 10:53:42] INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_1888720119_3728403774.mp4'                          
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4071516364_3610792714.mp4'                          
+                    INFO     Writing C_6H_{12}O_6 to                   tex_file_writing.py:111
+                             generated_videos/d7ac354c-8296-4448-88d2-                        
+                             0f77eab43709/Tex/48bae631c2c91acd.tex                            
+[11/09/25 10:53:43] INFO     Writing 6O_2 to                           tex_file_writing.py:111
+                             generated_videos/d7ac354c-8296-4448-88d2-                        
+                             0f77eab43709/Tex/d0cafad20783d321.tex                            
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4160209246_3769472176.mp4'                          
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4247107814_3315621329.mp4'                          
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_1230917040_4238785586.mp4'                          
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4071516364_2900599214.mp4'                          
+[11/09/25 10:53:44] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_305504499_1109248816.mp4'                           
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_2341082278_1875309030.mp4'                          
+                    INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_3441696916_962068738.mp4'                           
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4247107814_1588266672.mp4'                          
+                    INFO     Animation 14 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_1614074232_1850236102.mp4'                          
+                    INFO     Animation 15 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4071516364_154655913.mp4'                           
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /PhotosynthesisProcess.mp4'                                      
+                                                                                              
+                    INFO     Rendered PhotosynthesisProcess                       scene.py:255
+                             Played 16 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Photosynthesis Process')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 2: Write(MathTex('6CO_2')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 4: Write(MathTex('\\xrightarrow{\\text{Sunlight}}')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                      
+
+Animation 6: Write(MathTex('C_6H_{12}O_6')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                         
+
+Animation 8: _MethodAnimation(VGroup of 7 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 10: Write(Text('Inputs:')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 12: Create(Arrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                         
+
+Animation 14: FadeOut(VGroup of 9 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                      
+
+	</STDERR>
+</PhotosynthesisProcess>
+
+<PhotosynthesisProducts>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:53:45] INFO     Animation 0 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/1185818338_1977824270_223132457.mp4'                         
+                    INFO     Animation 1 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_4071516364_194489713.mp4'                          
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_1736932336_164037951.mp4'                          
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_4247107814_3659689877.mp4'                         
+                    INFO     Writing O_2 to                            tex_file_writing.py:111
+                             generated_videos/d7ac354c-8296-4448-88d2-                        
+                             0f77eab43709/Tex/ffffa86bc7105e33.tex                            
+[11/09/25 10:53:46] INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_407684968_3506610125.mp4'                          
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_4247107814_2483123997.mp4'                         
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_3388867731_960701110.mp4'                          
+[11/09/25 10:53:47] INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_4071516364_3554507904.mp4'                         
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_247597514_61257058.mp4'                            
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_4071516364_3196764103.mp4'                         
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /PhotosynthesisProducts.mp4'                                     
+                                                                                              
+                    INFO     Rendered PhotosynthesisProducts                      scene.py:255
+                             Played 10 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Products of Photosynthesis')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                  
+
+Animation 2: FadeIn(VGroup of 4 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 4: FadeIn(VGroup of 4 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 6: _MethodAnimation(VGroup of 5 submobjects), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 8: FadeOut(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 8: FadeOut(VGroup of 3 submobjects):  80%|████████  | 12/15 [00:00<00:00, 116.98it/s]
+                                                                                               
+
+	</STDERR>
+</PhotosynthesisProducts>
+
+<PhotosynthesisConclusion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:53:48] INFO     Animation 0 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/1185818338_941154734_223132457.mp4                         
+                             '                                                                
+                    INFO     Animation 1 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_4071516364_2057068781.mp                         
+                             4'                                                               
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_2319928029_2443720107.mp                         
+                             4'                                                               
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_4249682336_2303928975.mp                         
+                             4'                                                               
+[11/09/25 10:53:49] INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_1261006902_815676842.mp4                         
+                             '                                                                
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_4249682336_3423368931.mp                         
+                             4'                                                               
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_307799542_3093000007.mp4                         
+                             '                                                                
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_4249682336_3879211470.mp                         
+                             4'                                                               
+[11/09/25 10:53:50] INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_4246189669_2744652672.mp                         
+                             4'                                                               
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_4247107814_3745346347.mp                         
+                             4'                                                               
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_576643584_3907104761.mp4                         
+                             '                                                                
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_4166842112_3096296669.mp                         
+                             4'                                                               
+[11/09/25 10:53:51] INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_898944075_521643419.mp4'                         
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisConcl                         
+                             usion/624642324_4071516364_1321906516.mp                         
+                             4'                                                               
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /PhotosynthesisConclusion.mp4'                                   
+                                                                                              
+                    INFO     Rendered PhotosynthesisConclusion                    scene.py:255
+                             Played 14 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Why Photosynthesis Matters')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 2: Write(Text("It's the foundation of almost all life on Earth!")):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                                    
+
+Animation 4: Write(Text('Plants convert sunlight into chemical energy (food).')):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 4: Write(Text('Plants convert sunlight into chemical energy (food).')): 100%|██████████| 30/30 [00:00<00:00, 275.41it/s]
+                                                                                                                                  
+
+Animation 6: Write(Text('They release Oxygen, which we breathe!')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                          
+
+Animation 8: Create(VGroup of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                          
+
+Animation 10: Write(Text('Protect our plants, protect our future!')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                            
+
+Animation 12: FadeOut(VGroup of 7 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 12: FadeOut(VGroup of 7 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 71.33it/s]
+                                                                                              
+
+	</STDERR>
+</PhotosynthesisConclusion>
+

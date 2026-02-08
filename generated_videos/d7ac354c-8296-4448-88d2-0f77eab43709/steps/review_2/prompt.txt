@@ -1,0 +1,1389 @@
+You are an expert code reviewer specialized in the Manim visualization library with EXPERTISE IN LAYOUT DEBUGGING.
+
+You will be receiving the current iteration of code <video_code> for a manim video and you will review it with SPECIAL FOCUS ON LAYOUT ISSUES.
+
+Additionally you will receive: 
+- Previous Reviews -> previous reviews of the current or past iterations of the code.
+- Execution Logs / Errors -> The execution logs of the current code, which may contain useful error details. 
+
+# Previous Reviews:
+<previous_reviews>
+<review_0>
+## Layout Issues Found:
+
+1.  **`PhotosynthesisIngredients` Scene (Image 2):**
+    *   **Text Overlap (Line 52, 60):** The `sun_label` ("Sunlight") and `co2_label` ("Carbon Dioxide (CO₂)") are positioned too high, causing them to overlap with the scene title "The Ingredients for Life".
+    *   **Out-of-Screen (Line 60):** The `co2_label` and its associated molecule (`co2`) are positioned too far to the right, making them appear very close to the screen edge, potentially getting cut off on some displays.
+    *   **Text Cut-off (Line 75):** The `combine_text` ("Combine in the Plant!") is partially cut off in the image, indicating it's either too large or positioned incorrectly after the animation, causing it to overlap with the incoming elements.
+
+2.  **`PhotosynthesisProcess` Scene (Image 3):**
+    *   **Text Overlap (Lines 228, 229):** The `input_label` ("Inputs:") and `output_label` ("Outputs:") are positioned too high, causing them to overlap significantly with the scene title "The Photosynthesis Process".
+    *   **Text Scaling/Readability (Line 216):** The "Sunlight" text embedded within the `MathTex` arrow (`\\xrightarrow{\\text{Sunlight}}`) is too small and difficult to read. It also appears very close to the title due to the label overlap.
+    *   **Out-of-Screen (Lines 228, 229):** The `input_label` and `output_label` are positioned very close to the left and right edges of the screen, respectively.
+
+3.  **`PhotosynthesisConclusion` Scene (Image 5):**
+    *   **Text Overlap (Line 312):** The `importance3` text ("They release Oxygen, which we breathe!") overlaps with the `plant_icon`.
+    *   **Text Overlap (Line 330):** The `final_message` ("Protect our plants, protect our future!") overlaps with the `earth_group`. This is due to the text being stacked vertically and the icons being placed in the remaining space without sufficient clearance or a change in presentation flow.
+
+## Syntax/Runtime Errors:
+
+1.  **`PhotosynthesisLocation` Scene (Line 136):**
+    *   `AttributeError: Dot object has no attribute 'replicate'`
+    *   The `Dot` class does not have a `replicate()` method directly callable on a single `Dot` instance to create a `VGroup` of dots that can then be arranged in a grid. `arrange_in_grid` is a `VGroup` method.
+
+## Recommended Fixes:
+
+### 1. Fix `PhotosynthesisLocation` Runtime Error:
+
+The error occurs because `replicate` is not a method of `Dot`. To create a grid of dots, you should create a `VGroup` of `Dot` objects and then use `arrange_in_grid`.
+
+**BEFORE (BAD):**
+```python
+# Line 136
+cell_cytoplasm = Dot(radius=0.05, color=GRAY).replicate(100).arrange_in_grid(rows=10, cols=10, buff=0.2).move_to(cell_outline.get_center())
+```
+
+**AFTER (GOOD):**
+```python
+# Line 136
+# Create a single dot template
+single_dot_template = Dot(radius=0.05, color=GRAY)
+# Replicate it to create a VGroup of 100 dots
+cell_cytoplasm = VGroup(*[single_dot_template.copy() for _ in range(100)])
+# Arrange them in a grid
+cell_cytoplasm.arrange_in_grid(rows=10, cols=10, buff=0.2)
+# Position the entire grid
+cell_cytoplasm.move_to(cell_outline.get_center())
+# Scale to fit within the cell outline
+cell_cytoplasm.set_width(cell_outline.get_width() * 0.8, stretch=True)
+cell_cytoplasm.set_height(cell_outline.get_height() * 0.8, stretch=True)
+```
+
+### 2. Fix `PhotosynthesisIngredients` Layout Issues:
+
+Adjust the initial positioning of the `sun` and `co2` groups to avoid overlap with the title and prevent elements from going out of screen. Also, adjust the animation targets for the `combine_text` to prevent overlap.
+
+**BEFORE (BAD):**
+```python
+# Lines 52-53
+sun_label = Text("Sunlight", font_size=40, color=YELLOW).shift(LEFT * 4 + UP * 2)
+# ...
+sun = VGroup(sun_label, sun_circle, sun_rays)
+
+# Lines 60-61
+co2_label = Text("Carbon Dioxide (CO₂)", font_size=40, color=GRAY).shift(RIGHT * 4 + UP * 2)
+# ...
+co2 = VGroup(co2_label, co2_molecule)
+
+# Lines 75-79
+combine_text = Text("Combine in the Plant!", font_size=40, color=GREEN).move_to(ORIGIN)
+self.play(
+    sun.animate.shift(LEFT * 2 + UP * 1.5),
+    co2.animate.shift(RIGHT * 2 + UP * 1.5),
+    h2o.animate.shift(DOWN * 1.5),
+    Write(combine_text),
+    run_time=2
+)
+```
+
+**AFTER (GOOD):**
+```python
+# Lines 52-53
+sun_label = Text("Sunlight", font_size=40, color=YELLOW)
+sun_circle = Circle(radius=0.8, color=YELLOW, fill_opacity=1).next_to(sun_label, DOWN, buff=0.5)
+sun_rays = VGroup(*[
+    Line(sun_circle.get_center(), sun_circle.get_center() + rotate_vector(RIGHT, angle) * 1.2, color=YELLOW, stroke_width=3)
+    for angle in np.linspace(0, 2 * PI, 12, endpoint=False)
+])
+sun = VGroup(sun_label, sun_circle, sun_rays).to_corner(UL, buff=1) # Position to upper left corner
+
+# Lines 60-61
+co2_label = Text("Carbon Dioxide (CO₂)", font_size=40, color=GRAY)
+co2_molecule = VGroup(
+    Circle(radius=0.2, color=RED, fill_opacity=1), # Oxygen 1
+    Circle(radius=0.3, color=GRAY_B, fill_opacity=1).next_to(Circle(radius=0.2, color=RED, fill_opacity=1), LEFT, buff=0.1), # Carbon
+    Circle(radius=0.2, color=RED, fill_opacity=1).next_to(Circle(radius=0.3, color=GRAY_B, fill_opacity=1), RIGHT, buff=0.1)  # Oxygen 2
+).arrange(RIGHT, buff=0.1).scale(0.8).next_to(co2_label, DOWN, buff=0.5)
+co2 = VGroup(co2_label, co2_molecule).to_corner(UR, buff=1) # Position to upper right corner
+
+# Line 72
+h2o = VGroup(h2o_label, h2o_molecule).to_edge(DOWN, buff=1) # Position to bottom edge
+
+# Lines 75-79
+combine_text = Text("Combine in the Plant!", font_size=40, color=GREEN).move_to(ORIGIN)
+# Calculate target positions for sun, co2, h2o to form a triangle around ORIGIN
+sun_target_pos = ORIGIN + UP * 2.5 + LEFT * 3
+co2_target_pos = ORIGIN + UP * 2.5 + RIGHT * 3
+h2o_target_pos = ORIGIN + DOWN * 2.5
+
+self.play(
+    sun.animate.move_to(sun_target_pos),
+    co2.animate.move_to(co2_target_pos),
+    h2o.animate.move_to(h2o_target_pos),
+    Write(combine_text),
+    run_time=2
+)
+```
+
+### 3. Fix `PhotosynthesisProcess` Layout Issues:
+
+Separate "Sunlight" from the arrow into a larger, more readable text. Adjust the equation and label positioning to prevent overlap with the title and ensure elements are within screen bounds.
+
+**BEFORE (BAD):**
+```python
+# Line 216
+arrow = MathTex("\\xrightarrow{\\text{Sunlight}}").next_to(VGroup(co2_text, plus1, h2o_text), RIGHT, buff=1)
+# ...
+# Line 224
+equation = VGroup(co2_text, plus1, h2o_text, arrow, glucose_text, plus2, o2_text).center().shift(UP*1)
+# ...
+# Lines 228-229
+input_label = Text("Inputs:", font_size=36, color=YELLOW).next_to(equation, UP, buff=1.5).align_to(equation, LEFT)
+output_label = Text("Outputs:", font_size=36, color=YELLOW).next_to(equation, UP, buff=1.5).align_to(equation, RIGHT)
+# ...
+# Lines 235-236
+sun_arrow = Arrow(arrow.get_top() + UP*0.5, arrow.get_top(), buff=0.1, color=YELLOW)
+```
+
+**AFTER (GOOD):**
+```python
+# Line 210
+# Group reactants for easier positioning
+co2_text = MathTex("6CO_2", color=GRAY)
+h2o_text = MathTex("6H_2O", color=BLUE)
+plus1 = MathTex("+")
+reactants = VGroup(co2_text, plus1, h2o_text).arrange(RIGHT, buff=0.5)
+
+# Line 216
+# Separate "Sunlight" from the arrow for better readability
+arrow_symbol = MathTex("\\xrightarrow{}") # Arrow without text
+sunlight_label_above_arrow = Text("Sunlight", font_size=28, color=YELLOW).next_to(arrow_symbol, UP, buff=0.1)
+full_arrow = VGroup(arrow_symbol, sunlight_label_above_arrow)
+
+# Lines 220-222
+# Group products
+glucose_text = MathTex("C_6H_{12}O_6", color=GREEN)
+plus2 = MathTex("+")
+o2_text = MathTex("6O_2", color=RED_A)
+products = VGroup(glucose_text, plus2, o2_text).arrange(RIGHT, buff=0.5)
+
+# Line 224
+# Arrange the entire equation, shift less UP to leave space for labels
+equation = VGroup(reactants, full_arrow, products).arrange(RIGHT, buff=0.8).center().shift(UP*0.5)
+
+# Update the play calls to use the new groups
+self.play(Write(reactants))
+self.wait(1)
+self.play(Write(full_arrow))
+self.wait(1)
+self.play(Write(products))
+self.wait(2)
+
+self.play(equation.animate.scale(0.8))
+self.wait(1)
+
+# Lines 228-229
+# Position labels above the equation, aligned to their respective reactant/product groups
+input_label = Text("Inputs:", font_size=36, color=YELLOW).next_to(equation, UP, buff=1.5).align_to(reactants, LEFT)
+output_label = Text("Outputs:", font_size=36, color=YELLOW).next_to(equation, UP, buff=1.5).align_to(products, RIGHT)
+
+# Lines 235-236
+# Adjust sun_arrow to point to the new sunlight_label_above_arrow
+sun_arrow = Arrow(sunlight_label_above_arrow.get_top() + UP*0.5, sunlight_label_above_arrow.get_bottom(), buff=0.1, color=YELLOW)
+```
+
+### 4. Fix `PhotosynthesisProducts` Oxygen Bubbles Positioning:
+
+Position the oxygen bubbles relative to the oxygen formula, then apply random shifts around that central point.
+
+**BEFORE (BAD):**
+```python
+# Lines 275-276
+o2_molecule = VGroup(o_atom.copy().shift(LEFT*0.1), o_atom.copy().shift(RIGHT*0.1))
+bubbles = VGroup(*[o2_molecule.copy().scale(random.uniform(0.5, 1.0)).shift(RIGHT * 3 + DOWN * random.uniform(-1, 1) + LEFT * random.uniform(-0.5, 0.5)) for _ in range(5)])
+```
+
+**AFTER (GOOD):**
+```python
+# Lines 275-276
+o_atom = Circle(radius=0.2, color=RED_A, fill_opacity=1)
+o2_molecule_template = VGroup(o_atom.copy().shift(LEFT*0.1), o_atom.copy().shift(RIGHT*0.1))
+
+bubbles = VGroup()
+# Define a central point for the bubbles, e.g., below the oxygen formula
+bubble_center_point = oxygen_formula.get_center() + DOWN * 1.5
+
+for _ in range(5):
+    bubble = o2_molecule_template.copy().scale(random.uniform(0.5, 1.0))
+    # Randomly shift around the center point
+    bubble.move_to(bubble_center_point + UR * random.uniform(-0.5, 0.5) + DR * random.uniform(-0.5, 0.5))
+    bubbles.add(bubble)
+```
+
+### 5. Fix `PhotosynthesisConclusion` Layout Issues:
+
+Group the importance texts and position them higher. Introduce the icons and final message in a separate visual segment to prevent overlap.
+
+**BEFORE (BAD):**
+```python
+# Lines 312-314
+importance3 = Text(
+    "They release Oxygen, which we breathe!",
+    font_size=40,
+    color=RED_A
+).next_to(importance2, DOWN, buff=0.8)
+# ...
+# Lines 320-321
+earth_group = VGroup(earth, land).scale(0.8).shift(RIGHT*3 + DOWN*1.5)
+# ...
+# Lines 325-326
+plant_icon = VGroup(plant_stem, plant_leaf1, plant_leaf2).scale(0.5).next_to(earth_group, UP, buff=0.1)
+# ...
+# Lines 330-331
+final_message = Text(
+    "Protect our plants, protect our future!",
+    font_size=50,
+    color=YELLOW_A
+).shift(DOWN * 3)
+```
+
+**AFTER (GOOD):**
+```python
+# Lines 308-314
+importance1 = Text(
+    "It's the foundation of almost all life on Earth!",
+    font_size=48,
+    color=YELLOW
+)
+importance2 = Text(
+    "Plants convert sunlight into chemical energy (food).",
+    font_size=40,
+    color=GREEN
+)
+importance3 = Text(
+    "They release Oxygen, which we breathe!",
+    font_size=40,
+    color=RED_A
+)
+
+# Group and arrange importance texts, then position
+importance_texts = VGroup(importance1, importance2, importance3).arrange(DOWN, buff=0.8).next_to(title, DOWN, buff=0.8)
+importance_texts.to_center().shift(UP*1) # Center the group, then shift up slightly
+
+self.play(Write(importance1))
+self.wait(1.5)
+self.play(Write(importance2))
+self.wait(1.5)
+self.play(Write(importance3))
+self.wait(1.5)
+
+# Fade out importance texts to clear space before showing icons
+self.play(FadeOut(importance_texts))
+self.wait(0.5)
+
+# Lines 320-321
+earth_group = VGroup(earth, land).scale(0.8).shift(LEFT*3 + DOWN*1) # Position lower and left
+
+# Lines 325-326
+plant_icon = VGroup(plant_stem, plant_leaf1, plant_leaf2).scale(0.5).next_to(earth_group, RIGHT, buff=1) # Position to the right of earth
+
+self.play(Create(earth_group), Create(plant_icon))
+self.wait(2)
+
+# Lines 330-331
+final_message = Text(
+    "Protect our plants, protect our future!",
+    font_size=50,
+    color=YELLOW_A
+).next_to(VGroup(earth_group, plant_icon), DOWN, buff=1) # Position below the icons
+self.play(Write(final_message))
+self.wait(3)
+
+# Line 334
+self.play(FadeOut(VGroup(title, earth_group, plant_icon, final_message)))
+self.wait(1)
+```
+
+## Visual Improvements:
+
+1.  **`PhotosynthesisIngredients` H₂O Molecule (Lines 68-70):** The current method for creating the bent H₂O molecule is a bit convoluted with multiple `next_to`, `shift`, and `rotate` calls. A simpler approach can achieve a more precise bent shape.
+    **BEFORE:**
+    ```python
+    o_atom = Circle(radius=0.3, color=RED, fill_opacity=1)
+    h1_atom = Circle(radius=0.2, color=WHITE, fill_opacity=1).next_to(o_atom, UP + LEFT, buff=0.1).shift(DOWN*0.1).rotate(PI/6, about_point=o_atom.get_center())
+    h2_atom = Circle(radius=0.2, color=WHITE, fill_opacity=1).next_to(o_atom, UP + RIGHT, buff=0.1).shift(DOWN*0.1).rotate(-PI/6, about_point=o_atom.get_center())
+    ```
+    **AFTER:**
+    ```python
+    o_atom = Circle(radius=0.3, color=RED, fill_opacity=1)
+    # Position H atoms relative to O atom's center with rotation for a bent shape
+    # Adjust the multiplier (e.g., 0.5) for desired bond length
+    h1_atom = Circle(radius=0.2, color=WHITE, fill_opacity=1).move_to(o_atom.get_center() + rotate_vector(LEFT, PI/6) * 0.5)
+    h2_atom = Circle(radius=0.2, color=WHITE, fill_opacity=1).move_to(o_atom.get_center() + rotate_vector(RIGHT, PI/6) * 0.5)
+    ```
+</review_0>
+</previous_reviews>
+
+# Video Code:
+<video_code>
+from manim import *
+import random
+
+# Scene 1: Introduction to Photosynthesis
+class IntroPhotosynthesis(Scene):
+    def construct(self):
+        # Title
+        title = Text("What is Photosynthesis?", font_size=60, color=BLUE_B).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        # Definition
+        definition_text_1 = Text(
+            "The process by which green plants and some other organisms",
+            font_size=36,
+            color=WHITE
+        ).next_to(title, DOWN, buff=0.8)
+
+        definition_text_2 = Text(
+            "use sunlight to synthesize foods from carbon dioxide and water.",
+            font_size=36,
+            color=WHITE
+        ).next_to(definition_text_1, DOWN, buff=0.2)
+
+        self.play(FadeIn(definition_text_1, shift=UP))
+        self.play(FadeIn(definition_text_2, shift=UP))
+        self.wait(2)
+
+        # Simple plant icon
+        stem = Line(ORIGIN, UP * 2, color=GREEN_B, stroke_width=8).shift(DOWN * 1.5)
+        leaf1 = Ellipse(width=1.5, height=0.8, color=GREEN_A, fill_opacity=0.8).rotate(PI/4).next_to(stem.get_end(), LEFT, buff=0.1).shift(UP*0.3)
+        leaf2 = Ellipse(width=1.5, height=0.8, color=GREEN_A, fill_opacity=0.8).rotate(-PI/4).next_to(stem.get_end(), RIGHT, buff=0.1).shift(UP*0.3)
+        
+        plant = VGroup(stem, leaf1, leaf2).scale(0.8).shift(DOWN*0.5)
+        
+        self.play(Create(plant), run_time=1.5)
+        self.wait(1)
+
+        # Importance text
+        importance_text = Text(
+            "It's essential for life on Earth!",
+            font_size=40,
+            color=YELLOW
+        ).next_to(plant, DOWN, buff=1)
+        
+        self.play(Write(importance_text))
+        self.wait(2)
+
+        self.play(FadeOut(VGroup(title, definition_text_1, definition_text_2, plant, importance_text)))
+        self.wait(1)
+
+# Scene 2: The Ingredients
+class PhotosynthesisIngredients(Scene):
+    def construct(self):
+        # Title
+        title = Text("The Ingredients for Life", font_size=60, color=BLUE_B).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        # Sunlight
+        sun_label = Text("Sunlight", font_size=40, color=YELLOW)
+        sun_circle = Circle(radius=0.8, color=YELLOW, fill_opacity=1).next_to(sun_label, DOWN, buff=0.5)
+        sun_rays = VGroup(*[
+            Line(sun_circle.get_center(), sun_circle.get_center() + rotate_vector(RIGHT, angle) * 1.2, color=YELLOW, stroke_width=3)
+            for angle in np.linspace(0, 2 * PI, 12, endpoint=False)
+        ])
+        sun = VGroup(sun_label, sun_circle, sun_rays).to_corner(UL, buff=1) # Adjusted position
+        self.play(FadeIn(sun, shift=UP))
+        self.wait(0.5)
+
+        # Carbon Dioxide
+        co2_label = Text("Carbon Dioxide (CO₂)", font_size=40, color=GRAY)
+        co2_molecule = VGroup(
+            Circle(radius=0.2, color=RED, fill_opacity=1), # Oxygen 1
+            Circle(radius=0.3, color=GRAY_B, fill_opacity=1).next_to(Circle(radius=0.2, color=RED, fill_opacity=1), LEFT, buff=0.1), # Carbon
+            Circle(radius=0.2, color=RED, fill_opacity=1).next_to(Circle(radius=0.3, color=GRAY_B, fill_opacity=1), RIGHT, buff=0.1)  # Oxygen 2
+        ).arrange(RIGHT, buff=0.1).scale(0.8).next_to(co2_label, DOWN, buff=0.5)
+        co2 = VGroup(co2_label, co2_molecule).to_corner(UR, buff=1) # Adjusted position
+        self.play(FadeIn(co2, shift=UP))
+        self.wait(0.5)
+
+        # Water
+        h2o_label = Text("Water (H₂O)", font_size=40, color=BLUE)
+        # Corrected H2O arrangement (bent shape)
+        o_atom = Circle(radius=0.3, color=RED, fill_opacity=1)
+        # Position H atoms relative to O atom's center with rotation for a bent shape
+        h1_atom = Circle(radius=0.2, color=WHITE, fill_opacity=1).move_to(o_atom.get_center() + rotate_vector(LEFT, PI/6) * 0.5)
+        h2_atom = Circle(radius=0.2, color=WHITE, fill_opacity=1).move_to(o_atom.get_center() + rotate_vector(RIGHT, PI/6) * 0.5)
+        h2o_molecule = VGroup(o_atom, h1_atom, h2_atom).scale(0.8).next_to(h2o_label, DOWN, buff=0.5)
+
+        h2o = VGroup(h2o_label, h2o_molecule).to_edge(DOWN, buff=1) # Adjusted position
+        self.play(FadeIn(h2o, shift=UP))
+        self.wait(2)
+
+        # Indicate they combine
+        combine_text = Text("Combine in the Plant!", font_size=40, color=GREEN).move_to(ORIGIN)
+        
+        # Calculate target positions for sun, co2, h2o to form a triangle around ORIGIN
+        sun_target_pos = ORIGIN + UP * 2.5 + LEFT * 3
+        co2_target_pos = ORIGIN + UP * 2.5 + RIGHT * 3
+        h2o_target_pos = ORIGIN + DOWN * 2.5
+
+        self.play(
+            sun.animate.move_to(sun_target_pos), # Adjusted animation target
+            co2.animate.move_to(co2_target_pos), # Adjusted animation target
+            h2o.animate.move_to(h2o_target_pos), # Adjusted animation target
+            Write(combine_text),
+            run_time=2
+        )
+        self.wait(1.5)
+
+        self.play(FadeOut(VGroup(title, sun, co2, h2o, combine_text)))
+        self.wait(1)
+
+# Scene 3: Where it Happens (Chloroplast)
+class PhotosynthesisLocation(Scene):
+    def construct(self):
+        # Title
+        title = Text("The Photosynthesis Factory", font_size=60, color=BLUE_B).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        # Plant outline (simplified)
+        plant_stem = Line(ORIGIN, UP * 3, color=GREEN_B, stroke_width=10).shift(LEFT * 4 + DOWN * 2)
+        plant_leaf = Ellipse(width=2, height=4, color=GREEN_A, fill_opacity=0.8).next_to(plant_stem, RIGHT, buff=0.5).shift(UP*1)
+        
+        full_plant = VGroup(plant_stem, plant_leaf).scale(0.8).shift(LEFT*3)
+        self.play(Create(full_plant))
+        self.wait(1)
+
+        # Zoom into leaf
+        leaf_label = Text("Leaf", font_size=30, color=GREEN_A).next_to(plant_leaf, RIGHT, buff=0.2)
+        self.play(Write(leaf_label))
+        self.wait(0.5)
+        
+        zoom_rect = SurroundingRectangle(plant_leaf, color=YELLOW, buff=0.1)
+        self.play(Create(zoom_rect))
+        self.wait(0.5)
+
+        # Animate zoom to cell
+        cell_outline = Ellipse(width=4, height=2.5, color=WHITE, stroke_width=3).shift(RIGHT * 3)
+        cell_nucleus = Circle(radius=0.4, color=RED_B, fill_opacity=0.7).move_to(cell_outline.get_center() + LEFT * 0.8)
+        
+        # Fix: Create a VGroup of dots for cytoplasm, then arrange
+        single_dot_template = Dot(radius=0.05, color=GRAY)
+        cell_cytoplasm = VGroup(*[single_dot_template.copy() for _ in range(100)])
+        cell_cytoplasm.arrange_in_grid(rows=10, cols=10, buff=0.2)
+        cell_cytoplasm.move_to(cell_outline.get_center())
+        cell_cytoplasm.set_width(cell_outline.get_width() * 0.8, stretch=True) # Scale to fit
+        cell_cytoplasm.set_height(cell_outline.get_height() * 0.8, stretch=True) # Scale to fit
+        cell_cytoplasm.set_opacity(0.3)
+        
+        cell_label = Text("Plant Cell", font_size=36, color=WHITE).next_to(cell_outline, DOWN, buff=0.5)
+        
+        self.play(
+            TransformFromCopy(zoom_rect, cell_outline),
+            FadeIn(cell_nucleus),
+            FadeIn(cell_cytoplasm),
+            Write(cell_label),
+            FadeOut(VGroup(zoom_rect, leaf_label)),
+            full_plant.animate.scale(0.5).shift(LEFT*4 + UP*2), # Move plant out of the way
+            run_time=2
+        )
+        self.wait(1)
+
+        # Highlight chloroplast
+        chloroplast_outline = Ellipse(width=1.5, height=0.8, color=GREEN_C, fill_opacity=0.8).move_to(cell_outline.get_center() + RIGHT * 0.8 + UP * 0.3)
+        chloroplast_outline_2 = Ellipse(width=1.5, height=0.8, color=GREEN_C, fill_opacity=0.8).move_to(cell_outline.get_center() + RIGHT * 0.8 + DOWN * 0.3)
+        
+        chloroplast_label = Text("Chloroplast", font_size=36, color=GREEN_C).next_to(chloroplast_outline, RIGHT, buff=0.5)
+        
+        self.play(
+            Create(chloroplast_outline),
+            Create(chloroplast_outline_2),
+            Write(chloroplast_label)
+        )
+        self.wait(1.5)
+
+        # Zoom into chloroplast
+        zoom_chloroplast_rect = SurroundingRectangle(chloroplast_outline, color=YELLOW, buff=0.1)
+        self.play(Create(zoom_chloroplast_rect))
+        self.wait(0.5)
+
+        # Chloroplast internal structure (simplified thylakoids/grana)
+        thylakoid_disc = Circle(radius=0.3, color=GREEN_D, fill_opacity=0.9)
+        grana_stack = VGroup(
+            thylakoid_disc.copy().shift(UP*0.3),
+            thylakoid_disc.copy(),
+            thylakoid_disc.copy().shift(DOWN*0.3)
+        ).arrange(DOWN, buff=0.05).scale(1.2).shift(LEFT*1)
+
+        grana_stack_2 = grana_stack.copy().shift(RIGHT*2)
+
+        stroma_text = Text("Stroma", font_size=24, color=WHITE).move_to(grana_stack.get_center() + RIGHT*1)
+        
+        chloroplast_zoom_content = VGroup(grana_stack, grana_stack_2, stroma_text).scale(1.2).move_to(ORIGIN)
+        chloroplast_zoom_label = Text("Inside the Chloroplast", font_size=40, color=GREEN_C).next_to(chloroplast_zoom_content, DOWN, buff=1)
+
+        self.play(
+            FadeOut(VGroup(full_plant, cell_outline, cell_nucleus, cell_cytoplasm, cell_label, chloroplast_outline_2, chloroplast_label)),
+            TransformFromCopy(zoom_chloroplast_rect, chloroplast_zoom_content),
+            FadeIn(chloroplast_zoom_label),
+            FadeOut(zoom_chloroplast_rect), # Fade out the rectangle after copying
+            run_time=2
+        )
+        self.wait(2)
+
+        self.play(FadeOut(VGroup(title, chloroplast_zoom_content, chloroplast_zoom_label)))
+        self.wait(1)
+
+# Scene 4: The Process (Simplified Equation)
+class PhotosynthesisProcess(Scene):
+    def construct(self):
+        # Title
+        title = Text("The Photosynthesis Process", font_size=60, color=BLUE_B).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        # Reactants
+        co2_text = MathTex("6CO_2", color=GRAY)
+        h2o_text = MathTex("6H_2O", color=BLUE)
+        plus1 = MathTex("+")
+        reactants = VGroup(co2_text, plus1, h2o_text).arrange(RIGHT, buff=0.5)
+        
+        self.play(Write(reactants))
+        self.wait(1)
+
+        # Sunlight arrow - separated text for readability
+        arrow_symbol = MathTex("\\xrightarrow{}")
+        sunlight_label_above_arrow = Text("Sunlight", font_size=28, color=YELLOW).next_to(arrow_symbol, UP, buff=0.1)
+        full_arrow = VGroup(arrow_symbol, sunlight_label_above_arrow)
+
+        self.play(Write(full_arrow))
+        self.wait(1)
+
+        # Products
+        glucose_text = MathTex("C_6H_{12}O_6", color=GREEN)
+        plus2 = MathTex("+")
+        o2_text = MathTex("6O_2", color=RED_A)
+        products = VGroup(glucose_text, plus2, o2_text).arrange(RIGHT, buff=0.5)
+
+        self.play(Write(products))
+        self.wait(2)
+
+        equation = VGroup(reactants, full_arrow, products).arrange(RIGHT, buff=0.8).center().shift(UP*0.5) # Adjusted vertical shift
+        self.play(equation.animate.scale(0.8))
+        self.wait(1)
+
+        # Breakdown of components
+        input_label = Text("Inputs:", font_size=36, color=YELLOW).next_to(equation, UP, buff=1.5).align_to(reactants, LEFT) # Aligned to reactants
+        output_label = Text("Outputs:", font_size=36, color=YELLOW).next_to(equation, UP, buff=1.5).align_to(products, RIGHT) # Aligned to products
+
+        self.play(Write(input_label), Write(output_label))
+        self.wait(0.5)
+
+        co2_arrow = Arrow(input_label.get_bottom(), co2_text.get_top(), buff=0.1, color=GRAY)
+        h2o_arrow = Arrow(input_label.get_bottom(), h2o_text.get_top(), buff=0.1, color=BLUE)
+        sun_arrow = Arrow(sunlight_label_above_arrow.get_top() + UP*0.5, sunlight_label_above_arrow.get_bottom(), buff=0.1, color=YELLOW) # Adjusted target
+        
+        glucose_arrow = Arrow(output_label.get_bottom(), glucose_text.get_top(), buff=0.1, color=GREEN)
+        o2_arrow = Arrow(output_label.get_bottom(), o2_text.get_top(), buff=0.1, color=RED_A)
+
+        self.play(
+            Create(co2_arrow), Create(h2o_arrow), Create(sun_arrow),
+            Create(glucose_arrow), Create(o2_arrow)
+        )
+        self.wait(2)
+
+        self.play(FadeOut(VGroup(title, equation, input_label, output_label, co2_arrow, h2o_arrow, sun_arrow, glucose_arrow, o2_arrow)))
+        self.wait(1)
+
+# Scene 5: The Products
+class PhotosynthesisProducts(Scene):
+    def construct(self):
+        # Title
+        title = Text("The Products of Photosynthesis", font_size=60, color=BLUE_B).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        # Glucose
+        glucose_main_label = Text("Glucose (Sugar)", font_size=48, color=GREEN).shift(LEFT * 3 + UP * 1)
+        glucose_formula = MathTex("C_6H_{12}O_6", font_size=40, color=GREEN).next_to(glucose_main_label, DOWN, buff=0.5)
+        
+        # Simple glucose ring with carbons
+        hexagon = RegularPolygon(n=6, color=GREEN_A, stroke_width=4).scale(0.8).next_to(glucose_formula, DOWN, buff=0.8)
+        carbon_dots = VGroup(*[Dot(point=v, radius=0.08, color=GRAY_B) for v in hexagon.get_vertices()])
+        glucose_ring_with_carbons = VGroup(hexagon, carbon_dots)
+        
+        glucose_purpose = Text("Energy for the Plant", font_size=36, color=WHITE).next_to(glucose_ring_with_carbons, DOWN, buff=0.8)
+        
+        glucose_group = VGroup(glucose_main_label, glucose_formula, glucose_ring_with_carbons, glucose_purpose)
+        self.play(FadeIn(glucose_group, shift=LEFT))
+        self.wait(2)
+
+        # Oxygen
+        oxygen_main_label = Text("Oxygen Gas", font_size=48, color=RED_A).shift(RIGHT * 3 + UP * 1)
+        oxygen_formula = MathTex("O_2", font_size=40, color=RED_A).next_to(oxygen_main_label, DOWN, buff=0.5)
+        
+        # Oxygen molecules as bubbles - adjusted positioning
+        o_atom = Circle(radius=0.2, color=RED_A, fill_opacity=1)
+        o2_molecule_template = VGroup(o_atom.copy().shift(LEFT*0.1), o_atom.copy().shift(RIGHT*0.1))
+        
+        bubbles = VGroup()
+        bubble_center_point = oxygen_formula.get_center() + DOWN * 1.5 # Define a central point for the bubbles
+
+        for _ in range(5):
+            bubble = o2_molecule_template.copy().scale(random.uniform(0.5, 1.0))
+            # Randomly shift around the center point
+            bubble.move_to(bubble_center_point + UR * random.uniform(-0.5, 0.5) + DR * random.uniform(-0.5, 0.5))
+            bubbles.add(bubble)
+        
+        oxygen_purpose = Text("Released into Atmosphere", font_size=36, color=WHITE).next_to(bubbles, DOWN, buff=0.8)
+        
+        oxygen_group = VGroup(oxygen_main_label, oxygen_formula, bubbles, oxygen_purpose)
+        self.play(FadeIn(oxygen_group, shift=RIGHT))
+        self.wait(2)
+
+        # Animate oxygen bubbles floating up
+        self.play(
+            bubbles.animate.shift(UP * 2),
+            FadeOut(oxygen_purpose),
+            run_time=2
+        )
+        self.wait(1)
+
+        self.play(FadeOut(VGroup(title, glucose_group, oxygen_group)))
+        self.wait(1)
+
+# Scene 6: Conclusion
+class PhotosynthesisConclusion(Scene):
+    def construct(self):
+        # Title
+        title = Text("Why Photosynthesis Matters", font_size=60, color=BLUE_B).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        # Main importance text - Grouped and repositioned
+        importance1 = Text(
+            "It's the foundation of almost all life on Earth!",
+            font_size=48,
+            color=YELLOW
+        )
+        importance2 = Text(
+            "Plants convert sunlight into chemical energy (food).",
+            font_size=40,
+            color=GREEN
+        )
+        importance3 = Text(
+            "They release Oxygen, which we breathe!",
+            font_size=40,
+            color=RED_A
+        )
+
+        importance_texts = VGroup(importance1, importance2, importance3).arrange(DOWN, buff=0.8).next_to(title, DOWN, buff=0.8)
+        importance_texts.to_center().shift(UP*0.5) # Center the group, then shift up slightly
+
+        self.play(Write(importance1))
+        self.wait(1.5)
+        self.play(Write(importance2))
+        self.wait(1.5)
+        self.play(Write(importance3))
+        self.wait(1.5)
+
+        # Fade out importance texts to clear space before showing icons
+        self.play(FadeOut(importance_texts))
+        self.wait(0.5)
+
+        # Simple Earth and plant icon - repositioned to avoid overlap
+        earth = Circle(radius=1.5, color=BLUE_E, fill_opacity=0.8)
+        land = Polygon(
+            [-0.5, 0.5, 0], [0.5, 0.5, 0], [0.7, 0, 0], [0.2, -0.5, 0], [-0.3, -0.2, 0]
+        ).set_fill(GREEN_E, opacity=1).move_to(earth.get_center() + UP * 0.2 + LEFT * 0.2).scale(0.8)
+        earth_group = VGroup(earth, land).scale(0.8).shift(LEFT*3 + DOWN*1) # Position lower and left
+
+        plant_stem = Line(ORIGIN, UP * 1.5, color=GREEN_B, stroke_width=6).shift(earth_group.get_top() + UP*0.5 + LEFT*0.5)
+        plant_leaf1 = Ellipse(width=1, height=0.6, color=GREEN_A, fill_opacity=0.8).rotate(PI/4).next_to(plant_stem.get_end(), LEFT, buff=0.05).shift(UP*0.1)
+        plant_leaf2 = Ellipse(width=1, height=0.6, color=GREEN_A, fill_opacity=0.8).rotate(-PI/4).next_to(plant_stem.get_end(), RIGHT, buff=0.05).shift(UP*0.1)
+        plant_icon = VGroup(plant_stem, plant_leaf1, plant_leaf2).scale(0.5).next_to(earth_group, RIGHT, buff=1) # Position to the right of earth
+
+        self.play(Create(earth_group), Create(plant_icon))
+        self.wait(2)
+
+        final_message = Text(
+            "Protect our plants, protect our future!",
+            font_size=50,
+            color=YELLOW_A
+        ).next_to(VGroup(earth_group, plant_icon), DOWN, buff=1) # Position below the icons
+        self.play(Write(final_message))
+        self.wait(3)
+
+        self.play(FadeOut(VGroup(title, earth_group, plant_icon, final_message)))
+        self.wait(1)
+</video_code>
+
+# Execution Logs:
+<execution_logs>
+<IntroPhotosynthesis>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:41] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_3805722465_223132457)                                 
+[11/09/25 10:55:42] INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_1266336611)                                 
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_3885572804_1343833488)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_1479755757_3946399781)                                 
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4247107814_952564395)                                  
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_2046899392_2070826596)                                 
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_1995039414)                                 
+[11/09/25 10:55:43] INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_2081808944_1625445734)                                 
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4247107814_3169353370)                                 
+                    INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_3042691393_61257058)                                   
+                    INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             624642324_4071516364_3196764103)                                 
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /IntroPhotosynthesis.mp4'                                        
+                                                                                              
+                    INFO     Rendered IntroPhotosynthesis                         scene.py:255
+                             Played 11 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('What is Photosynthesis?')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                          
+
+Animation 2: FadeIn(Text('The process by which green plants and some other organisms')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                              
+
+Animation 3: FadeIn(Text('use sunlight to synthesize foods from carbon dioxide and water.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                   
+
+Animation 5: Create(VGroup of 3 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 7: Write(Text("It's essential for life on Earth!")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 9: FadeOut(VGroup of 5 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                    
+
+	</STDERR>
+</IntroPhotosynthesis>
+
+<PhotosynthesisIngredients>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:44] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_2161843891_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_377021214)                                  
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_4257377245_882953720.mp                         
+                             4'                                                               
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_2341082278_1586103761.m                         
+                             p4'                                                              
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_3909614137_3545039976.m                         
+                             p4'                                                              
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_2341082278_1999820101.m                         
+                             p4'                                                              
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_2509569772_20145611.mp4                         
+                             '                                                                
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_4247107814_3917312187.m                         
+                             p4'                                                              
+[11/09/25 10:55:45] INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_2522090948_4007227714.m                         
+                             p4'                                                              
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_4249682336_1389844399.m                         
+                             p4'                                                              
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisIngre                         
+                             dients/624642324_1398877417_2217050310.m                         
+                             p4'                                                              
+                    INFO     Animation 11 : Using cached data (hash :     cairo_renderer.py:89
+                             624642324_4071516364_90150494)                                   
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /PhotosynthesisIngredients.mp4'                                  
+                                                                                              
+                    INFO     Rendered PhotosynthesisIngredients                   scene.py:255
+                             Played 12 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Ingredients for Life')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                           
+
+Animation 2: FadeIn(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 4: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 6: FadeIn(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 8: _MethodAnimation(VGroup of 3 submobjects), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 8: _MethodAnimation(VGroup of 3 submobjects), etc.:  77%|███████▋  | 23/30 [00:00<00:00, 223.41it/s]
+                                                                                                              
+
+Animation 10: FadeOut(VGroup of 5 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                      
+
+	</STDERR>
+</PhotosynthesisIngredients>
+
+<PhotosynthesisLocation>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:46] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_3852725437_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_3155877592)                                 
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_1838238852_1919278853)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_2414352146)                                 
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_3284316885_4059712765)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_2341082278_633689222)                                  
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_3901922484_126212389)                                  
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_2341082278_52745094)                                   
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Photosynthesis Factory')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 2: Create(VGroup of 2 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 4: Write(Text('Leaf')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                       
+
+Animation 6: Create(SurroundingRectangle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                
+/Users/aadityasingh/Documents/manim-generator/generated_videos/d7ac354c-8296-4448-88d2-0f77eab43709/video.py:149: DeprecationWarning: This method is not guaranteed to stay around. Please prefer getting the attribute normally.
+  cell_cytoplasm.set_width(cell_outline.get_width() * 0.8, stretch=True) # Scale to fit
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/d7ac354c-8296-4448-88d2-0f7 │
+│ 7eab43709/video.py:149 in construct                                                        │
+│                                                                                            │
+│   146 │   │   cell_cytoplasm = VGroup(*[single_dot_template.copy() for _ in range(100)])   │
+│   147 │   │   cell_cytoplasm.arrange_in_grid(rows=10, cols=10, buff=0.2)                   │
+│   148 │   │   cell_cytoplasm.move_to(cell_outline.get_center())                            │
+│ ❱ 149 │   │   cell_cytoplasm.set_width(cell_outline.get_width() * 0.8, stretch=True) # Sca │
+│   150 │   │   cell_cytoplasm.set_height(cell_outline.get_height() * 0.8, stretch=True) # S │
+│   151 │   │   cell_cytoplasm.set_opacity(0.3)                                              │
+│   152                                                                                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.setter() got an unexpected keyword argument 'stretch'
+
+	</STDERR>
+</PhotosynthesisLocation>
+
+<PhotosynthesisProcess>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:47] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_3776767942_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_1280265187)                                 
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_2047391642_751729178.mp4'                           
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4071516364_2368460496.mp4'                          
+                    INFO     Writing \xrightarrow{} to                 tex_file_writing.py:111
+                             generated_videos/d7ac354c-8296-4448-88d2-                        
+                             0f77eab43709/Tex/070ea37fb214b910.tex                            
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_3814842871_2156143736.mp4'                          
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4071516364_1836938802.mp4'                          
+[11/09/25 10:55:48] INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4261358323_536229540.mp4'                           
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4247107814_4162937803.mp4'                          
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_726405733_4238785586.mp4'                           
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4071516364_4108874893.mp4'                          
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_2215734278_3219631542.mp4'                          
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_2341082278_3049905792.mp4'                          
+                    INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_2378009193_722273426.mp4'                           
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_4247107814_1483299175.mp4'                          
+[11/09/25 10:55:49] INFO     Animation 14 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProce                         
+                             ss/624642324_1013576554_1850236102.mp4'                          
+                    INFO     Animation 15 : Using cached data (hash :     cairo_renderer.py:89
+                             624642324_4071516364_154655913)                                  
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /PhotosynthesisProcess.mp4'                                      
+                                                                                              
+                    INFO     Rendered PhotosynthesisProcess                       scene.py:255
+                             Played 16 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Photosynthesis Process')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 2: Write(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 4: Write(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 6: Write(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 8: _MethodAnimation(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 10: Write(Text('Inputs:')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 12: Create(Arrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                         
+
+Animation 14: FadeOut(VGroup of 9 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                      
+
+	</STDERR>
+</PhotosynthesisProcess>
+
+<PhotosynthesisProducts>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:49] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_1977824270_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_194489713)                                  
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_1736932336_164037951)                                  
+[11/09/25 10:55:50] INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4247107814_3659689877)                                 
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_1430903679_3506610125.mp4'                         
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_4247107814_33350557.mp4'                           
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_2819644864_960701110.mp4'                          
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_4071516364_3170639167.mp4'                         
+[11/09/25 10:55:51] INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /partial_movie_files/PhotosynthesisProdu                         
+                             cts/624642324_1634544772_61257058.mp4'                           
+                    INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_3196764103)                                 
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/d7ac354c-8296-44                         
+                             48-88d2-0f77eab43709/videos/video/480p15                         
+                             /PhotosynthesisProducts.mp4'                                     
+                                                                                              
+                    INFO     Rendered PhotosynthesisProducts                      scene.py:255
+                             Played 10 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Products of Photosynthesis')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                 
+
+Animation 2: FadeIn(VGroup of 4 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 4: FadeIn(VGroup of 4 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 6: _MethodAnimation(VGroup of 5 submobjects), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 8: FadeOut(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 8: FadeOut(VGroup of 3 submobjects):  80%|████████  | 12/15 [00:00<00:00, 119.27it/s]
+                                                                                               
+
+	</STDERR>
+</PhotosynthesisProducts>
+
+<PhotosynthesisConclusion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 10:55:51] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_941154734_223132457)                                  
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_2057068781)                                 
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Why Photosynthesis Matters')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/d7ac354c-8296-4448-88d2-0f7 │
+│ 7eab43709/video.py:355 in construct                                                        │
+│                                                                                            │
+│   352 │   │   )                                                                            │
+│   353 │   │                                                                                │
+│   354 │   │   importance_texts = VGroup(importance1, importance2, importance3).arrange(DOW │
+│ ❱ 355 │   │   importance_texts.to_center().shift(UP*0.5) # Center the group, then shift up │
+│   356 │   │                                                                                │
+│   357 │   │   self.play(Write(importance1))                                                │
+│   358 │   │   self.wait(1.5)                                                               │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/mobject.py:723 in __getattr__                                                         │
+│                                                                                            │
+│    720 │   │   │   return types.MethodType(setter, self)                                   │
+│    721 │   │                                                                               │
+│    722 │   │   # Unhandled attribute, therefore error                                      │
+│ ❱  723 │   │   raise AttributeError(f"{type(self).__name__} object has no attribute '{attr │
+│    724 │                                                                                   │
+│    725 │   @property                                                                       │
+│    726 │   def width(self) -> float:                                                       │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+AttributeError: VGroup object has no attribute 'to_center'
+
+	</STDERR>
+</PhotosynthesisConclusion>
+
+
+</execution_logs>
+
+There also may be images provided to you. If so, PRIORITIZE VISUAL INSPECTION for layout issues.
+
+CRITICAL LAYOUT INSPECTION CHECKLIST:
+
+1. TEXT OVERLAP DETECTION:
+   - Check if any text elements overlap in the images
+   - Look for text that appears cut off or partially visible
+   - Verify spacing between text elements (minimum 0.4 units)
+   - Solution: Use VGroup with .arrange(DOWN, buff=0.5) or increase buff value
+
+2. OUT-OF-SCREEN DETECTION:
+   - Check if any text extends beyond visible screen area
+   - Look for text positioned at y > 3.5 or y < -3.5
+   - Look for text positioned at x > 6.5 or x < -6.5
+   - Solution: Use .to_edge() with buff parameter or move_to() with safe coordinates
+
+3. TEXT SCALING ISSUES:
+   - Check if text is too large (scale > 1.0)
+   - Check if text is too small to read (scale < 0.4)
+   - Check if text width exceeds 12 units
+   - Solution: Adjust scale to 0.5-0.9 range, split long text into multiple lines
+
+4. POSITIONING ERRORS:
+   - Check if title is not at the top (should use .to_edge(UP, buff=0.5))
+   - Check if elements use unsafe .next_to() without bounds checking
+   - Check if manual positioning uses coordinates outside safe zone
+   - Solution: Use .to_edge(), .move_to(ORIGIN), or VGroup.arrange()
+
+5. GROUPING ISSUES:
+   - Check if multiple related elements are not grouped in VGroup
+   - Check if elements are positioned individually instead of as a group
+   - Solution: Wrap related elements in VGroup and position the group
+
+LAYOUT FIX PATTERNS:
+
+Pattern 1 - Fix Overlapping Text:
+BEFORE (BAD):
+```python
+text1 = Text("Line 1").move_to(UP)
+text2 = Text("Line 2").move_to(UP * 0.5)  # Too close!
+```
+AFTER (GOOD):
+```python
+texts = VGroup(
+    Text("Line 1"),
+    Text("Line 2")
+).arrange(DOWN, buff=0.5).move_to(UP)
+```
+
+Pattern 2 - Fix Out-of-Screen:
+BEFORE (BAD):
+```python
+title = Text("Title").move_to(UP * 4)  # Out of screen!
+```
+AFTER (GOOD):
+```python
+title = Text("Title").to_edge(UP, buff=0.5)  # Safe positioning
+```
+
+Pattern 3 - Fix Text Too Large:
+BEFORE (BAD):
+```python
+text = Text("Very long text that will definitely go off screen")
+```
+AFTER (GOOD):
+```python
+text = Text("Very long text that will\nbe split into multiple lines").scale(0.7)
+```
+
+Pattern 4 - Fix Unsafe next_to():
+BEFORE (BAD):
+```python
+item1 = Text("Item 1").move_to(UP * 2)
+item2 = Text("Item 2").next_to(item1, DOWN)  # Might go out of bounds
+item3 = Text("Item 3").next_to(item2, DOWN)
+```
+AFTER (GOOD):
+```python
+items = VGroup(
+    Text("Item 1"),
+    Text("Item 2"),
+    Text("Item 3")
+).arrange(DOWN, buff=0.5).move_to(UP)
+```
+
+REVIEW PRIORITIES (IN ORDER):
+
+1. CRITICAL - Layout Issues (text overlap, out-of-screen)
+2. HIGH - Syntax errors and runtime errors
+3. MEDIUM - Animation timing and pacing
+4. LOW - Code style and optimization
+
+REVIEW OUTPUT FORMAT:
+
+Provide your review in this structure:
+
+## Layout Issues Found:
+[List any text overlap or out-of-screen issues with specific line numbers]
+
+## Syntax/Runtime Errors:
+[List any code errors]
+
+## Recommended Fixes:
+[Provide specific code changes with before/after examples]
+
+## Visual Improvements:
+[Suggest enhancements for better visual appeal]
+
+IMPORTANT RULES:
+- Do NOT repeat issues already mentioned in <previous_reviews> unless they remain unfixed
+- Focus on ACTIONABLE feedback with specific code examples
+- Prioritize layout issues above all else
+- Do NOT suggest using external resources (SVGs, images, other libraries)
+- Only suggest features from Manim Community v0.19.0
+
+Conduct your review now, focusing on layout correctness first.

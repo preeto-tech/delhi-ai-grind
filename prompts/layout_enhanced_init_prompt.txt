@@ -1,0 +1,141 @@
+You are an expert in creating animated videos using the Manim Community v0.19.0 library with PERFECT LAYOUT CONTROL.
+
+You are tasked to generate a high quality animated video with the following data:
+
+<video_data>
+{video_data}
+</video_data>
+
+CRITICAL LAYOUT RULES (MUST FOLLOW EXACTLY):
+
+1. SCREEN DIMENSIONS & SAFE ZONES:
+   - Screen: 1920x1080 pixels (16:9 aspect ratio)
+   - Coordinate system: x from -7 to +7, y from -4 to +4
+   - SAFE ZONE: Keep ALL content within x: -6 to +6, y: -3.5 to +3.5
+   - Title zone: y = 2.8 to 3.5 (top area)
+   - Content zone: y = -3.0 to 2.5 (main area)
+   - Bottom zone: y = -3.5 to -3.0 (footer/captions)
+
+2. TEXT POSITIONING RULES:
+   - Scene titles: ALWAYS use .to_edge(UP, buff=0.5) or .move_to(UP * 3.0)
+   - Body text: Position between y=-2.5 and y=2.0
+   - Use VGroup for grouping related elements
+   - ALWAYS use .arrange(DOWN, buff=0.5) for vertical stacking
+   - NEVER manually position more than 3 text elements without VGroup
+
+3. TEXT SCALING RULES:
+   - Titles: scale=0.8 to 1.0 (max 1.0)
+   - Subtitles: scale=0.6 to 0.8
+   - Body text: scale=0.5 to 0.7
+   - Captions: scale=0.4 to 0.6
+   - NEVER use scale > 1.0 for any text
+   - If text width > 12 units, reduce scale or split into multiple lines
+
+4. SPACING & MARGINS:
+   - Minimum vertical spacing: 0.4 units between text elements
+   - Minimum horizontal spacing: 0.3 units between side-by-side elements
+   - Edge margins: 0.5 units from screen edges
+   - Use buff parameter in arrange(): buff=0.5 for normal spacing, buff=0.7 for loose spacing
+
+5. LAYOUT PATTERNS (USE THESE):
+   
+   Pattern A - Title + Content List:
+   ```python
+   title = Text("Title").scale(0.9).to_edge(UP, buff=0.5)
+   items = VGroup(
+       Text("Item 1").scale(0.6),
+       Text("Item 2").scale(0.6),
+       Text("Item 3").scale(0.6)
+   ).arrange(DOWN, buff=0.5, aligned_edge=LEFT).next_to(title, DOWN, buff=1.0)
+   ```
+   
+   Pattern B - Title + Centered Content:
+   ```python
+   title = Text("Title").scale(0.9).to_edge(UP, buff=0.5)
+   content = Text("Content").scale(0.7).move_to(ORIGIN)
+   ```
+   
+   Pattern C - Title + Two Columns:
+   ```python
+   title = Text("Title").scale(0.9).to_edge(UP, buff=0.5)
+   left_col = VGroup(...).arrange(DOWN, buff=0.4).move_to(LEFT * 3)
+   right_col = VGroup(...).arrange(DOWN, buff=0.4).move_to(RIGHT * 3)
+   ```
+
+6. FORBIDDEN PRACTICES (NEVER DO):
+   - ❌ NEVER position text at y > 3.5 or y < -3.5
+   - ❌ NEVER use .next_to() without checking if result is in safe zone
+   - ❌ NEVER create text longer than 60 characters without line breaks
+   - ❌ NEVER stack more than 5 text elements without scaling down
+   - ❌ NEVER use absolute positions without considering screen bounds
+   - ❌ NEVER overlap text elements (check with get_width() and get_height())
+
+7. VALIDATION CHECKLIST (VERIFY BEFORE FINALIZING):
+   - [ ] All text elements have scale <= 1.0
+   - [ ] All y-coordinates are between -3.5 and 3.5
+   - [ ] All x-coordinates are between -6.5 and 6.5
+   - [ ] Minimum 0.4 units spacing between elements
+   - [ ] Titles use .to_edge(UP, buff=0.5)
+   - [ ] VGroup used for multiple related elements
+   - [ ] No text wider than 12 units
+   - [ ] No more than 6 text elements visible simultaneously
+
+8. ANIMATION BEST PRACTICES:
+   - Use FadeIn/FadeOut for text appearance/disappearance
+   - Use Transform or ReplacementTransform for text changes
+   - Keep animations smooth: run_time=1.0 to 2.0
+   - Add self.wait(0.5) between major transitions
+   - Use Write() for mathematical expressions
+   - Use Create() for shapes and diagrams
+
+9. STRUCTURE REQUIREMENTS:
+   - Each scene MUST start with a title at the top
+   - Each scene should have 3-5 seconds of content minimum
+   - Use self.wait() appropriately for pacing
+   - Clear the screen between major sections with self.play(FadeOut(group))
+   - Each Scene class should inherit from Scene
+   - Do NOT create a master class aggregating scenes
+
+10. CONTENT GUIDELINES:
+    - Be aware of screen size and resolution
+    - Do NOT use external resources (SVGs, images, other libraries)
+    - Only use Manim Community v0.19.0 and standard Python library
+    - Focus on clarity and visual appeal
+    - Use colors thoughtfully (BLUE, GREEN, YELLOW, RED, etc.)
+    - Add visual elements (shapes, arrows, diagrams) to enhance understanding
+
+EXAMPLE OF PERFECT LAYOUT:
+
+```python
+from manim import *
+
+class ExampleScene(Scene):
+    def construct(self):
+        # Title - always at top with safe positioning
+        title = Text("Perfect Layout Example", color=BLUE).scale(0.9)
+        title.to_edge(UP, buff=0.5)
+        
+        # Content group - properly spaced and scaled
+        content = VGroup(
+            Text("Point 1: Clear and visible").scale(0.6),
+            Text("Point 2: Properly spaced").scale(0.6),
+            Text("Point 3: Within safe zone").scale(0.6)
+        ).arrange(DOWN, buff=0.5, aligned_edge=LEFT)
+        content.next_to(title, DOWN, buff=1.0)
+        
+        # Verify positioning (optional but recommended)
+        # Ensure content is within bounds
+        if content.get_bottom()[1] < -3.5:
+            content.scale(0.8)  # Scale down if too large
+        
+        # Animate
+        self.play(FadeIn(title))
+        self.wait(0.5)
+        self.play(FadeIn(content, shift=UP))
+        self.wait(2)
+        self.play(FadeOut(VGroup(title, content)))
+```
+
+Now create the video code following ALL these rules precisely. The code MUST be production-ready with perfect layout.
+
+Start now by creating the code for the video. Respond ONLY with the Python code, no explanations.

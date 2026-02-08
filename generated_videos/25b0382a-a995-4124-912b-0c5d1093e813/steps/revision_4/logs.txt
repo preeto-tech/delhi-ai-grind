@@ -1,0 +1,875 @@
+<Introduction>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:59:50] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_1597219261_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_315712067)                                 
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4104605668_980212865)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_3037062734)                                
+[11/09/25 14:59:51] INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1883192639_2910595875)                                
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_130319009)                                 
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_200524149_2369844626)                                 
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_3130570829)                                
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1912453110_3947105744)                                
+[11/09/25 14:59:52] INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4166842112_2289376591)                                
+                    INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             1545267351_458033921_358023142)                                  
+                    INFO     Animation 11 : Using cached data (hash :     cairo_renderer.py:89
+                             1545267351_4166842112_2377070317)                                
+[11/09/25 14:59:53] INFO     Animation 12 : Using cached data (hash :     cairo_renderer.py:89
+                             1545267351_3847314929_521643419)                                 
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /Introduction.mp4'                                               
+                                                                                              
+                    INFO     Rendered Introduction                                scene.py:255
+                             Played 13 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Calculus: Differentiation vs. Integration')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                            
+
+Animation 2: FadeIn(Text('Calculus is the mathematical study of continuous change.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                            
+
+Animation 4: Write(Text('It has two main branches:')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 6: FadeIn(Text('1. Differentiation')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 8: FadeIn(Text('Focuses on rates of change and slopes of curves.')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                          
+
+Animation 10: FadeIn(Text('Essentially, they are inverse operations of each other.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                            
+
+Animation 12: FadeOut(VGroup of 5 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                     
+
+	</STDERR>
+</Introduction>
+
+<DifferentiationBasics>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:59:54] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_864046885_223132457)                                  
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_1090320911)                                
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_2948566440_2781629968)                                
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_2878388175)                                
+                    INFO     Writing - to                              tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/ba96de15f98acfc8.tex                            
+[11/09/25 14:59:55] INFO     Writing 3 to                              tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/8de07035cb22c903.tex                            
+                    INFO     Writing 2 to                              tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/2b7ffb3c38a5a6e0.tex                            
+[11/09/25 14:59:56] INFO     Writing 1 to                              tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/6ecf9f51170c1a70.tex                            
+                    INFO     Writing 4 to                              tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/31d3165490bf3404.tex                            
+[11/09/25 14:59:57] INFO     Writing 5 to                              tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/5683d89f396abe50.tex                            
+                    INFO     Writing 6 to                              tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/b330e3953bf029d7.tex                            
+[11/09/25 14:59:58] INFO     Writing 7 to                              tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/810c550cdbbf29da.tex                            
+                    INFO     Writing 8 to                              tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/b47c9feb1c667bc8.tex                            
+[11/09/25 14:59:59] INFO     Writing x to                              tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/d3c1af651a272204.tex                            
+                    INFO     Writing f(x) to                           tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/70b3a8630e8c4922.tex                            
+[11/09/25 15:00:00] INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationBasi                         
+                             cs/1545267351_3376017714_438612458.mp4'                          
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationBasi                         
+                             cs/1545267351_4071516364_3136898007.mp4'                         
+                    INFO     Writing f(x) = x^2 to                     tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/70250a2defbcb87c.tex                            
+[11/09/25 15:00:01] INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationBasi                         
+                             cs/1545267351_1499283054_3891053917.mp4'                         
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationBasi                         
+                             cs/1545267351_4071516364_3147423951.mp4'                         
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationBasi                         
+                             cs/1545267351_1992580121_2999638353.mp4'                         
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationBasi                         
+                             cs/1545267351_2341082278_1896274582.mp4'                         
+[11/09/25 15:00:02] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationBasi                         
+                             cs/1545267351_4009757735_1157546797.mp4'                         
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationBasi                         
+                             cs/1545267351_2341082278_3175956753.mp4'                         
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Differentiation: Measuring Change')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 2: FadeIn(Text('Differentiation helps us find the instantaneous rate of change of a function.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                 
+
+Animation 4: Create(Axes of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 6: Create(ParametricFunction), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                     
+
+Animation 8: FadeIn(Dot):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                
+
+Animation 10: LaggedStart(Group):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 10: LaggedStart(Group):  60%|██████    | 18/30 [00:00<00:00, 179.55it/s]
+                                                                                  
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5 │
+│ d1093e813/video.py:123 in construct                                                        │
+│                                                                                            │
+│   120 │   │   self.wait(0.5) # Reduced wait as the text animation is now longer            │
+│   121 │   │                                                                                │
+│   122 │   │   # Draw tangent line                                                          │
+│ ❱ 123 │   │   tangent_line = axes.get_tangent_line(x_val, graph, length=4, color=YELLOW)   │
+│   124 │   │   self.play(Create(tangent_line))                                              │
+│   125 │   │   self.wait(2)                                                                 │
+│   126                                                                                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.getter() got an unexpected keyword argument 'length'
+
+	</STDERR>
+</DifferentiationBasics>
+
+<DifferentiationExample>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 15:00:03] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_1512319523_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_2962047644)                                
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_939632755_4218292675)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_3032220359)                                
+                    INFO     Writing 0 to                              tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/66e1bc57a83e0f07.tex                            
+[11/09/25 15:00:04] INFO     Writing Time (t) to                       tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/54b6046d987c7122.tex                            
+                    INFO     Writing Position (s) to                   tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/ab0930fe1aa4e1ba.tex                            
+[11/09/25 15:00:05] INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationExam                         
+                             ple/1545267351_812696218_3833885363.mp4'                         
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationExam                         
+                             ple/1545267351_4071516364_648145710.mp4'                         
+                    INFO     Writing s(t) = t^2 to                     tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/8e25861be65ca83d.tex                            
+[11/09/25 15:00:06] INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationExam                         
+                             ple/1545267351_1801550508_2657757061.mp4                         
+                             '                                                                
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/DifferentiationExam                         
+                             ple/1545267351_4071516364_4166369224.mp4                         
+                             '                                                                
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Differentiation: Speed from Position')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                       
+
+Animation 2: FadeIn(Text("If we know an object's position over time, differentiation tells us its instantaneous speed.")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                                
+
+Animation 4: Create(Axes of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 6: Create(ParametricFunction), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                     
+
+Animation 8: MoveAlongPath(VGroup of 2 submobjects), etc.:   0%|          | 0/60 [00:00<?, ?it/s]
+                                                                                                 
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5 │
+│ d1093e813/video.py:196 in construct                                                        │
+│                                                                                            │
+│   193 │   │   │   else:                                                                    │
+│   194 │   │   │   │   self.current_tangent.set_points_as_corners([point_on_graph, point_on │
+│   195 │   │                                                                                │
+│ ❱ 196 │   │   self.play(                                                                   │
+│   197 │   │   │   MoveAlongPath(car_group, position_graph, run_time=4, rate_func=linear),  │
+│   198 │   │   │   UpdateFromAlphaFunc(car_group, update_car_and_tangent, run_time=4, rate_ │
+│   199 │   │   )                                                                            │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:1125 in play                                                                   │
+│                                                                                            │
+│   1122 │   │   │   return                                                                  │
+│   1123 │   │                                                                               │
+│   1124 │   │   start_time = self.time                                                      │
+│ ❱ 1125 │   │   self.renderer.play(self, *args, **kwargs)                                   │
+│   1126 │   │   run_time = self.time - start_time                                           │
+│   1127 │   │   if subcaption:                                                              │
+│   1128 │   │   │   if subcaption_duration is None:                                         │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/ren │
+│ derer/cairo_renderer.py:115 in play                                                        │
+│                                                                                            │
+│   112 │   │   │   # In this case, as there is only a wait, it will be the length of the wa │
+│   113 │   │   │   self.freeze_current_frame(scene.duration)                                │
+│   114 │   │   else:                                                                        │
+│ ❱ 115 │   │   │   scene.play_internal()                                                    │
+│   116 │   │   self.file_writer.end_animation(not self.skip_animations)                     │
+│   117 │   │                                                                                │
+│   118 │   │   self.num_plays += 1                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:1295 in play_internal                                                          │
+│                                                                                            │
+│   1292 │   │   │   self.duration,                                                          │
+│   1293 │   │   )                                                                           │
+│   1294 │   │   for t in self.time_progression:                                             │
+│ ❱ 1295 │   │   │   self.update_to_time(t)                                                  │
+│   1296 │   │   │   if not skip_rendering and not self.skip_animation_preview:              │
+│   1297 │   │   │   │   self.renderer.render(self, t, self.moving_mobjects)                 │
+│   1298 │   │   │   if self.stop_condition is not None and self.stop_condition():           │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:1534 in update_to_time                                                         │
+│                                                                                            │
+│   1531 │   │   for animation in self.animations:                                           │
+│   1532 │   │   │   animation.update_mobjects(dt)                                           │
+│   1533 │   │   │   alpha = t / animation.run_time                                          │
+│ ❱ 1534 │   │   │   animation.interpolate(alpha)                                            │
+│   1535 │   │   self.update_mobjects(dt)                                                    │
+│   1536 │   │   self.update_meshes(dt)                                                      │
+│   1537 │   │   self.update_self(dt)                                                        │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/ani │
+│ mation/animation.py:339 in interpolate                                                     │
+│                                                                                            │
+│   336 │   │   │   The relative time to set the animation to, 0 meaning the start, 1 meanin │
+│   337 │   │   │   the end.                                                                 │
+│   338 │   │   """                                                                          │
+│ ❱ 339 │   │   self.interpolate_mobject(alpha)                                              │
+│   340 │                                                                                    │
+│   341 │   def interpolate_mobject(self, alpha: float) -> None:                             │
+│   342 │   │   """Interpolates the mobject of the :class:`Animation` based on alpha value.  │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/ani │
+│ mation/updaters/update.py:42 in interpolate_mobject                                        │
+│                                                                                            │
+│   39                                                                                       │
+│   40 class UpdateFromAlphaFunc(UpdateFromFunc):                                            │
+│   41 │   def interpolate_mobject(self, alpha: float) -> None:                              │
+│ ❱ 42 │   │   self.update_function(self.mobject, self.rate_func(alpha))                     │
+│   43                                                                                       │
+│   44                                                                                       │
+│   45 class MaintainPositionRelativeTo(Animation):                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5 │
+│ d1093e813/video.py:191 in update_car_and_tangent                                           │
+│                                                                                            │
+│   188 │   │   │                                                                            │
+│   189 │   │   │   # Update tangent line                                                    │
+│   190 │   │   │   if t > 0.1: # Avoid division by zero or very steep tangent at t=0        │
+│ ❱ 191 │   │   │   │   tangent_line = axes.get_tangent_line(t, position_graph, length=3, co │
+│   192 │   │   │   │   self.current_tangent.become(tangent_line) # Transform the existing M │
+│   193 │   │   │   else:                                                                    │
+│   194 │   │   │   │   self.current_tangent.set_points_as_corners([point_on_graph, point_on │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.getter() got an unexpected keyword argument 'length'
+/Users/aadityasingh/.local/share/uv/python/cpython-3.10.19-macos-aarch64-none/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+
+	</STDERR>
+</DifferentiationExample>
+
+<!> Scene DifferentiationExample timed out after 120 seconds
+
+<IntegrationBasics>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 15:02:03] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_3279842164_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_2306684917)                                
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1553593170_866837603)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_278756194)                                 
+[11/09/25 15:02:04] INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_169883468_1267695443.mp4'                              
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4071516364_956606034.mp4'                              
+                    INFO     Writing f(x) = x to                       tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/874c152c3642accf.tex                            
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_187328471_2341116807.mp4'                              
+[11/09/25 15:02:05] INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4071516364_4202316257.mp4'                             
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4210883245_2682669706.mp4'                             
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4071516364_4233199178.mp4'                             
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_1003755619_3822202138.mp4'                             
+[11/09/25 15:02:06] INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4071516364_3275255329.mp4'                             
+                    INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_1528868768_250214307.mp4'                              
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4247107814_1936134925.mp4'                             
+                    INFO     Animation 14 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_453597434_1156487064.mp4'                              
+[11/09/25 15:02:07] INFO     Animation 15 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4071516364_764202382.mp4'                              
+                    INFO     Animation 16 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_3715492257_3471328606.mp4'                             
+                    INFO     Animation 17 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4071516364_1361268662.mp4'                             
+[11/09/25 15:02:08] INFO     Animation 18 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_3159920739_2411882301.mp4'                             
+                    INFO     Animation 19 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4247107814_1530664171.mp4'                             
+                    INFO     Animation 20 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_2306409104_4051598578.mp4'                             
+[11/09/25 15:02:09] INFO     Animation 21 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4247107814_4250534232.mp4'                             
+                    INFO     Writing \int f(x) \, dx \quad \text{or}   tex_file_writing.py:111
+                             \quad \int_a^b f(x) \, dx to                                     
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/62538e2ac94484fd.tex                            
+[11/09/25 15:02:10] INFO     Animation 22 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_1475518289_2008768194.mp4'                             
+                    INFO     Animation 23 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4247107814_2435410746.mp4'                             
+                    INFO     Animation 24 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_3260669143_2736451808.mp4'                             
+[11/09/25 15:02:11] INFO     Animation 25 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_4166842112_1206439298.mp4'                             
+[11/09/25 15:02:12] INFO     Animation 26 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationBasics/1                         
+                             545267351_456831652_280876614.mp4'                               
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /IntegrationBasics.mp4'                                          
+                                                                                              
+                    INFO     Rendered IntegrationBasics                           scene.py:255
+                             Played 27 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Integration: Measuring Accumulation')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                      
+
+Animation 2: FadeIn(Text("Integration helps us find the total accumulation or the 'area under the curve'.")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                   
+
+Animation 4: Create(Axes of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 6: Create(ParametricFunction), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                     
+
+Animation 8: FadeIn(Text('We want to find the area under this curve')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                              
+
+Animation 10: Create(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                     
+
+Animation 12: FadeIn(Text('Approximation with a few rectangles.')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                          
+
+Animation 14: Transform(VGroup of 6 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 16: Transform(VGroup of 15 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                         
+
+Animation 18: FadeIn(Text('More rectangles give a better approximation.')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                                  
+
+Animation 20: Transform(VGroup of 15 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 20: Transform(VGroup of 15 submobjects):  67%|██████▋   | 10/15 [00:00<00:00, 96.97it/s]
+                                                                                                  
+
+Animation 22: FadeIn(Text('This represents the total accumulation.')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                             
+
+Animation 24: Write(MathTex('\\int f(x) \\, dx \\quad \\text{or} \\quad \\int_a^b f(x) \\, dx')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                                                        
+
+Animation 26: FadeOut(VGroup of 10 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 26: FadeOut(VGroup of 10 submobjects):  27%|██▋       | 4/15 [00:00<00:00, 38.11it/s]
+Animation 26: FadeOut(VGroup of 10 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 38.29it/s]
+Animation 26: FadeOut(VGroup of 10 submobjects):  80%|████████  | 12/15 [00:00<00:00, 38.29it/s]
+                                                                                                
+
+	</STDERR>
+</IntegrationBasics>
+
+<IntegrationExample>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 15:02:13] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_2187950728_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_1534459398)                                
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1087163339_2552848888)                                
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_1244866553)                                
+                    INFO     Writing Velocity (v) to                   tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/394ef9af66e52d67.tex                            
+[11/09/25 15:02:14] INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationExample/                         
+                             1545267351_145604795_3913258753.mp4'                             
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationExample/                         
+                             1545267351_4071516364_2522344925.mp4'                            
+                    INFO     Writing v(t) = t to                       tex_file_writing.py:111
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/96421b42f04972d9.tex                            
+[11/09/25 15:02:15] INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationExample/                         
+                             1545267351_1530590788_3667589658.mp4'                            
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationExample/                         
+                             1545267351_4071516364_3946328368.mp4'                            
+[11/09/25 15:02:16] INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationExample/                         
+                             1545267351_2057514307_4202745318.mp4'                            
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationExample/                         
+                             1545267351_2341082278_1222719269.mp4'                            
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationExample/                         
+                             1545267351_2882230077_800376043.mp4'                             
+[11/09/25 15:02:17] INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationExample/                         
+                             1545267351_4071516364_589063658.mp4'                             
+                    INFO     Writing \text{Displacement} = \int        tex_file_writing.py:111
+                             \text{Velocity} \, dt to                                         
+                             generated_videos/25b0382a-a995-4124-912b-                        
+                             0c5d1093e813/Tex/e6f9e68730a3a876.tex                            
+[11/09/25 15:02:18] INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationExample/                         
+                             1545267351_4152447575_1222720608.mp4'                            
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationExample/                         
+                             1545267351_4166842112_3058880985.mp4'                            
+[11/09/25 15:02:19] INFO     Animation 14 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/IntegrationExample/                         
+                             1545267351_3558622374_2457446990.mp4'                            
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /IntegrationExample.mp4'                                         
+                                                                                              
+                    INFO     Rendered IntegrationExample                          scene.py:255
+                             Played 15 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Integration: Position from Speed')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                   
+
+Animation 2: FadeIn(Text("If we know an object's speed over time, integration tells us its total displacement.")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                        
+
+Animation 4: Create(Axes of 2 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 6: Create(ParametricFunction), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                     
+
+Animation 8: LaggedStart(Group):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 8: LaggedStart(Group):  50%|█████     | 15/30 [00:00<00:00, 145.62it/s]
+Animation 8: LaggedStart(Group): 100%|██████████| 30/30 [00:00<00:00, 135.04it/s]
+                                                                                 
+
+Animation 10: UpdateFromAlphaFunc(Polygon):   0%|          | 0/60 [00:00<?, ?it/s]
+Animation 10: UpdateFromAlphaFunc(Polygon):  52%|█████▏    | 31/60 [00:00<00:00, 306.79it/s]
+                                                                                            
+
+Animation 12: Write(MathTex('\\text{Displacement} = \\int \\text{Velocity} \\, dt')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                                            
+
+Animation 14: FadeOut(VGroup of 9 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 14: FadeOut(VGroup of 9 submobjects):  33%|███▎      | 5/15 [00:00<00:00, 45.13it/s]
+Animation 14: FadeOut(VGroup of 9 submobjects):  67%|██████▋   | 10/15 [00:00<00:00, 45.87it/s]
+Animation 14: FadeOut(VGroup of 9 submobjects): 100%|██████████| 15/15 [00:00<00:00, 46.20it/s]
+                                                                                               
+
+	</STDERR>
+</IntegrationExample>
+
+<FundamentalTheorem>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 15:02:20] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_3997284488_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_387927541)                                 
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_706006518_88749654)                                   
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_2127851439)                                
+[11/09/25 15:02:21] INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_2023889091_106733519)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4166842112_2277265713)                                
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1119581216_1782027447)                                
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_1673234037)                                
+[11/09/25 15:02:22] INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1650595642_546226573)                                 
+                    INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_3794933938_143253360)                                 
+[11/09/25 15:02:23] INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             1545267351_2935616019_74433004)                                  
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /FundamentalTheorem.mp4'                                         
+                                                                                              
+                    INFO     Rendered FundamentalTheorem                          scene.py:255
+                             Played 11 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Fundamental Theorem: The Inverse Relationship')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                    
+
+Animation 2: FadeIn(Text('Differentiation:')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                          
+
+Animation 4: LaggedStart(Group), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                            
+
+Animation 6: Create(CurvedArrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                             
+
+Animation 8: FadeIn(Text('The Fundamental Theorem of Calculus states that differentiation and integration are inverse processes.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                                          
+
+Animation 10: FadeOut(VGroup of 8 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                     
+
+	</STDERR>
+</FundamentalTheorem>
+

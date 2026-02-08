@@ -1,0 +1,180 @@
+You are an expert code reviewer specialized in the manim visualization library.
+
+You will be receiving the current iteration of code <video_code> for a manim video that has rendered successfully with 100.0% of scenes working (1 of 1). Since the code is functionally working well, focus on VISUAL IMPROVEMENTS and CREATIVE ENHANCEMENTS.
+
+Additionally you will receive: 
+- Previous Reviews -> previous reviews of the current or past iterations of the code.
+- Execution Logs / Errors -> The execution logs of the current code, which may contain useful error details. 
+
+# Previous Reviews:
+<previous_reviews>
+
+</previous_reviews>
+
+# Video Code:
+<video_code>
+from manim import *
+
+class TwinklingStar(Scene):
+    def construct(self):
+        # Title
+        title = Text("Twinkling Star", font_size=40).to_edge(UP, buff=0.5)
+        self.play(Write(title))
+
+        # Star
+        star = Star(n=5, outer_radius=1, inner_radius=0.4, color=YELLOW).shift(DOWN)
+
+        # Twinkling animation
+        def twinkle(star, scale_factor):
+            return Succession(
+                star.animate.scale(scale_factor),
+                star.animate.scale(1/scale_factor),
+                run_time=0.5
+            )
+
+        # Group the star and title
+        group = VGroup(title, star)
+
+        # Play the animation
+        self.play(Create(star))
+        self.play(
+            AnimationGroup(
+                twinkle(star, 1.2),
+                twinkle(star, 0.8),
+                lag_ratio=0.5
+            ).set_run_time(3)
+        )
+        self.wait(1)
+        self.play(FadeOut(group))
+        self.wait(1)
+</video_code>
+
+# Execution Logs:
+<execution_logs>
+<TwinklingStar>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:00:59] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/6d                         
+                             dc0434-3861-4435-9bd9-                         
+                             d0b1ccae76ef/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TwinklingStar                         
+                             /1185818338_1206366921                         
+                             _223132457.mp4'                                
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/6d                         
+                             dc0434-3861-4435-9bd9-                         
+                             d0b1ccae76ef/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TwinklingStar                         
+                             /624642324_2197889462_                         
+                             2187455623.mp4'                                
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/6d                         
+                             dc0434-3861-4435-9bd9-                         
+                             d0b1ccae76ef/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TwinklingStar                         
+                             /624642324_2718419154_                         
+                             3249647263.mp4'                                
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/6d                         
+                             dc0434-3861-4435-9bd9-                         
+                             d0b1ccae76ef/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TwinklingStar                         
+                             /624642324_4217992463_                         
+                             2779353143.mp4'                                
+[11/09/25 06:01:00] INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/6d                         
+                             dc0434-3861-4435-9bd9-                         
+                             d0b1ccae76ef/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TwinklingStar                         
+                             /624642324_1125665616_                         
+                             1101682277.mp4'                                
+                    INFO     Animation 5 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/6d                         
+                             dc0434-3861-4435-9bd9-                         
+                             d0b1ccae76ef/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TwinklingStar                         
+                             /624642324_4217992463_                         
+                             210259938.mp4'                                 
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/6d                         
+                             dc0434-3861-4435-9bd9-                         
+                             d0b1ccae76ef/videos/vi                         
+                             deo/480p15/TwinklingSt                         
+                             ar.mp4'                                        
+                                                                            
+                    INFO     Rendered TwinklingStar             scene.py:255
+                             Played 6 animations                            
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Twinkling Star')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 1: Create(Star):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                 
+
+Animation 2: AnimationGroup(Group):   0%|          | 0/45 [00:00<?, ?it/s]
+                                                                          
+
+Animation 4: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                     
+
+	</STDERR>
+</TwinklingStar>
+
+
+</execution_logs>
+
+There also may be images provided to you, if so, please make them a priority in your review: Provide visual feedback for every scene / image you receive.
+
+Since the code is working well technically, conduct a thorough review focused on VISUAL ENHANCEMENTS and provide creative suggestions to make the animation more engaging, polished, and visually appealing.
+
+If there are scenes that are not working yet, focus on fixing these critical issues first, while making only minor suggestions for the visual improvements.
+
+IMPORTANT: Do not include things that were already mentioned in <previous_reviews>. Except for things that were not fixed.
+
+Put special focus on the following aspects:
+
+- Visual composition and layout improvements
+- Creative use of manim features (transforms, morphing, camera movements)
+- Visual hierarchy
+- Background elements, decorative components
+- Scene transitions and continuity
+- Overall visual polish and professional appearance
+- Be tasteful, do not overdo it, keep the styling minimal but elegant, according to modern design principles
+
+Do NOT propose to use external resources or dependencies like svg's, images, or other libraries.
+
+Give feedback that will make the video more visually appealing and engaging, even if the current version works correctly. 

@@ -1,0 +1,819 @@
+<IntroProjectileMotion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:53:13] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_1569897095_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_1123671985)                                  
+[11/09/25 17:53:14] INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_1426690310_805072192)                                  
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_619355950)                                  
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_2328458017_3024683503.mp4'                         
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_1915195537_4099749644.mp4'                         
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_489360497_3805415139.mp4'                          
+[11/09/25 17:53:15] INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_1077244729_3075512072.mp4'                         
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_2631580503_355639780.mp4'                          
+[11/09/25 17:53:16] INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_900595053_1149392965.mp4'                          
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_789064381_3507943507.mp4'                          
+[11/09/25 17:53:17] INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/IntroProjectileMot                         
+                             ion/404203794_828564897_672992755.mp4'                           
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/IntroProjectileMotion.mp4'                                     
+                                                                                              
+                    INFO     Rendered IntroProjectileMotion                       scene.py:255
+                             Played 12 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('What is Projectile Motion?')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 2: Write(Text('The motion of an object thrown or projected into the air,')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                  
+
+Animation 4: Create(Line):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                 
+
+Animation 5: Create(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 6: FadeIn(Dot):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                
+
+Animation 7: FadeIn(Dot), etc.:   0%|          | 0/60 [00:00<?, ?it/s]
+Animation 7: FadeIn(Dot), etc.:  22%|██▏       | 13/60 [00:00<00:00, 122.69it/s]
+Animation 7: FadeIn(Dot), etc.:  43%|████▎     | 26/60 [00:00<00:00, 123.04it/s]
+Animation 7: FadeIn(Dot), etc.:  65%|██████▌   | 39/60 [00:00<00:00, 124.52it/s]
+Animation 7: FadeIn(Dot), etc.:  87%|████████▋ | 52/60 [00:00<00:00, 123.73it/s]
+                                                                                
+
+Animation 9: FadeIn(Text('Subject ONLY to gravity')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 11: FadeOut(Text('What is Projectile Motion?')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 11: FadeOut(Text('What is Projectile Motion?')), etc.:  60%|██████    | 9/15 [00:00<00:00, 83.86it/s]
+                                                                                                               
+
+	</STDERR>
+</IntroProjectileMotion>
+
+<GravitysRole>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:53:17] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_2098215112_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_556291679)                                   
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2020219817_2684050399)                                 
+[11/09/25 17:53:18] INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_509804891)                                  
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_1007759958_2025396036.mp4'                                  
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_233831863_1499229925.mp4'                                   
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_3098720757_2660181228.mp4'                                  
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_233831863_926259125.mp4'                                    
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_1994313012_1307852739.mp4'                                  
+[11/09/25 17:53:19] INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/GravitysRole/40420                         
+                             3794_2631580503_3372493525.mp4'                                  
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Constant Pull of Gravity')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                               
+
+Animation 2: Write(Text('Gravity acts downwards, constantly accelerating objects.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                           
+
+Animation 4: FadeIn(Dot):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                
+
+Animation 6: GrowArrow(Arrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                           
+
+Animation 8: Write(MathTex('= 9.8 \\text{ m/s}^2')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                           
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148 │
+│ a4f3f3153/video.py:158 in construct                                                        │
+│                                                                                            │
+│   155 │   │   g_val = 9.8 # m/s^2                                                          │
+│   156 │   │                                                                                │
+│   157 │   │   # Store the start time of the animation for accurate time tracking           │
+│ ❱ 158 │   │   self.start_time = self.get_time()                                            │
+│   159 │   │                                                                                │
+│   160 │   │   def update_velocity_vector(mob):                                             │
+│   161 │   │   │   t = self.get_time() - self.start_time # Calculate elapsed time since ani │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+AttributeError: 'GravitysRole' object has no attribute 'get_time'
+
+	</STDERR>
+</GravitysRole>
+
+<HorizontalMotion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:53:19] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_3127871403_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_1635559341)                                  
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_3897548605_2510752340)                                 
+[11/09/25 17:53:20] INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_2342593844)                                 
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/HorizontalMotion/4                         
+                             04203794_1263224837_3258744913.mp4'                              
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/HorizontalMotion/4                         
+                             04203794_818150215_689512730.mp4'                                
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/HorizontalMotion/4                         
+                             04203794_233831863_1245297869.mp4'                               
+[11/09/25 17:53:21] INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/HorizontalMotion/4                         
+                             04203794_3087257754_156471054.mp4'                               
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/HorizontalMotion/4                         
+                             04203794_2631580503_2184141392.mp4'                              
+[11/09/25 17:53:22] INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/HorizontalMotion/4                         
+                             04203794_532949869_210324074.mp4'                                
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/HorizontalMotion/4                         
+                             04203794_789064381_404609751.mp4'                                
+[11/09/25 17:53:23] INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/HorizontalMotion/4                         
+                             04203794_1979111416_2645933166.mp4'                              
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/HorizontalMotion.mp4'                                          
+                                                                                              
+                    INFO     Rendered HorizontalMotion                            scene.py:255
+                             Played 12 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Horizontal Motion: Unaffected')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                
+
+Animation 2: Write(Text('Without air resistance, horizontal velocity remains constant.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                
+
+Animation 4: FadeIn(Dot):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                
+
+Animation 5: GrowArrow(Arrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                           
+
+Animation 7: _MethodAnimation(Dot):   0%|          | 0/75 [00:00<?, ?it/s]
+                                                                          
+
+Animation 9: Write(Text('No horizontal forces mean no horizontal acceleration.')):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 9: Write(Text('No horizontal forces mean no horizontal acceleration.')):  83%|████████▎ | 25/30 [00:00<00:00, 249.18it/s]
+                                                                                                                                   
+
+Animation 11: FadeOut(Text('Horizontal Motion: Unaffected')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 11: FadeOut(Text('Horizontal Motion: Unaffected')), etc.:  40%|████      | 6/15 [00:00<00:00, 50.14it/s]
+Animation 11: FadeOut(Text('Horizontal Motion: Unaffected')), etc.:  80%|████████  | 12/15 [00:00<00:00, 50.12it/s]
+                                                                                                                   
+
+	</STDERR>
+</HorizontalMotion>
+
+<VerticalMotion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:53:24] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_3714922814_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_4281533882)                                  
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2984605665_3847305380)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_1175871484)                                 
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_1170015226_2420219869.mp4'                                
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_1887878075_4076547958.mp4'                                
+[11/09/25 17:53:25] INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/VerticalMotion/404                         
+                             203794_233831863_679681775.mp4'                                  
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text("Vertical Motion: Gravity's Influence")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                       
+
+Animation 2: Write(Text('Vertical velocity changes due to constant downward gravity.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                              
+
+Animation 4: FadeIn(Dot):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                
+
+Animation 5: GrowArrow(Arrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                           
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148 │
+│ a4f3f3153/video.py:332 in construct                                                        │
+│                                                                                            │
+│   329 │   │   # Max height marker                                                          │
+│   330 │   │   max_height_y_offset = (initial_v_y_mag**2 / (2*g)) * scale_factor            │
+│   331 │   │   max_height_marker_point = LEFT * 4 + DOWN * 3 + UP * max_height_y_offset     │
+│ ❱ 332 │   │   max_height_marker = Dot(color=YELLOW_E, radius=0.08, opacity=0).move_to(max_ │
+│   333 │   │                                                                                │
+│   334 │   │   def update_ball_pos(mob):                                                    │
+│   335 │   │   │   t = time_tracker.get_value()                                             │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/geometry/arc.py:720 in __init__                                                       │
+│                                                                                            │
+│    717 │   │   color: ParsableManimColor = WHITE,                                          │
+│    718 │   │   **kwargs: Any,                                                              │
+│    719 │   ) -> None:                                                                      │
+│ ❱  720 │   │   super().__init__(                                                           │
+│    721 │   │   │   arc_center=point,                                                       │
+│    722 │   │   │   radius=radius,                                                          │
+│    723 │   │   │   stroke_width=stroke_width,                                              │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/geometry/arc.py:555 in __init__                                                       │
+│                                                                                            │
+│    552 │   │   color: ParsableManimColor = RED,                                            │
+│    553 │   │   **kwargs: Any,                                                              │
+│    554 │   ) -> None:                                                                      │
+│ ❱  555 │   │   super().__init__(                                                           │
+│    556 │   │   │   radius=radius,                                                          │
+│    557 │   │   │   start_angle=0,                                                          │
+│    558 │   │   │   angle=TAU,                                                              │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/geometry/arc.py:334 in __init__                                                       │
+│                                                                                            │
+│    331 │   │   self.start_angle = start_angle                                              │
+│    332 │   │   self.angle = angle                                                          │
+│    333 │   │   self._failed_to_get_center: bool = False                                    │
+│ ❱  334 │   │   super().__init__(**kwargs)                                                  │
+│    335 │                                                                                   │
+│    336 │   def generate_points(self) -> None:                                              │
+│    337 │   │   self._set_pre_positioned_points()                                           │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/geometry/arc.py:109 in __init__                                                       │
+│                                                                                            │
+│    106 │   │   self.tip_length: float = tip_length                                         │
+│    107 │   │   self.normal_vector: Vector3D = normal_vector                                │
+│    108 │   │   self.tip_style: dict = tip_style                                            │
+│ ❱  109 │   │   super().__init__(**kwargs)                                                  │
+│    110 │                                                                                   │
+│    111 │   # Adding, Creating, Modifying tips                                              │
+│    112                                                                                     │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/types/vectorized_mobject.py:161 in __init__                                           │
+│                                                                                            │
+│    158 │   │   │   0, 1, n_points_per_cubic_curve                                          │
+│    159 │   │   )                                                                           │
+│    160 │   │   self.cap_style: CapStyleType = cap_style                                    │
+│ ❱  161 │   │   super().__init__(**kwargs)                                                  │
+│    162 │   │   self.submobjects: list[VMobject]                                            │
+│    163 │   │                                                                               │
+│    164 │   │   # TODO: Find where color overwrites are happening and remove the color doub │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__init__() got an unexpected keyword argument 'opacity'
+
+	</STDERR>
+</VerticalMotion>
+
+<CombiningMotions>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:53:25] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_2954894281_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_875455228)                                   
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_45899811_339961839)                                    
+[11/09/25 17:53:26] INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_2631580503_1951917833)                                 
+                    INFO     Writing - to                              tex_file_writing.py:111
+                             generated_videos/ab00fa4c-fe62-4466-8770-                        
+                             148a4f3f3153/Tex/ba96de15f98acfc8.tex                            
+                    INFO     Writing 8 to                              tex_file_writing.py:111
+                             generated_videos/ab00fa4c-fe62-4466-8770-                        
+                             148a4f3f3153/Tex/b47c9feb1c667bc8.tex                            
+[11/09/25 17:53:27] INFO     Writing 7 to                              tex_file_writing.py:111
+                             generated_videos/ab00fa4c-fe62-4466-8770-                        
+                             148a4f3f3153/Tex/810c550cdbbf29da.tex                            
+                    INFO     Writing 6 to                              tex_file_writing.py:111
+                             generated_videos/ab00fa4c-fe62-4466-8770-                        
+                             148a4f3f3153/Tex/b330e3953bf029d7.tex                            
+[11/09/25 17:53:28] INFO     Writing 5 to                              tex_file_writing.py:111
+                             generated_videos/ab00fa4c-fe62-4466-8770-                        
+                             148a4f3f3153/Tex/5683d89f396abe50.tex                            
+                    INFO     Writing 4 to                              tex_file_writing.py:111
+                             generated_videos/ab00fa4c-fe62-4466-8770-                        
+                             148a4f3f3153/Tex/31d3165490bf3404.tex                            
+[11/09/25 17:53:29] INFO     Writing 3 to                              tex_file_writing.py:111
+                             generated_videos/ab00fa4c-fe62-4466-8770-                        
+                             148a4f3f3153/Tex/8de07035cb22c903.tex                            
+                    INFO     Writing 2 to                              tex_file_writing.py:111
+                             generated_videos/ab00fa4c-fe62-4466-8770-                        
+                             148a4f3f3153/Tex/2b7ffb3c38a5a6e0.tex                            
+                    INFO     Writing 1 to                              tex_file_writing.py:111
+                             generated_videos/ab00fa4c-fe62-4466-8770-                        
+                             148a4f3f3153/Tex/6ecf9f51170c1a70.tex                            
+[11/09/25 17:53:30] INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/CombiningMotions/4                         
+                             04203794_3648788982_695420274.mp4'                               
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/CombiningMotions/4                         
+                             04203794_3215279704_3210191750.mp4'                              
+[11/09/25 17:53:31] INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/CombiningMotions/4                         
+                             04203794_233831863_851263180.mp4'                                
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/CombiningMotions/4                         
+                             04203794_1810109007_2058870578.mp4'                              
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/CombiningMotions/4                         
+                             04203794_233831863_313232593.mp4'                                
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/CombiningMotions/4                         
+                             04203794_1042236191_4202596813.mp4'                              
+[11/09/25 17:53:32] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/CombiningMotions/4                         
+                             04203794_233831863_3717310316.mp4'                               
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Putting It Together: The Parabolic Path')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                          
+
+Animation 2: Write(Text('Horizontal and vertical motions combine to form a parabola.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                              
+
+Animation 4: FadeIn(Dot):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                
+
+Animation 5: GrowArrow(Arrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                           
+
+Animation 7: TransformFromCopy(Arrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 9: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                     
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/ab00fa4c-fe62-4466-8770-148 │
+│ a4f3f3153/video.py:552 in construct                                                        │
+│                                                                                            │
+│   549 │   │   flight_time = 2 * initial_vy / g                                             │
+│   550 │   │                                                                                │
+│   551 │   │   # Camera movement updater                                                    │
+│ ❱ 552 │   │   initial_camera_center = self.camera.frame.get_center()                       │
+│   553 │   │   def update_camera_frame(frame):                                              │
+│   554 │   │   │   target_x = ball.get_center()[0]                                          │
+│   555 │   │   │   # Limit camera movement to prevent going off-screen                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+AttributeError: 'Camera' object has no attribute 'frame'
+
+	</STDERR>
+</CombiningMotions>
+
+<KeyConcepts>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 17:53:32] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1250720771_280489478_223132457)                                  
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             404203794_233831863_2230953943)                                  
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_316799050_2261085448.mp4'                                    
+                    INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_233831863_3913851369.mp4'                                    
+[11/09/25 17:53:33] INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2225882015_3851386383.mp4'                                   
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_233831863_67500774.mp4'                                      
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_1725207055_3263177358.mp4'                                   
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_882063936.mp4'                                    
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_3028310846_756595621.mp4'                                    
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_1223978071.mp4'                                   
+[11/09/25 17:53:34] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_277681254_2709014862.mp4'                                    
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_3656052958.mp4'                                   
+                    INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2546303515_3072229534.mp4'                                   
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_2958870974.mp4'                                   
+[11/09/25 17:53:35] INFO     Animation 14 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2700324443_2957777890.mp4'                                   
+                    INFO     Animation 15 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_2516603104.mp4'                                   
+                    INFO     Animation 16 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_3097201949_3826080273.mp4'                                   
+                    INFO     Animation 17 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2631580503_2375756297.mp4'                                   
+[11/09/25 17:53:36] INFO     Animation 18 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_2993448926_65091650.mp4'                                     
+                    INFO     Animation 19 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_789064381_1763907798.mp4'                                    
+[11/09/25 17:53:37] INFO     Animation 20 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/partial_movie_files/KeyConcepts/404203                         
+                             794_173193117_2329241487.mp4'                                    
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/ab00fa4c-fe62-44                         
+                             66-8770-148a4f3f3153/videos/video/1080p1                         
+                             5/KeyConcepts.mp4'                                               
+                                                                                              
+                    INFO     Rendered KeyConcepts                                 scene.py:255
+                             Played 21 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Key Concepts of Projectile Motion')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 2: Create(ArcBetweenPoints):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                             
+
+Animation 4: FadeIn(Dot):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                
+
+Animation 6: GrowArrow(Arrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                           
+
+Animation 8: Write(Text('1. Initial Velocity (v₀) & Launch Angle (θ)')), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 8: Write(Text('1. Initial Velocity (v₀) & Launch Angle (θ)')), etc.: 100%|██████████| 30/30 [00:00<00:00, 291.16it/s]
+                                                                                                                               
+
+Animation 10: Create(DashedLine), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                              
+
+Animation 12: Write(Text('2. Maximum Height (H)')), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                
+
+Animation 14: Create(DashedLine), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                              
+
+Animation 16: Write(Text('3. Range (R)')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                       
+
+Animation 18: Write(Text('Understanding these components helps predict projectile trajectories.')):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 18: Write(Text('Understanding these components helps predict projectile trajectories.')):  70%|███████   | 21/30 [00:00<00:00, 205.60it/s]
+                                                                                                                                                    
+
+Animation 20: FadeOut(Text('Key Concepts of Projectile Motion')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 20: FadeOut(Text('Key Concepts of Projectile Motion')), etc.:  40%|████      | 6/15 [00:00<00:00, 52.91it/s]
+Animation 20: FadeOut(Text('Key Concepts of Projectile Motion')), etc.:  80%|████████  | 12/15 [00:00<00:00, 53.15it/s]
+                                                                                                                       
+
+	</STDERR>
+</KeyConcepts>
+

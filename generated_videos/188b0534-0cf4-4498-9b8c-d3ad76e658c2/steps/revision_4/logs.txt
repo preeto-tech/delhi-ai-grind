@@ -1,0 +1,717 @@
+<Intro>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:04:23] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_1311033604_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3780948704_12403                     
+                             70747)                                         
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_45824                     
+                             1950)                                          
+                    INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4212376585_37302                     
+                             79554)                                         
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_32971                     
+                             25457)                                         
+[11/09/25 06:04:24] INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_84632982_3427320                     
+                             389)                                           
+                    INFO     Animation 6 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_14064                     
+                             39275)                                         
+                    INFO     Animation 7 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3514328035_36810                     
+                             14920)                                         
+                    INFO     Animation 8 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_12305                     
+                             29789)                                         
+                    INFO     Animation 9 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_39640                     
+                             02568)                                         
+                    INFO     Animation 10 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_69781017_2615690                     
+                             253)                                           
+                    INFO     Animation 11 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_3394500337_27151                     
+                             40631)                                         
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Intro.mp4'                          
+                                                                            
+                    INFO     Rendered Intro                     scene.py:255
+                             Played 12 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Pythagorean Theorem')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                     
+
+Animation 1: Write(Tex('In a right-angled triangle,')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 3: Write(Tex('the square of the hypotenuse')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 5: Write(Tex('is equal to the sum of the squares')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 7: Write(Tex('of the other two sides.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                         
+
+Animation 10: FadeOut(VGroup of 4 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                     
+
+	</STDERR>
+</Intro>
+
+<RightAngledTriangle>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:04:25] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_1798331528_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1271627467_11506                     
+                             34224)                                         
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4136282257_17375                     
+                             71082)                                         
+                    INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1366768520_31072                     
+                             01691)                                         
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2357822231_37722                     
+                             96310)                                         
+                    INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3205068696_34765                     
+                             08880)                                         
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/RightAngledTr                         
+                             iangle/624642324_36755                         
+                             08449_2579986468.mp4'                          
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Right-Angled Triangle')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                       
+
+Animation 1: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 2: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 3: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 4: _MethodAnimation(Polygon):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                             
+
+Animation 5: Create(RightAngle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                      
+
+Animation 6: _MethodAnimation(RightAngle):   0%|          | 0/5 [00:00<?, ?it/s]
+                                                                                
+╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/188b0534- │
+│ 0cf4-4498-9b8c-d3ad76e658c2/video.py:53 in construct                     │
+│                                                                          │
+│    50 │   │   │   Tex("c", color=PURPLE).scale(0.6).next_to(c_line, UP)  │
+│    51 │   │   )                                                          │
+│    52 │   │                                                              │
+│ ❱  53 │   │   a_arrow = Arrow(labels[0].get_edge(UP), a_line.get_center( │
+│    54 │   │   b_arrow = Arrow(labels[1].get_edge(LEFT), b_line.get_cente │
+│    55 │   │   c_arrow = Arrow(labels[2].get_edge(DOWN), c_line.get_cente │
+│    56                                                                    │
+╰──────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.getter() takes 1 positional argument
+but 2 were given
+
+	</STDERR>
+</RightAngledTriangle>
+
+<TheoremExplanation>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:04:26] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_2476769271_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_445258                         
+                             761_2513743628.mp4'                            
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_239792                         
+                             6189_2261096809.mp4'                           
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_325320                         
+                             1101_430717104.mp4'                            
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_202917                         
+                             5736_1085207852.mp4'                           
+                    INFO     Animation 5 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_421799                         
+                             2463_2698413280.mp4'                           
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_862640                         
+                             974_3268376729.mp4'                            
+                    INFO     Animation 7 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_421799                         
+                             2463_1254458148.mp4'                           
+                    INFO     Animation 8 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_616368                         
+                             145_2613978481.mp4'                            
+[11/09/25 06:04:27] INFO     Animation 9 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_284436                         
+                             0058_2623322916.mp4'                           
+                    INFO     Animation 10 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_225936                         
+                             8131_3257254929.mp4'                           
+                    INFO     Animation 11 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/TheoremExplan                         
+                             ation/624642324_339450                         
+                             0337_3876306390.mp4'                           
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/TheoremExpl                         
+                             anation.mp4'                                   
+                                                                            
+                    INFO     Rendered TheoremExplanation        scene.py:255
+                             Played 12 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Pythagorean Theorem: $a^2 + b^2 = c^2$')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                        
+
+Animation 1: GrowFromCenter(Square), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 2: GrowFromCenter(Square), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 3: GrowFromCenter(Square), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 4: Write(SingleStringMathTex('+')), etc.:   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                                         
+
+Animation 6: Transform(Square), etc.:   0%|          | 0/23 [00:00<?, ?it/s]
+                                                                            
+
+Animation 8: _MethodAnimation(Square), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 10: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+	</STDERR>
+</TheoremExplanation>
+
+<Example>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:04:27] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_1786137409_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1271627467_50551                     
+                             1554)                                          
+[11/09/25 06:04:28] INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4136282257_13807                     
+                             40511)                                         
+                    INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1366768520_42571                     
+                             46383)                                         
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2357822231_84421                     
+                             9566)                                          
+                    INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3205068696_76347                     
+                             201)                                           
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Example/62464                         
+                             2324_3675508449_123990                         
+                             7928.mp4'                                      
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Example')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                         
+
+Animation 1: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 2: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 3: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 4: _MethodAnimation(Polygon):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                             
+
+Animation 5: Create(RightAngle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                      
+
+Animation 6: _MethodAnimation(RightAngle):   0%|          | 0/5 [00:00<?, ?it/s]
+                                                                                
+╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/188b0534- │
+│ 0cf4-4498-9b8c-d3ad76e658c2/video.py:177 in construct                    │
+│                                                                          │
+│   174 │   │                                                              │
+│   175 │   │   values = VGroup(a_text, b_text, c_text).arrange(DOWN, buff │
+│   176 │   │                                                              │
+│ ❱ 177 │   │   a_arrow = Arrow(labels[0].get_edge(UP), a_line.get_center( │
+│   178 │   │   b_arrow = Arrow(labels[1].get_edge(LEFT), b_line.get_cente │
+│   179 │   │   c_arrow = Arrow(labels[2].get_edge(DOWN), c_line.get_cente │
+│   180                                                                    │
+╰──────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.getter() takes 1 positional argument
+but 2 were given
+
+	</STDERR>
+</Example>
+
+<Conclusion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:04:28] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_2990343903_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3630332348_399                         
+                             95074.mp4'                                     
+[11/09/25 06:04:29] INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_2098854639_270                         
+                             0173501.mp4'                                   
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3394500337_336                         
+                             2671027.mp4'                                   
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_2902659076_405                         
+                             7093617.mp4'                                   
+                    INFO     Animation 5 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3394500337_364                         
+                             6949896.mp4'                                   
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_2330863276_225                         
+                             2541724.mp4'                                   
+                    INFO     Animation 7 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3394500337_397                         
+                             3208587.mp4'                                   
+                    INFO     Animation 8 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_307290544_2966                         
+                             369546.mp4'                                    
+[11/09/25 06:04:30] INFO     Animation 9 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3394500337_406                         
+                             5642685.mp4'                                   
+                    INFO     Animation 10 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_2552855209_212                         
+                             732619.mp4'                                    
+                    INFO     Animation 11 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/Conclusion/62                         
+                             4642324_3144648394_392                         
+                             5684505.mp4'                                   
+                    INFO     Animation 12 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_3394500337_27771                     
+                             38698)                                         
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Conclusion.                         
+                             mp4'                                           
+                                                                            
+                    INFO     Rendered Conclusion                scene.py:255
+                             Played 13 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Conclusion')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                            
+
+Animation 1: Create(SurroundingRectangle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                 
+
+Animation 2: Write(Tex('The Pythagorean Theorem is a fundamental concept')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                                   
+
+Animation 4: Write(Tex('in geometry and has numerous applications')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                            
+
+Animation 6: Write(Tex('in various fields such as engineering,')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                         
+
+Animation 8: Write(Tex('navigation, and computer graphics.')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                     
+
+Animation 11: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 11: FadeOut(Group):  80%|████████  | 12/15 [00:00<00:00, 112.45it/s]
+                                                                              
+
+	</STDERR>
+</Conclusion>
+
+<Outro>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:04:32] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_3558165624_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_12145                     
+                             05689)                                         
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_502388589_195312                     
+                             8091)                                          
+                    INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1993873973_16662                     
+                             80314)                                         
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_14567                     
+                             2247)                                          
+                    INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2631244558_28041                     
+                             95988)                                         
+                    INFO     Animation 6 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2844360058_26511                     
+                             03369)                                         
+                    INFO     Animation 7 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_158328179_242029                     
+                             6903)                                          
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Outro.mp4'                          
+                                                                            
+                    INFO     Rendered Outro                     scene.py:255
+                             Played 8 animations                            
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Thanks for watching!')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                      
+
+Animation 2: FadeOut(Tex('Thanks for watching!')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 3: Write(Tex('Made by: Your Name/Channel')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 5: Write(Tex('Like and subscribe for more!')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 7: FadeOut(Group):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                  
+
+	</STDERR>
+</Outro>
+

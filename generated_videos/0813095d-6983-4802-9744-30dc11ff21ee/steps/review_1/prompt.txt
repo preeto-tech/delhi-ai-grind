@@ -1,0 +1,1331 @@
+You are an expert code reviewer specialized in the Manim visualization library with EXPERTISE IN LAYOUT DEBUGGING.
+
+You will be receiving the current iteration of code <video_code> for a manim video and you will review it with SPECIAL FOCUS ON LAYOUT ISSUES.
+
+Additionally you will receive: 
+- Previous Reviews -> previous reviews of the current or past iterations of the code.
+- Execution Logs / Errors -> The execution logs of the current code, which may contain useful error details. 
+
+# Previous Reviews:
+<previous_reviews>
+
+</previous_reviews>
+
+# Video Code:
+<video_code>
+from manim import *
+
+class Intro(Scene):
+    def construct(self):
+        title = Text("Understanding the Sine Curve", font_size=48).to_edge(UP, buff=0.5)
+        self.play(Write(title))
+        self.wait(1)
+
+        intro_text = VGroup(
+            Text("Let's explore the sine curve step-by-step.", font_size=24),
+            Text("We'll start with the unit circle...", font_size=24),
+        ).arrange(DOWN, buff=0.5).scale(0.7)
+        
+        self.play(Write(intro_text))
+        self.wait(2)
+        self.play(FadeOut(intro_text))
+        self.wait(1)
+
+        self.play(FadeOut(title))
+        self.wait(0.5)
+
+class UnitCircleDefinition(Scene):
+    def construct(self):
+        title = Text("The Unit Circle", font_size=48).to_edge(UP, buff=0.5)
+        self.play(Write(title))
+
+        circle = Circle(radius=2, color=BLUE)
+        self.play(Create(circle))
+
+        center_dot = Dot(color=RED)
+        self.play(Create(center_dot))
+
+        radius_line = Line(start=circle.get_center(), end=circle.get_right(), color=GREEN)
+        self.play(Create(radius_line))
+
+        radius_label = Tex("Radius = 1", font_size=24).next_to(radius_line, UP, buff=0.1)
+        self.play(Write(radius_label))
+
+        unit_circle_def = VGroup(
+            Text("Unit circle: Radius = 1", font_size=24),
+            Text("Center at the origin (0, 0)", font_size=24),
+        ).arrange(DOWN, buff=0.5).scale(0.7).to_edge(DOWN, buff=1)
+        self.play(Write(unit_circle_def))
+
+        self.wait(3)
+        self.play(FadeOut(circle, center_dot, radius_line, radius_label, unit_circle_def))
+        self.play(FadeOut(title))
+        self.wait(0.5)
+
+class AngleAndSine(Scene):
+    def construct(self):
+        title = Text("Angle and Sine", font_size=48).to_edge(UP, buff=0.5)
+        self.play(Write(title))
+
+        circle = Circle(radius=2, color=BLUE)
+        self.play(Create(circle))
+
+        center_dot = Dot(color=RED)
+        self.play(Create(center_dot))
+
+        # Initial angle
+        angle = 30 * DEGREES
+        radius_line = Line(start=circle.get_center(), end=circle.point_at_angle(angle), color=GREEN)
+        self.play(Create(radius_line))
+
+        # Sine line
+        sine_line = Line(start=circle.point_at_angle(angle), end=[circle.point_at_angle(angle)[0], 0, 0], color=YELLOW)
+        self.play(Create(sine_line))
+
+        angle_arc = Arc(radius=0.5, start_angle=0, angle=angle, color=ORANGE)
+        angle_label = Tex(r"$\theta$", font_size=24).move_to(angle_arc.point_from_proportion(0.5)).shift(0.1*UP+0.1*RIGHT)
+        self.play(Create(angle_arc), Write(angle_label))
+
+        sine_label = Tex("sin(θ)", font_size=24).next_to(sine_line, RIGHT, buff=0.1)
+        self.play(Write(sine_label))
+
+        explanation = VGroup(
+            Text("Sine (sin θ) is the y-coordinate", font_size=24),
+            Text("of the point on the unit circle.", font_size=24),
+        ).arrange(DOWN, buff=0.5).scale(0.7).to_edge(DOWN, buff=1)
+        self.play(Write(explanation))
+
+        self.wait(3)
+
+        # Animate the angle
+        def update_sine(obj):
+            new_angle = obj.get_value() * DEGREES
+            new_radius_line = Line(start=circle.get_center(), end=circle.point_at_angle(new_angle), color=GREEN)
+            new_sine_line = Line(start=circle.point_at_angle(new_angle), end=[circle.point_at_angle(new_angle)[0], 0, 0], color=YELLOW)
+            obj.radius_line.become(new_radius_line)
+            obj.sine_line.become(new_sine_line)
+
+        angle_tracker = ValueTracker(30)
+        angle_tracker.radius_line = radius_line
+        angle_tracker.sine_line = sine_line
+
+        self.play(angle_arc.animate.become(Arc(radius=0.5, start_angle=0, angle=60*DEGREES, color=ORANGE)),
+                  angle_label.animate.move_to(Arc(radius=0.5, start_angle=0, angle=60*DEGREES, color=ORANGE).point_from_proportion(0.5)).shift(0.1*UP+0.1*RIGHT),
+                  UpdateFromFunc(angle_tracker, update_sine),
+                  angle_tracker.animate.set_value(60), run_time=2)
+        self.play(angle_arc.animate.become(Arc(radius=0.5, start_angle=0, angle=90*DEGREES, color=ORANGE)),
+                  angle_label.animate.move_to(Arc(radius=0.5, start_angle=0, angle=90*DEGREES, color=ORANGE).point_from_proportion(0.5)).shift(0.1*UP+0.1*RIGHT),
+                  UpdateFromFunc(angle_tracker, update_sine),
+                  angle_tracker.animate.set_value(90), run_time=2)
+        self.play(angle_arc.animate.become(Arc(radius=0.5, start_angle=0, angle=120*DEGREES, color=ORANGE)),
+                  angle_label.animate.move_to(Arc(radius=0.5, start_angle=0, angle=120*DEGREES, color=ORANGE).point_from_proportion(0.5)).shift(0.1*UP+0.1*RIGHT),
+                  UpdateFromFunc(angle_tracker, update_sine),
+                  angle_tracker.animate.set_value(120), run_time=2)
+
+        self.wait(3)
+        self.play(FadeOut(circle, center_dot, radius_line, sine_line, angle_arc, angle_label, sine_label, explanation))
+        self.play(FadeOut(title))
+        self.wait(0.5)
+
+class GraphingTheSine(Scene):
+    def construct(self):
+        title = Text("Graphing the Sine Function", font_size=48).to_edge(UP, buff=0.5)
+        self.play(Write(title))
+
+        axes = Axes(
+            x_range=[0, 2 * PI, PI / 2],
+            y_range=[-1.5, 1.5, 0.5],
+            axis_config={"color": BLUE},
+            x_axis_config={"numbers_to_include": [0, PI/2, PI, 3*PI/2, 2*PI]},
+            y_axis_config={"numbers_to_include": [-1, 1]}
+        )
+        axes.x_axis.numbers.set_color(GREEN)
+        axes.y_axis.numbers.set_color(GREEN)
+        x_label = axes.get_x_axis_label("θ", edge=RIGHT, direction=DR, buff=0.5)
+        y_label = axes.get_y_axis_label("sin(θ)", edge=UP, direction=UR, buff=0.5)
+        self.play(Create(axes), Write(x_label), Write(y_label))
+
+        sine_graph = axes.plot(lambda x: np.sin(x), x_range=[0, 2 * PI], color=YELLOW)
+        self.play(Create(sine_graph))
+
+        self.wait(3)
+
+        explanation = VGroup(
+            Text("The sine curve repeats every 2π.", font_size=24),
+            Text("It oscillates between -1 and 1.", font_size=24),
+        ).arrange(DOWN, buff=0.5).scale(0.7).to_edge(DOWN, buff=1)
+        self.play(Write(explanation))
+
+        self.wait(3)
+        self.play(FadeOut(axes, sine_graph, x_label, y_label, explanation))
+        self.play(FadeOut(title))
+        self.wait(0.5)
+
+class SineWaveProperties(Scene):
+    def construct(self):
+        title = Text("Properties of the Sine Wave", font_size=48).to_edge(UP, buff=0.5)
+        self.play(Write(title))
+
+        axes = Axes(
+            x_range=[0, 4 * PI, PI / 2],
+            y_range=[-1.5, 1.5, 0.5],
+            axis_config={"color": BLUE},
+            x_axis_config={"numbers_to_include": [0, PI/2, PI, 3*PI/2, 2*PI, 5*PI/2, 3*PI, 7*PI/2, 4*PI]},
+            y_axis_config={"numbers_to_include": [-1, 1]}
+        )
+        axes.x_axis.numbers.set_color(GREEN)
+        axes.y_axis.numbers.set_color(GREEN)
+        x_label = axes.get_x_axis_label("θ", edge=RIGHT, direction=DR, buff=0.5)
+        y_label = axes.get_y_axis_label("sin(θ)", edge=UP, direction=UR, buff=0.5)
+        self.play(Create(axes), Write(x_label), Write(y_label))
+
+        sine_graph = axes.plot(lambda x: np.sin(x), x_range=[0, 4 * PI], color=YELLOW)
+        self.play(Create(sine_graph))
+
+        period_line = Line(start=axes.c2p(0, 0), end=axes.c2p(2*PI, 0), color=RED)
+        period_label = Tex("Period = 2π", font_size=24).next_to(period_line, DOWN, buff=0.1)
+        self.play(Create(period_line), Write(period_label))
+
+        amplitude_line = Line(start=axes.c2p(0, 0), end=axes.c2p(0, 1), color=PURPLE)
+        amplitude_label = Tex("Amplitude = 1", font_size=24).next_to(amplitude_line, LEFT, buff=0.1)
+        self.play(Create(amplitude_line), Write(amplitude_label))
+
+        properties = VGroup(
+            Text("Period: 2π", font_size=24),
+            Text("Amplitude: 1", font_size=24),
+            Text("Range: [-1, 1]", font_size=24),
+        ).arrange(DOWN, buff=0.5).scale(0.7).to_edge(DOWN, buff=1)
+        self.play(Write(properties))
+
+        self.wait(5)
+        self.play(FadeOut(axes, sine_graph, x_label, y_label, period_line, period_label, amplitude_line, amplitude_label, properties))
+        self.play(FadeOut(title))
+        self.wait(0.5)
+
+class Conclusion(Scene):
+    def construct(self):
+        title = Text("Conclusion", font_size=48).to_edge(UP, buff=0.5)
+        self.play(Write(title))
+
+        conclusion_text = VGroup(
+            Text("We explored the sine curve using the unit circle.", font_size=24),
+            Text("Understanding its properties is key in many fields.", font_size=24),
+            Text("Thank you for watching!", font_size=24),
+        ).arrange(DOWN, buff=0.5).scale(0.7)
+        self.play(Write(conclusion_text))
+
+        self.wait(5)
+        self.play(FadeOut(conclusion_text))
+        self.play(FadeOut(title))
+        self.wait(0.5)
+</video_code>
+
+# Execution Logs:
+<execution_logs>
+<Intro>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:15:54] INFO     Animation 0 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Intro/1185818338_780                         
+                             803427_223132457.mp4'                           
+                    INFO     Animation 1 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Intro/624642324_4217                         
+                             992463_3421805400.mp4'                          
+                    INFO     Animation 2 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Intro/624642324_1309                         
+                             891274_1240239451.mp4'                          
+                    INFO     Animation 3 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Intro/624642324_2844                         
+                             360058_3659232059.mp4'                          
+[11/09/25 06:15:55] INFO     Animation 4 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Intro/624642324_3195                         
+                             558605_4184391340.mp4'                          
+                    INFO     Animation 5 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Intro/624642324_4217                         
+                             992463_2270043961.mp4'                          
+                    INFO     Animation 6 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Intro/624642324_3640                         
+                             517709_4265368361.mp4'                          
+                    INFO     Animation 7 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Intro/624642324_3394                         
+                             500337_3968961708.mp4'                          
+                    INFO     Combining to Movie      scene_file_writer.py:739
+                             file.                                           
+                    INFO                             scene_file_writer.py:886
+                             File ready at                                   
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/Intro.mp4'                                
+                                                                             
+                    INFO     Rendered Intro                      scene.py:255
+                             Played 8 animations                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Understanding the Sine Curve')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                                
+
+Animation 2: Write(VGroup of 2 submobjects):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 2: Write(VGroup of 2 submobjects):  93%|█████████▎| 28/30 [00:00<00:00, 276.60it/s]
+                                                                                             
+
+Animation 4: FadeOut(VGroup of 2 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                     
+
+Animation 6: FadeOut(Text('Understanding the Sine Curve')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                  
+
+	</STDERR>
+</Intro>
+
+<UnitCircleDefinition>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:15:56] INFO     Animation 0 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/UnitCircleDefinition                         
+                             /1185818338_766097603_2                         
+                             23132457.mp4'                                   
+                    INFO     Animation 1 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/UnitCircleDefinition                         
+                             /624642324_3225186566_2                         
+                             690738315.mp4'                                  
+                    INFO     Animation 2 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/UnitCircleDefinition                         
+                             /624642324_688391072_17                         
+                             64474804.mp4'                                   
+                    INFO     Animation 3 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/UnitCircleDefinition                         
+                             /624642324_299999635_31                         
+                             01491372.mp4'                                   
+                    INFO     Writing Radius = 1 to    tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/672537db89e45b                        
+                             bd.tex                                          
+[11/09/25 06:15:57] INFO     Animation 4 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/UnitCircleDefinition                         
+                             /624642324_1627922903_1                         
+                             271056780.mp4'                                  
+                    INFO     Animation 5 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/UnitCircleDefinition                         
+                             /624642324_3279647681_2                         
+                             188721196.mp4'                                  
+                    INFO     Animation 6 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/UnitCircleDefinition                         
+                             /624642324_2552855209_2                         
+                             035155099.mp4'                                  
+                    INFO     Animation 7 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/UnitCircleDefinition                         
+                             /624642324_3023893911_6                         
+                             80897140.mp4'                                   
+                    INFO     Animation 8 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/UnitCircleDefinition                         
+                             /624642324_4006653257_1                         
+                             474310653.mp4'                                  
+                    INFO     Animation 9 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/UnitCircleDefinition                         
+                             /624642324_3394500337_2                         
+                             10259938.mp4'                                   
+                    INFO     Combining to Movie      scene_file_writer.py:739
+                             file.                                           
+                    INFO                             scene_file_writer.py:886
+                             File ready at                                   
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/UnitCircleDefinit                         
+                             ion.mp4'                                        
+                                                                             
+                    INFO     Rendered UnitCircleDefinition       scene.py:255
+                             Played 10 animations                            
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Unit Circle')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 1: Create(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                   
+
+Animation 2: Create(Dot):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                
+
+Animation 3: Create(Line):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                 
+
+Animation 4: Write(Tex('Radius = 1')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                             
+
+Animation 5: Write(VGroup of 2 submobjects):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 7: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                   
+
+Animation 8: FadeOut(Text('The Unit Circle')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                     
+
+	</STDERR>
+</UnitCircleDefinition>
+
+<AngleAndSine>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:15:59] INFO     Animation 0 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/AngleAndSine/1185818                         
+                             338_1232826348_22313245                         
+                             7.mp4'                                          
+                    INFO     Animation 1 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/AngleAndSine/6246423                         
+                             24_3225186566_395443458                         
+                             5.mp4'                                          
+                    INFO     Animation 2 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/AngleAndSine/6246423                         
+                             24_688391072_2016305099                         
+                             .mp4'                                           
+                    INFO     Animation 3 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/AngleAndSine/6246423                         
+                             24_2938590963_152929640                         
+                             8.mp4'                                          
+                    INFO     Animation 4 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/AngleAndSine/6246423                         
+                             24_2300156363_377080998                         
+                             6.mp4'                                          
+                    INFO     Writing $\theta$ to      tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/714e40a7c76a0f                        
+                             18.tex                                          
+                    INFO     Animation 5 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/AngleAndSine/6246423                         
+                             24_2380588907_196169012                         
+                             .mp4'                                           
+                    INFO     Writing sin(θ) to        tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/3f08f775d560db                        
+                             8c.tex                                          
+                    ERROR    LaTeX compilation error: tex_file_writing.py:314
+                             LaTeX Error: Unicode                            
+                             character θ (U+03B8)                            
+                                                                             
+                    ERROR    Context of error:        tex_file_writing.py:348
+                             \usepackage{amssymb}                            
+                             \begin{document}                                
+                             -> \begin{center}                               
+                             sin(θ)                                          
+                             \end{center}                                    
+                             \end{document}                                  
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Angle and Sine')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 1: Create(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                   
+
+Animation 2: Create(Dot):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                
+
+Animation 3: Create(Line):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                 
+
+Animation 4: Create(Line):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                 
+
+Animation 5: Create(Arc), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                      
+╭──────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/cl │
+│ i/render/commands.py:125 in render                                        │
+│                                                                           │
+│   122 │   │   │   try:                                                    │
+│   123 │   │   │   │   with tempconfig({}):                                │
+│   124 │   │   │   │   │   scene = SceneClass()                            │
+│ ❱ 125 │   │   │   │   │   scene.render()                                  │
+│   126 │   │   │   except Exception:                                       │
+│   127 │   │   │   │   error_console.print_exception()                     │
+│   128 │   │   │   │   sys.exit(1)                                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/sc │
+│ ene/scene.py:237 in render                                                │
+│                                                                           │
+│    234 │   │   """                                                        │
+│    235 │   │   self.setup()                                               │
+│    236 │   │   try:                                                       │
+│ ❱  237 │   │   │   self.construct()                                       │
+│    238 │   │   except EndSceneEarlyException:                             │
+│    239 │   │   │   pass                                                   │
+│    240 │   │   except RerunSceneException:                                │
+│                                                                           │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6 │
+│ 983-4802-9744-30dc11ff21ee/video.py:74 in construct                       │
+│                                                                           │
+│    71 │   │   angle_label = Tex(r"$\theta$", font_size=24).move_to(angle_ │
+│    72 │   │   self.play(Create(angle_arc), Write(angle_label))            │
+│    73 │   │                                                               │
+│ ❱  74 │   │   sine_label = Tex("sin(θ)", font_size=24).next_to(sine_line, │
+│    75 │   │   self.play(Write(sine_label))                                │
+│    76 │   │                                                               │
+│    77 │   │   explanation = VGroup(                                       │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:452 in __init__                                 │
+│                                                                           │
+│   449 │   def __init__(                                                   │
+│   450 │   │   self, *tex_strings, arg_separator="", tex_environment="cent │
+│   451 │   ):                                                              │
+│ ❱ 452 │   │   super().__init__(                                           │
+│   453 │   │   │   *tex_strings,                                           │
+│   454 │   │   │   arg_separator=arg_separator,                            │
+│   455 │   │   │   tex_environment=tex_environment,                        │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:298 in __init__                                 │
+│                                                                           │
+│   295 │   │   │   │   │   │   """,                                        │
+│   296 │   │   │   │   │   ),                                              │
+│   297 │   │   │   │   )                                                   │
+│ ❱ 298 │   │   │   raise compilation_error                                 │
+│   299 │   │   self.set_color_by_tex_to_color_map(self.tex_to_color_map)   │
+│   300 │   │                                                               │
+│   301 │   │   if self.organize_left_to_right:                             │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:277 in __init__                                 │
+│                                                                           │
+│   274 │   │   self.brace_notation_split_occurred = False                  │
+│   275 │   │   self.tex_strings = self._break_up_tex_strings(tex_strings)  │
+│   276 │   │   try:                                                        │
+│ ❱ 277 │   │   │   super().__init__(                                       │
+│   278 │   │   │   │   self.arg_separator.join(self.tex_strings),          │
+│   279 │   │   │   │   tex_environment=self.tex_environment,               │
+│   280 │   │   │   │   tex_template=self.tex_template,                     │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:80 in __init__                                  │
+│                                                                           │
+│    77 │   │                                                               │
+│    78 │   │   assert isinstance(tex_string, str)                          │
+│    79 │   │   self.tex_string = tex_string                                │
+│ ❱  80 │   │   file_name = tex_to_svg_file(                                │
+│    81 │   │   │   self._get_modified_expression(tex_string),              │
+│    82 │   │   │   environment=self.tex_environment,                       │
+│    83 │   │   │   tex_template=self.tex_template,                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/ut │
+│ ils/tex_file_writing.py:65 in tex_to_svg_file                             │
+│                                                                           │
+│    62 │   if svg_file.exists():                                           │
+│    63 │   │   return svg_file                                             │
+│    64 │                                                                   │
+│ ❱  65 │   dvi_file = compile_tex(                                         │
+│    66 │   │   tex_file,                                                   │
+│    67 │   │   tex_template.tex_compiler,                                  │
+│    68 │   │   tex_template.output_format,                                 │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/ut │
+│ ils/tex_file_writing.py:212 in compile_tex                                │
+│                                                                           │
+│   209 │   │   if cp.returncode != 0:                                      │
+│   210 │   │   │   log_file = tex_file.with_suffix(".log")                 │
+│   211 │   │   │   print_all_tex_errors(log_file, tex_compiler, tex_file)  │
+│ ❱ 212 │   │   │   raise ValueError(                                       │
+│   213 │   │   │   │   f"{tex_compiler} error converting to"               │
+│   214 │   │   │   │   f" {output_format[1:]}. See log output above or"    │
+│   215 │   │   │   │   f" the log file: {log_file}",                       │
+╰───────────────────────────────────────────────────────────────────────────╯
+ValueError: latex error converting to dvi. See log output above or the log 
+file: 
+generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/Tex/3f08f775d560db8c.lo
+g
+
+	</STDERR>
+</AngleAndSine>
+
+<GraphingTheSine>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:16:00] INFO     Animation 0 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/GraphingTheSine/1185                         
+                             818338_2969415943_22313                         
+                             2457.mp4'                                       
+                    INFO     Writing 1 to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/6ecf9f51170c1a                        
+                             70.tex                                          
+[11/09/25 06:16:01] INFO     Writing . to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/ec2b01090b1fbb                        
+                             55.tex                                          
+                    INFO     Writing 5 to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/5683d89f396abe                        
+                             50.tex                                          
+                    INFO     Writing 7 to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/810c550cdbbf29                        
+                             da.tex                                          
+[11/09/25 06:16:02] INFO     Writing 0 to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/66e1bc57a83e0f                        
+                             07.tex                                          
+                    INFO     Writing 9 to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/d994363fa45e89                        
+                             a1.tex                                          
+[11/09/25 06:16:03] INFO     Writing 6 to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/b330e3953bf029                        
+                             d7.tex                                          
+                    INFO     Writing 3 to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/8de07035cb22c9                        
+                             03.tex                                          
+[11/09/25 06:16:04] INFO     Writing 2 to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/2b7ffb3c38a5a6                        
+                             e0.tex                                          
+                    INFO     Writing 4 to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/31d3165490bf34                        
+                             04.tex                                          
+[11/09/25 06:16:05] INFO     Writing 8 to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/b47c9feb1c667b                        
+                             c8.tex                                          
+                    INFO     Writing - to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/ba96de15f98acf                        
+                             c8.tex                                          
+[11/09/25 06:16:06] INFO     Writing θ to             tex_file_writing.py:111
+                             generated_videos/0813095                        
+                             d-6983-4802-9744-30dc11f                        
+                             f21ee/Tex/e3d548669363f6                        
+                             9e.tex                                          
+                    ERROR    LaTeX compilation error: tex_file_writing.py:314
+                             LaTeX Error: Unicode                            
+                             character θ (U+03B8)                            
+                                                                             
+                    ERROR    Context of error:        tex_file_writing.py:348
+                             -> θ                                            
+                             \end{align*}                                    
+                             \end{document}                                  
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Graphing the Sine Function')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                              
+╭──────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/cl │
+│ i/render/commands.py:125 in render                                        │
+│                                                                           │
+│   122 │   │   │   try:                                                    │
+│   123 │   │   │   │   with tempconfig({}):                                │
+│   124 │   │   │   │   │   scene = SceneClass()                            │
+│ ❱ 125 │   │   │   │   │   scene.render()                                  │
+│   126 │   │   │   except Exception:                                       │
+│   127 │   │   │   │   error_console.print_exception()                     │
+│   128 │   │   │   │   sys.exit(1)                                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/sc │
+│ ene/scene.py:237 in render                                                │
+│                                                                           │
+│    234 │   │   """                                                        │
+│    235 │   │   self.setup()                                               │
+│    236 │   │   try:                                                       │
+│ ❱  237 │   │   │   self.construct()                                       │
+│    238 │   │   except EndSceneEarlyException:                             │
+│    239 │   │   │   pass                                                   │
+│    240 │   │   except RerunSceneException:                                │
+│                                                                           │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6 │
+│ 983-4802-9744-30dc11ff21ee/video.py:129 in construct                      │
+│                                                                           │
+│   126 │   │   )                                                           │
+│   127 │   │   axes.x_axis.numbers.set_color(GREEN)                        │
+│   128 │   │   axes.y_axis.numbers.set_color(GREEN)                        │
+│ ❱ 129 │   │   x_label = axes.get_x_axis_label("θ", edge=RIGHT, direction= │
+│   130 │   │   y_label = axes.get_y_axis_label("sin(θ)", edge=UP, directio │
+│   131 │   │   self.play(Create(axes), Write(x_label), Write(y_label))     │
+│   132                                                                     │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/graphing/coordinate_systems.py:298 in get_x_axis_label              │
+│                                                                           │
+│    295 │   │   │   │   │   )                                              │
+│    296 │   │   │   │   │   self.add(ax, x_label)                          │
+│    297 │   │   """                                                        │
+│ ❱  298 │   │   return self._get_axis_label(                               │
+│    299 │   │   │   label, self.get_x_axis(), edge, direction, buff=buff,  │
+│    300 │   │   )                                                          │
+│    301                                                                    │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/graphing/coordinate_systems.py:376 in _get_axis_label               │
+│                                                                           │
+│    373 │   │   :class:`~.Mobject`                                         │
+│    374 │   │   │   The positioned label along the given axis.             │
+│    375 │   │   """                                                        │
+│ ❱  376 │   │   label = self.x_axis._create_label_tex(label)               │
+│    377 │   │   label.next_to(axis.get_edge_center(edge), direction=direct │
+│    378 │   │   label.shift_onto_screen(buff=MED_SMALL_BUFF)               │
+│    379 │   │   return label                                               │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/graphing/number_line.py:641 in _create_label_tex                    │
+│                                                                           │
+│   638 │   │   if isinstance(label_tex, (VMobject, OpenGLVMobject)):       │
+│   639 │   │   │   return label_tex                                        │
+│   640 │   │   else:                                                       │
+│ ❱ 641 │   │   │   return label_constructor(label_tex, **kwargs)           │
+│   642 │                                                                   │
+│   643 │   @staticmethod                                                   │
+│   644 │   def _decimal_places_from_step(step) -> int:                     │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:298 in __init__                                 │
+│                                                                           │
+│   295 │   │   │   │   │   │   """,                                        │
+│   296 │   │   │   │   │   ),                                              │
+│   297 │   │   │   │   )                                                   │
+│ ❱ 298 │   │   │   raise compilation_error                                 │
+│   299 │   │   self.set_color_by_tex_to_color_map(self.tex_to_color_map)   │
+│   300 │   │                                                               │
+│   301 │   │   if self.organize_left_to_right:                             │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:277 in __init__                                 │
+│                                                                           │
+│   274 │   │   self.brace_notation_split_occurred = False                  │
+│   275 │   │   self.tex_strings = self._break_up_tex_strings(tex_strings)  │
+│   276 │   │   try:                                                        │
+│ ❱ 277 │   │   │   super().__init__(                                       │
+│   278 │   │   │   │   self.arg_separator.join(self.tex_strings),          │
+│   279 │   │   │   │   tex_environment=self.tex_environment,               │
+│   280 │   │   │   │   tex_template=self.tex_template,                     │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:80 in __init__                                  │
+│                                                                           │
+│    77 │   │                                                               │
+│    78 │   │   assert isinstance(tex_string, str)                          │
+│    79 │   │   self.tex_string = tex_string                                │
+│ ❱  80 │   │   file_name = tex_to_svg_file(                                │
+│    81 │   │   │   self._get_modified_expression(tex_string),              │
+│    82 │   │   │   environment=self.tex_environment,                       │
+│    83 │   │   │   tex_template=self.tex_template,                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/ut │
+│ ils/tex_file_writing.py:65 in tex_to_svg_file                             │
+│                                                                           │
+│    62 │   if svg_file.exists():                                           │
+│    63 │   │   return svg_file                                             │
+│    64 │                                                                   │
+│ ❱  65 │   dvi_file = compile_tex(                                         │
+│    66 │   │   tex_file,                                                   │
+│    67 │   │   tex_template.tex_compiler,                                  │
+│    68 │   │   tex_template.output_format,                                 │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/ut │
+│ ils/tex_file_writing.py:212 in compile_tex                                │
+│                                                                           │
+│   209 │   │   if cp.returncode != 0:                                      │
+│   210 │   │   │   log_file = tex_file.with_suffix(".log")                 │
+│   211 │   │   │   print_all_tex_errors(log_file, tex_compiler, tex_file)  │
+│ ❱ 212 │   │   │   raise ValueError(                                       │
+│   213 │   │   │   │   f"{tex_compiler} error converting to"               │
+│   214 │   │   │   │   f" {output_format[1:]}. See log output above or"    │
+│   215 │   │   │   │   f" the log file: {log_file}",                       │
+╰───────────────────────────────────────────────────────────────────────────╯
+ValueError: latex error converting to dvi. See log output above or the log 
+file: 
+generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/Tex/e3d548669363f69e.lo
+g
+
+	</STDERR>
+</GraphingTheSine>
+
+<SineWaveProperties>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:16:06] INFO     Animation 0 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/SineWaveProperties/1                         
+                             185818338_1097552385_22                         
+                             3132457.mp4'                                    
+[11/09/25 06:16:07] ERROR    LaTeX compilation error: tex_file_writing.py:314
+                             LaTeX Error: Unicode                            
+                             character θ (U+03B8)                            
+                                                                             
+                    ERROR    Context of error:        tex_file_writing.py:348
+                             -> θ                                            
+                             \end{align*}                                    
+                             \end{document}                                  
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Properties of the Sine Wave')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                               
+╭──────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/cl │
+│ i/render/commands.py:125 in render                                        │
+│                                                                           │
+│   122 │   │   │   try:                                                    │
+│   123 │   │   │   │   with tempconfig({}):                                │
+│   124 │   │   │   │   │   scene = SceneClass()                            │
+│ ❱ 125 │   │   │   │   │   scene.render()                                  │
+│   126 │   │   │   except Exception:                                       │
+│   127 │   │   │   │   error_console.print_exception()                     │
+│   128 │   │   │   │   sys.exit(1)                                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/sc │
+│ ene/scene.py:237 in render                                                │
+│                                                                           │
+│    234 │   │   """                                                        │
+│    235 │   │   self.setup()                                               │
+│    236 │   │   try:                                                       │
+│ ❱  237 │   │   │   self.construct()                                       │
+│    238 │   │   except EndSceneEarlyException:                             │
+│    239 │   │   │   pass                                                   │
+│    240 │   │   except RerunSceneException:                                │
+│                                                                           │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/0813095d-6 │
+│ 983-4802-9744-30dc11ff21ee/video.py:163 in construct                      │
+│                                                                           │
+│   160 │   │   )                                                           │
+│   161 │   │   axes.x_axis.numbers.set_color(GREEN)                        │
+│   162 │   │   axes.y_axis.numbers.set_color(GREEN)                        │
+│ ❱ 163 │   │   x_label = axes.get_x_axis_label("θ", edge=RIGHT, direction= │
+│   164 │   │   y_label = axes.get_y_axis_label("sin(θ)", edge=UP, directio │
+│   165 │   │   self.play(Create(axes), Write(x_label), Write(y_label))     │
+│   166                                                                     │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/graphing/coordinate_systems.py:298 in get_x_axis_label              │
+│                                                                           │
+│    295 │   │   │   │   │   )                                              │
+│    296 │   │   │   │   │   self.add(ax, x_label)                          │
+│    297 │   │   """                                                        │
+│ ❱  298 │   │   return self._get_axis_label(                               │
+│    299 │   │   │   label, self.get_x_axis(), edge, direction, buff=buff,  │
+│    300 │   │   )                                                          │
+│    301                                                                    │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/graphing/coordinate_systems.py:376 in _get_axis_label               │
+│                                                                           │
+│    373 │   │   :class:`~.Mobject`                                         │
+│    374 │   │   │   The positioned label along the given axis.             │
+│    375 │   │   """                                                        │
+│ ❱  376 │   │   label = self.x_axis._create_label_tex(label)               │
+│    377 │   │   label.next_to(axis.get_edge_center(edge), direction=direct │
+│    378 │   │   label.shift_onto_screen(buff=MED_SMALL_BUFF)               │
+│    379 │   │   return label                                               │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/graphing/number_line.py:641 in _create_label_tex                    │
+│                                                                           │
+│   638 │   │   if isinstance(label_tex, (VMobject, OpenGLVMobject)):       │
+│   639 │   │   │   return label_tex                                        │
+│   640 │   │   else:                                                       │
+│ ❱ 641 │   │   │   return label_constructor(label_tex, **kwargs)           │
+│   642 │                                                                   │
+│   643 │   @staticmethod                                                   │
+│   644 │   def _decimal_places_from_step(step) -> int:                     │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:298 in __init__                                 │
+│                                                                           │
+│   295 │   │   │   │   │   │   """,                                        │
+│   296 │   │   │   │   │   ),                                              │
+│   297 │   │   │   │   )                                                   │
+│ ❱ 298 │   │   │   raise compilation_error                                 │
+│   299 │   │   self.set_color_by_tex_to_color_map(self.tex_to_color_map)   │
+│   300 │   │                                                               │
+│   301 │   │   if self.organize_left_to_right:                             │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:277 in __init__                                 │
+│                                                                           │
+│   274 │   │   self.brace_notation_split_occurred = False                  │
+│   275 │   │   self.tex_strings = self._break_up_tex_strings(tex_strings)  │
+│   276 │   │   try:                                                        │
+│ ❱ 277 │   │   │   super().__init__(                                       │
+│   278 │   │   │   │   self.arg_separator.join(self.tex_strings),          │
+│   279 │   │   │   │   tex_environment=self.tex_environment,               │
+│   280 │   │   │   │   tex_template=self.tex_template,                     │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/mo │
+│ bject/text/tex_mobject.py:80 in __init__                                  │
+│                                                                           │
+│    77 │   │                                                               │
+│    78 │   │   assert isinstance(tex_string, str)                          │
+│    79 │   │   self.tex_string = tex_string                                │
+│ ❱  80 │   │   file_name = tex_to_svg_file(                                │
+│    81 │   │   │   self._get_modified_expression(tex_string),              │
+│    82 │   │   │   environment=self.tex_environment,                       │
+│    83 │   │   │   tex_template=self.tex_template,                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/ut │
+│ ils/tex_file_writing.py:65 in tex_to_svg_file                             │
+│                                                                           │
+│    62 │   if svg_file.exists():                                           │
+│    63 │   │   return svg_file                                             │
+│    64 │                                                                   │
+│ ❱  65 │   dvi_file = compile_tex(                                         │
+│    66 │   │   tex_file,                                                   │
+│    67 │   │   tex_template.tex_compiler,                                  │
+│    68 │   │   tex_template.output_format,                                 │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/ut │
+│ ils/tex_file_writing.py:212 in compile_tex                                │
+│                                                                           │
+│   209 │   │   if cp.returncode != 0:                                      │
+│   210 │   │   │   log_file = tex_file.with_suffix(".log")                 │
+│   211 │   │   │   print_all_tex_errors(log_file, tex_compiler, tex_file)  │
+│ ❱ 212 │   │   │   raise ValueError(                                       │
+│   213 │   │   │   │   f"{tex_compiler} error converting to"               │
+│   214 │   │   │   │   f" {output_format[1:]}. See log output above or"    │
+│   215 │   │   │   │   f" the log file: {log_file}",                       │
+╰───────────────────────────────────────────────────────────────────────────╯
+ValueError: latex error converting to dvi. See log output above or the log 
+file: 
+generated_videos/0813095d-6983-4802-9744-30dc11ff21ee/Tex/e3d548669363f69e.lo
+g
+
+	</STDERR>
+</SineWaveProperties>
+
+<Conclusion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:16:07] INFO     Animation 0 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Conclusion/118581833                         
+                             8_605623736_223132457.m                         
+                             p4'                                             
+[11/09/25 06:16:08] INFO     Animation 1 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Conclusion/624642324                         
+                             _3715024068_1957651218.                         
+                             mp4'                                            
+                    INFO     Animation 2 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Conclusion/624642324                         
+                             _1038707267_2183089199.                         
+                             mp4'                                            
+                    INFO     Animation 3 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Conclusion/624642324                         
+                             _1992893178_40948583.mp                         
+                             4'                                              
+[11/09/25 06:16:09] INFO     Animation 4 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Conclusion/624642324                         
+                             _3559738535_3169183488.                         
+                             mp4'                                            
+                    INFO     Animation 5 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/Conclusion/624642324                         
+                             _3394500337_210259938.m                         
+                             p4'                                             
+                    INFO     Combining to Movie      scene_file_writer.py:739
+                             file.                                           
+                    INFO                             scene_file_writer.py:886
+                             File ready at                                   
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/08130                         
+                             95d-6983-4802-9744-30dc                         
+                             11ff21ee/videos/video/4                         
+                             80p15/Conclusion.mp4'                           
+                                                                             
+                    INFO     Rendered Conclusion                 scene.py:255
+                             Played 6 animations                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Conclusion')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                              
+
+Animation 1: Write(VGroup of 3 submobjects):   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 1: Write(VGroup of 3 submobjects):  67%|██████▋   | 20/30 [00:00<00:00, 189.51it/s]
+                                                                                             
+
+Animation 3: FadeOut(VGroup of 3 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 3: FadeOut(VGroup of 3 submobjects):  80%|████████  | 12/15 [00:00<00:00, 104.74it/s]
+                                                                                               
+
+Animation 4: FadeOut(Text('Conclusion')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                
+
+	</STDERR>
+</Conclusion>
+
+
+</execution_logs>
+
+There also may be images provided to you. If so, PRIORITIZE VISUAL INSPECTION for layout issues.
+
+CRITICAL LAYOUT INSPECTION CHECKLIST:
+
+1. TEXT OVERLAP DETECTION:
+   - Check if any text elements overlap in the images
+   - Look for text that appears cut off or partially visible
+   - Verify spacing between text elements (minimum 0.4 units)
+   - Solution: Use VGroup with .arrange(DOWN, buff=0.5) or increase buff value
+
+2. OUT-OF-SCREEN DETECTION:
+   - Check if any text extends beyond visible screen area
+   - Look for text positioned at y > 3.5 or y < -3.5
+   - Look for text positioned at x > 6.5 or x < -6.5
+   - Solution: Use .to_edge() with buff parameter or move_to() with safe coordinates
+
+3. TEXT SCALING ISSUES:
+   - Check if text is too large (scale > 1.0)
+   - Check if text is too small to read (scale < 0.4)
+   - Check if text width exceeds 12 units
+   - Solution: Adjust scale to 0.5-0.9 range, split long text into multiple lines
+
+4. POSITIONING ERRORS:
+   - Check if title is not at the top (should use .to_edge(UP, buff=0.5))
+   - Check if elements use unsafe .next_to() without bounds checking
+   - Check if manual positioning uses coordinates outside safe zone
+   - Solution: Use .to_edge(), .move_to(ORIGIN), or VGroup.arrange()
+
+5. GROUPING ISSUES:
+   - Check if multiple related elements are not grouped in VGroup
+   - Check if elements are positioned individually instead of as a group
+   - Solution: Wrap related elements in VGroup and position the group
+
+LAYOUT FIX PATTERNS:
+
+Pattern 1 - Fix Overlapping Text:
+BEFORE (BAD):
+```python
+text1 = Text("Line 1").move_to(UP)
+text2 = Text("Line 2").move_to(UP * 0.5)  # Too close!
+```
+AFTER (GOOD):
+```python
+texts = VGroup(
+    Text("Line 1"),
+    Text("Line 2")
+).arrange(DOWN, buff=0.5).move_to(UP)
+```
+
+Pattern 2 - Fix Out-of-Screen:
+BEFORE (BAD):
+```python
+title = Text("Title").move_to(UP * 4)  # Out of screen!
+```
+AFTER (GOOD):
+```python
+title = Text("Title").to_edge(UP, buff=0.5)  # Safe positioning
+```
+
+Pattern 3 - Fix Text Too Large:
+BEFORE (BAD):
+```python
+text = Text("Very long text that will definitely go off screen")
+```
+AFTER (GOOD):
+```python
+text = Text("Very long text that will\nbe split into multiple lines").scale(0.7)
+```
+
+Pattern 4 - Fix Unsafe next_to():
+BEFORE (BAD):
+```python
+item1 = Text("Item 1").move_to(UP * 2)
+item2 = Text("Item 2").next_to(item1, DOWN)  # Might go out of bounds
+item3 = Text("Item 3").next_to(item2, DOWN)
+```
+AFTER (GOOD):
+```python
+items = VGroup(
+    Text("Item 1"),
+    Text("Item 2"),
+    Text("Item 3")
+).arrange(DOWN, buff=0.5).move_to(UP)
+```
+
+REVIEW PRIORITIES (IN ORDER):
+
+1. CRITICAL - Layout Issues (text overlap, out-of-screen)
+2. HIGH - Syntax errors and runtime errors
+3. MEDIUM - Animation timing and pacing
+4. LOW - Code style and optimization
+
+REVIEW OUTPUT FORMAT:
+
+Provide your review in this structure:
+
+## Layout Issues Found:
+[List any text overlap or out-of-screen issues with specific line numbers]
+
+## Syntax/Runtime Errors:
+[List any code errors]
+
+## Recommended Fixes:
+[Provide specific code changes with before/after examples]
+
+## Visual Improvements:
+[Suggest enhancements for better visual appeal]
+
+IMPORTANT RULES:
+- Do NOT repeat issues already mentioned in <previous_reviews> unless they remain unfixed
+- Focus on ACTIONABLE feedback with specific code examples
+- Prioritize layout issues above all else
+- Do NOT suggest using external resources (SVGs, images, other libraries)
+- Only suggest features from Manim Community v0.19.0
+
+Conduct your review now, focusing on layout correctness first.

@@ -1,0 +1,47 @@
+<RotatingSquare>
+	<STDOUT>
+		Manim Community v0.19.0
+
+
+	</STDOUT>
+	<STDERR>
+		╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/be3c74fa- │
+│ e14f-4ca9-8a37-f85e6cde6652/video.py:7 in construct                      │
+│                                                                          │
+│    4 │   def construct(self):                                            │
+│    5 │   │   # Background Gradient                                       │
+│    6 │   │   background = Rectangle(width=config.frame_width, height=con │
+│ ❱  7 │   │   background.set_gradient(GRAY, DARK_GRAY)                    │
+│    8 │   │   self.add(background)                                        │
+│    9 │   │                                                               │
+│   10 │   │   # Title                                                     │
+╰──────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.setter() takes 2 positional 
+arguments but 3 were given
+
+	</STDERR>
+</RotatingSquare>
+

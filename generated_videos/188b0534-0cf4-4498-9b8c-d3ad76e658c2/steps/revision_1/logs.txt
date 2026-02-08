@@ -1,0 +1,548 @@
+<Intro>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:05:16] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_1311033604_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3780948704_12403                     
+                             70747)                                         
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_45824                     
+                             1950)                                          
+[11/09/25 06:05:17] INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4212376585_37302                     
+                             79554)                                         
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_32971                     
+                             25457)                                         
+                    INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_84632982_3427320                     
+                             389)                                           
+                    INFO     Animation 6 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_14064                     
+                             39275)                                         
+                    INFO     Animation 7 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3514328035_36810                     
+                             14920)                                         
+                    INFO     Animation 8 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_12305                     
+                             29789)                                         
+                    INFO     Animation 9 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_39640                     
+                             02568)                                         
+                    INFO     Animation 10 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_69781017_2615690                     
+                             253)                                           
+                    INFO     Animation 11 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_3394500337_27151                     
+                             40631)                                         
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Intro.mp4'                          
+                                                                            
+                    INFO     Rendered Intro                     scene.py:255
+                             Played 12 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Pythagorean Theorem')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                     
+
+Animation 1: Write(Tex('In a right-angled triangle,')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 3: Write(Tex('the square of the hypotenuse')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 5: Write(Tex('is equal to the sum of the squares')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 7: Write(Tex('of the other two sides.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                         
+
+Animation 10: FadeOut(VGroup of 4 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                     
+
+	</STDERR>
+</Intro>
+
+<RightAngledTriangle>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:05:18] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_1798331528_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1271627467_11506                     
+                             34224)                                         
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4136282257_17375                     
+                             71082)                                         
+                    INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1366768520_31072                     
+                             01691)                                         
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2357822231_37722                     
+                             96310)                                         
+                    INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3205068696_34765                     
+                             08880)                                         
+                    INFO     Animation 6 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3675508449_25799                     
+                             86468)                                         
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Right-Angled Triangle')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                       
+
+Animation 1: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 2: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 3: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 4: _MethodAnimation(Polygon):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                             
+
+Animation 5: Create(RightAngle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                      
+
+Animation 6: _MethodAnimation(RightAngle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                
+╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/188b0534- │
+│ 0cf4-4498-9b8c-d3ad76e658c2/video.py:53 in construct                     │
+│                                                                          │
+│    50 │   │   │   Tex("c", color=PURPLE).scale(0.6).next_to(c_line, UP)  │
+│    51 │   │   )                                                          │
+│    52 │   │                                                              │
+│ ❱  53 │   │   a_arrow = Arrow(labels[0].get_edge(UP), a_line.get_center( │
+│    54 │   │   b_arrow = Arrow(labels[1].get_edge(LEFT), b_line.get_cente │
+│    55 │   │   c_arrow = Arrow(labels[2].get_edge(DOWN), c_line.get_cente │
+│    56                                                                    │
+╰──────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.getter() takes 1 positional argument
+but 2 were given
+
+	</STDERR>
+</RightAngledTriangle>
+
+<TheoremExplanation>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:05:19] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_2476769271_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_445258761_251374                     
+                             3628)                                          
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2397926189_22610                     
+                             96809)                                         
+                    INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3253201101_43071                     
+                             7104)                                          
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2029175736_10852                     
+                             07852)                                         
+                    INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_26984                     
+                             13280)                                         
+                    INFO     Animation 6 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_862640974_326837                     
+                             6729)                                          
+                    INFO     Animation 7 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_12544                     
+                             58148)                                         
+                    INFO     Animation 8 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_616368145_261397                     
+                             8481)                                          
+                    INFO     Animation 9 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2844360058_26233                     
+                             22916)                                         
+                    INFO     Animation 10 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_2259368131_32572                     
+                             54929)                                         
+                    INFO     Animation 11 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_3394500337_38763                     
+                             06390)                                         
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/TheoremExpl                         
+                             anation.mp4'                                   
+                                                                            
+                    INFO     Rendered TheoremExplanation        scene.py:255
+                             Played 12 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Pythagorean Theorem: $a^2 + b^2 = c^2$')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                        
+
+Animation 1: GrowFromCenter(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                
+
+Animation 2: GrowFromCenter(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                
+
+Animation 3: GrowFromCenter(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                
+
+Animation 4: Write(SingleStringMathTex('+')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                         
+
+Animation 6: Transform(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                           
+
+Animation 8: _MethodAnimation(Square), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 10: FadeOut(Group):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                   
+
+	</STDERR>
+</TheoremExplanation>
+
+<Example>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:05:20] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_1786137409_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1271627467_50551                     
+                             1554)                                          
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4136282257_13807                     
+                             40511)                                         
+                    INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1366768520_42571                     
+                             46383)                                         
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2357822231_84421                     
+                             9566)                                          
+                    INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3205068696_76347                     
+                             201)                                           
+                    INFO     Animation 6 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3675508449_12399                     
+                             07928)                                         
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Example')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                         
+
+Animation 1: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 2: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 3: Create(Line):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                
+
+Animation 4: _MethodAnimation(Polygon):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                             
+
+Animation 5: Create(RightAngle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                      
+
+Animation 6: _MethodAnimation(RightAngle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                
+╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/188b0534- │
+│ 0cf4-4498-9b8c-d3ad76e658c2/video.py:177 in construct                    │
+│                                                                          │
+│   174 │   │                                                              │
+│   175 │   │   values = VGroup(a_text, b_text, c_text).arrange(DOWN, buff │
+│   176 │   │                                                              │
+│ ❱ 177 │   │   a_arrow = Arrow(labels[0].get_edge(UP), a_line.get_center( │
+│   178 │   │   b_arrow = Arrow(labels[1].get_edge(LEFT), b_line.get_cente │
+│   179 │   │   c_arrow = Arrow(labels[2].get_edge(DOWN), c_line.get_cente │
+│   180                                                                    │
+╰──────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.getter() takes 1 positional argument
+but 2 were given
+
+	</STDERR>
+</Example>
+
+<Conclusion>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:05:21] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_2990343903_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3630332348_39995                     
+                             074)                                           
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2098854639_27001                     
+                             73501)                                         
+                    INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_33626                     
+                             71027)                                         
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2902659076_40570                     
+                             93617)                                         
+                    INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_36469                     
+                             49896)                                         
+                    INFO     Animation 6 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2330863276_22525                     
+                             41724)                                         
+[11/09/25 06:05:22] INFO     Animation 7 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_39732                     
+                             08587)                                         
+                    INFO     Animation 8 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_307290544_296636                     
+                             9546)                                          
+                    INFO     Animation 9 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_3394500337_40656                     
+                             42685)                                         
+                    INFO     Animation 10 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_2552855209_21273                     
+                             2619)                                          
+                    INFO     Animation 11 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_3144648394_39256                     
+                             84505)                                         
+                    INFO     Animation 12 : Using       cairo_renderer.py:89
+                             cached data (hash :                            
+                             624642324_3394500337_27771                     
+                             38698)                                         
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Conclusion.                         
+                             mp4'                                           
+                                                                            
+                    INFO     Rendered Conclusion                scene.py:255
+                             Played 13 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Conclusion')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                            
+
+Animation 1: Create(SurroundingRectangle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                
+
+Animation 2: Write(Tex('The Pythagorean Theorem is a fundamental concept')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                  
+
+Animation 4: Write(Tex('in geometry and has numerous applications')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                           
+
+Animation 6: Write(Tex('in various fields such as engineering,')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                        
+
+Animation 8: Write(Tex('navigation, and computer graphics.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 11: FadeOut(Group):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                   
+
+	</STDERR>
+</Conclusion>
+
+<Outro>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 06:05:23] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_3558165624_2231                     
+                             32457)                                         
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_12145                     
+                             05689)                                         
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_502388589_195312                     
+                             8091)                                          
+                    INFO     Animation 3 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1993873973_16662                     
+                             80314)                                         
+                    INFO     Animation 4 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_4217992463_14567                     
+                             2247)                                          
+[11/09/25 06:05:24] INFO     Animation 5 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2631244558_28041                     
+                             95988)                                         
+                    INFO     Animation 6 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2844360058_26511                     
+                             03369)                                         
+                    INFO     Animation 7 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_158328179_242029                     
+                             6903)                                          
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/18                         
+                             8b0534-0cf4-4498-9b8c-                         
+                             d3ad76e658c2/videos/vi                         
+                             deo/480p15/Outro.mp4'                          
+                                                                            
+                    INFO     Rendered Outro                     scene.py:255
+                             Played 8 animations                            
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Tex('Thanks for watching!')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                      
+
+Animation 2: FadeOut(Tex('Thanks for watching!')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 3: Write(Tex('Made by: Your Name/Channel')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 5: Write(Tex('Like and subscribe for more!')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                              
+
+Animation 7: FadeOut(Group):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                  
+
+	</STDERR>
+</Outro>
+

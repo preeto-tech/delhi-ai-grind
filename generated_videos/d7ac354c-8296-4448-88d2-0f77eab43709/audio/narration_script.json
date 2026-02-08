@@ -1,0 +1,63 @@
+{
+  "scenes": [
+    {
+      "scene_name": "IntroPhotosynthesis",
+      "narration": "Photosynthesis is the incredible process by which green plants and some other organisms harness sunlight to create their own food. It's how they convert simple ingredients into the energy they need to grow and thrive. This fundamental process is absolutely essential for almost all life on Earth.",
+      "start_time": 0.0,
+      "duration": 15.5,
+      "end_time": 15.5,
+      "estimated_words": 43,
+      "speaking_rate_wpm": 166
+    },
+    {
+      "scene_name": "PhotosynthesisIngredients",
+      "narration": "To perform photosynthesis, plants require three key ingredients. First, they need sunlight, which provides the energy. Second, they absorb carbon dioxide from the air. And third, they take in water through their roots from the soil.",
+      "start_time": 15.5,
+      "duration": 14.5,
+      "end_time": 30.0,
+      "estimated_words": 39,
+      "speaking_rate_wpm": 161
+    },
+    {
+      "scene_name": "PhotosynthesisLocation",
+      "narration": "This amazing transformation occurs within specialized structures inside plant cells called chloroplasts. These tiny powerhouses contain a green pigment known as chlorophyll. Chlorophyll is crucial because it's specifically designed to capture the energy from sunlight, acting like the plant's own solar panel.",
+      "start_time": 30.0,
+      "duration": 21.0,
+      "end_time": 51.0,
+      "estimated_words": 57,
+      "speaking_rate_wpm": 162
+    },
+    {
+      "scene_name": "PhotosynthesisProcess",
+      "narration": "With sunlight providing the necessary energy, plants then chemically combine the carbon dioxide and water. This complex series of reactions changes these simple inputs into more complex organic compounds. It's a precise chemical factory operating at a microscopic level.",
+      "start_time": 51.0,
+      "duration": 18.5,
+      "end_time": 69.5,
+      "estimated_words": 49,
+      "speaking_rate_wpm": 159
+    },
+    {
+      "scene_name": "PhotosynthesisProducts",
+      "narration": "The two primary products of photosynthesis are glucose and oxygen. Glucose is a sugar that provides the plant with its food and energy for growth. The oxygen gas, a byproduct of this process, is then released into the atmosphere.",
+      "start_time": 69.5,
+      "duration": 14.0,
+      "end_time": 83.5,
+      "estimated_words": 39,
+      "speaking_rate_wpm": 167
+    },
+    {
+      "scene_name": "PhotosynthesisConclusion",
+      "narration": "Photosynthesis is truly the foundation of almost all life on Earth. Plants convert sunlight into the chemical energy that fuels ecosystems, forming the base of most food chains. Crucially, they also release the oxygen we, and most other living things, breathe. Protecting plants means protecting our planet and our future.",
+      "start_time": 83.5,
+      "duration": 25.0,
+      "end_time": 108.5,
+      "estimated_words": 64,
+      "speaking_rate_wpm": 153
+    }
+  ],
+  "metadata": {
+    "total_duration": 108.5,
+    "speaking_style": "educational",
+    "tone": "clear and engaging"
+  }
+}

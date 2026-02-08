@@ -1,0 +1,855 @@
+<IntroToEvenOdd>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 11:53:21] INFO     Animation 0 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/IntroToEvenOdd/1185                         
+                             818338_984780100_223132457.mp4'                                  
+                    INFO     Animation 1 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/IntroToEvenOdd/6246                         
+                             42324_4071516364_1430405902.mp4'                                 
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/IntroToEvenOdd/6246                         
+                             42324_2080392556_348292682.mp4'                                  
+[11/09/25 11:53:22] INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/IntroToEvenOdd/6246                         
+                             42324_970611566_1862955049.mp4'                                  
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: FadeIn(Text('Understanding Even and Odd Numbers')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                       
+
+Animation 2: GrowFromCenter(Text('Numbers are fundamental to mathematics.')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                                    
+
+Animation 3: GrowFromCenter(Text("Today, we'll explore two special categories:")):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                                         
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/6ec7061c-d298-4ed1-a769-016 │
+│ c01fb294d/video.py:26 in construct                                                         │
+│                                                                                            │
+│    23 │   │   self.play(GrowFromCenter(intro_text1))                                       │
+│    24 │   │   self.play(GrowFromCenter(intro_text2))                                       │
+│    25 │   │   # Subtle Emphasis on "Two Categories"                                        │
+│ ❱  26 │   │   self.play(Indicate(intro_text2.get_part_by_text("two"), scale_factor=1.1, co │
+│    27 │   │   self.wait(1.5)                                                               │
+│    28 │   │                                                                                │
+│    29 │   │   # Introduce Even and Odd concepts                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.getter() takes 1 positional argument but 2 were given
+
+	</STDERR>
+</IntroToEvenOdd>
+
+<WhatAreEvenNumbers>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 11:53:22] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_577906206_223132457)                                  
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_279349712)                                  
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_919501527_2566920857)                                  
+[11/09/25 11:53:23] INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_1888642829_3899621462)                                 
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/WhatAreEvenNumbers/                         
+                             624642324_2341082278_180433722.mp4'                              
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('What are Even Numbers?')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                         
+
+Animation 2: Write(Text('Even numbers can be divided into two equal groups,')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                     
+
+Animation 3: Write(Text('or all objects can be paired up completely.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                              
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/6ec7061c-d298-4ed1-a769-016 │
+│ c01fb294d/video.py:80 in construct                                                         │
+│                                                                                            │
+│    77 │   │   self.wait(0.5)                                                               │
+│    78 │   │   # Definition Keyword Emphasis                                                │
+│    79 │   │   self.play(                                                                   │
+│ ❱  80 │   │   │   Indicate(definition.get_part_by_text("two equal groups"), scale_factor=1 │
+│    81 │   │   │   Indicate(definition2.get_part_by_text("paired up completely"), scale_fac │
+│    82 │   │   │   run_time=1.5                                                             │
+│    83 │   │   )                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.getter() takes 1 positional argument but 2 were given
+
+	</STDERR>
+</WhatAreEvenNumbers>
+
+<WhatAreOddNumbers>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 11:53:23] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_2236968110_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_64005703)                                   
+[11/09/25 11:53:24] INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_3722171840_1313182275)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_20897084_1616900551)                                   
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/WhatAreOddNumbers/6                         
+                             24642324_2341082278_1275961676.mp4'                              
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('What are Odd Numbers?')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 2: Write(Text('Odd numbers cannot be divided into two equal groups,')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                       
+
+Animation 3: Write(Text('always leaving one object left over when paired.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                   
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/6ec7061c-d298-4ed1-a769-016 │
+│ c01fb294d/video.py:276 in construct                                                        │
+│                                                                                            │
+│   273 │   │   self.wait(0.5)                                                               │
+│   274 │   │   # Definition Keyword Emphasis                                                │
+│   275 │   │   self.play(                                                                   │
+│ ❱ 276 │   │   │   Indicate(definition.get_part_by_text("cannot be divided"), scale_factor= │
+│   277 │   │   │   Indicate(definition2.get_part_by_text("one object left over"), scale_fac │
+│   278 │   │   │   run_time=1.5                                                             │
+│   279 │   │   )                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__getattr__.<locals>.getter() takes 1 positional argument but 2 were given
+
+	</STDERR>
+</WhatAreOddNumbers>
+
+<EvenOddSummary>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 11:53:25] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1185818338_2259796926_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             624642324_4071516364_498315529)                                  
+                    INFO     Animation 2 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_658327346_4146793040.mp4'                                  
+[11/09/25 11:53:26] INFO     Animation 3 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4166842112_2026320746.mp4'                                 
+                    INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2857813539_1612854946.mp4'                                 
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_1314856812_3014109375.mp4'                                 
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2376443722_2689397729.mp4'                                 
+[11/09/25 11:53:27] INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_1992214484_1446538220.mp4'                                 
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4071516364_1011502957.mp4'                                 
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2067562799_912421917.mp4'                                  
+                    INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_864064483_2793202405.mp4'                                  
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2341082278_2790756666.mp4'                                 
+                    INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_913919108_39860961.mp4'                                    
+                    INFO     Animation 13 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_758162526_1056842425.mp4'                                  
+[11/09/25 11:53:28] INFO     Animation 14 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4071516364_2086861430.mp4'                                 
+                    INFO     Animation 15 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_634490688_3025239931.mp4'                                  
+                    INFO     Animation 16 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4247107814_3949220490.mp4'                                 
+                    INFO     Animation 17 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_3083427261_4078891995.mp4'                                 
+                    INFO     Animation 18 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2341082278_2304145580.mp4'                                 
+                    INFO     Animation 19 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_3960568857_649877138.mp4'                                  
+                    INFO     Animation 20 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_535255563_731710747.mp4'                                   
+                    INFO     Animation 21 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2341082278_3881770900.mp4'                                 
+                    INFO     Animation 22 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_1870049051_2349180608.mp4'                                 
+                    INFO     Animation 23 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_758162526_2514693517.mp4'                                  
+                    INFO     Animation 24 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4071516364_3394010729.mp4'                                 
+[11/09/25 11:53:29] INFO     Animation 25 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_1075033020_3430460216.mp4'                                 
+                    INFO     Animation 26 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4247107814_898340528.mp4'                                  
+                    INFO     Animation 27 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4209433145_2098572092.mp4'                                 
+                    INFO     Animation 28 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2341082278_51089634.mp4'                                   
+                    INFO     Animation 29 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_3838326413_2519771906.mp4'                                 
+                    INFO     Animation 30 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_1010613409_3393282424.mp4'                                 
+                    INFO     Animation 31 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2341082278_2024730498.mp4'                                 
+                    INFO     Animation 32 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2976690329_759611729.mp4'                                  
+                    INFO     Animation 33 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_3173619135_3728862734.mp4'                                 
+                    INFO     Animation 34 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4071516364_3986660348.mp4'                                 
+[11/09/25 11:53:30] INFO     Animation 35 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_634490688_2350213079.mp4'                                  
+                    INFO     Animation 36 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4247107814_2167269705.mp4'                                 
+                    INFO     Animation 37 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_3762561913_1208709424.mp4'                                 
+                    INFO     Animation 38 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2341082278_3815565300.mp4'                                 
+                    INFO     Animation 39 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2946372179_3016681172.mp4'                                 
+                    INFO     Animation 40 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2255054174_2238783000.mp4'                                 
+                    INFO     Animation 41 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2341082278_2529813249.mp4'                                 
+                    INFO     Animation 42 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_1967678092_1962451034.mp4'                                 
+                    INFO     Animation 43 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_758162526_2336085724.mp4'                                  
+                    INFO     Animation 44 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4071516364_1103515107.mp4'                                 
+                    INFO     Animation 45 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_1075033020_2087191806.mp4'                                 
+[11/09/25 11:53:31] INFO     Animation 46 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4247107814_4178060561.mp4'                                 
+                    INFO     Animation 47 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_1420296409_1969997977.mp4'                                 
+                    INFO     Animation 48 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2341082278_787381073.mp4'                                  
+                    INFO     Animation 49 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_1584888845_2890922137.mp4'                                 
+                    INFO     Animation 50 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2250240483_3358762518.mp4'                                 
+                    INFO     Animation 51 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2341082278_4244349389.mp4'                                 
+                    INFO     Animation 52 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_108068603_853594379.mp4'                                   
+                    INFO     Animation 53 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_1142792202_473010809.mp4'                                  
+                    INFO     Animation 54 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4071516364_3424568837.mp4'                                 
+                    INFO     Animation 55 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_1503361817_332476431.mp4'                                  
+[11/09/25 11:53:32] INFO     Animation 56 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_4247107814_3351706228.mp4'                                 
+                    INFO     Animation 57 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_235621011_3461888160.mp4'                                  
+                    INFO     Animation 58 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2341082278_1486376248.mp4'                                 
+                    INFO     Animation 59 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_2472747769_3048786962.mp4'                                 
+                    INFO     Animation 60 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/6ec7061c-d298-4e                         
+                             d1-a769-016c01fb294d/videos/video/480p15                         
+                             /partial_movie_files/EvenOddSummary/6246                         
+                             42324_65768753_81879600.mp4'                                     
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Even vs. Odd: A Quick Summary')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                
+
+Animation 2: LaggedStart(Group), etc.:   0%|          | 0/23 [00:00<?, ?it/s]
+Animation 2: LaggedStart(Group), etc.:  48%|████▊     | 11/23 [00:00<00:00, 102.65it/s]
+Animation 2: LaggedStart(Group), etc.:  96%|█████████▌| 22/23 [00:00<00:00, 98.56it/s] 
+                                                                                      
+
+Animation 4: GrowFromCenter(Line):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                         
+
+Animation 5: ShowPassingFlash(Line):   0%|          | 0/12 [00:00<?, ?it/s]
+                                                                           
+
+Animation 7: FadeOut(VGroup of 4 submobjects), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 7: FadeOut(VGroup of 4 submobjects), etc.:  60%|██████    | 9/15 [00:00<00:00, 84.45it/s]
+                                                                                                   
+
+Animation 9: GrowFromCenter(MathTex('17')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                  
+
+Animation 10: _MethodAnimation(MathTex('17')):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 12: FadeIn(Text('Is 17 Even or Odd?')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 13: Indicate(VMobjectFromSVGPath):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 15: GrowFromCenter(Text('Odd')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                       
+
+Animation 17: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+Animation 19: GrowFromCenter(MathTex('20')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 20: _MethodAnimation(MathTex('20')):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 22: FadeIn(Text('Is 20 Even or Odd?')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 23: Indicate(VMobjectFromSVGPath):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 25: GrowFromCenter(Text('Even')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 27: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+Animation 29: GrowFromCenter(MathTex('33')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 30: _MethodAnimation(MathTex('33')):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 32: FadeIn(Text('Is 33 Even or Odd?')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 33: Indicate(VMobjectFromSVGPath):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 35: GrowFromCenter(Text('Odd')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                       
+
+Animation 37: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+Animation 39: GrowFromCenter(MathTex('48')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 40: _MethodAnimation(MathTex('48')):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 42: FadeIn(Text('Is 48 Even or Odd?')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 43: Indicate(VMobjectFromSVGPath):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 45: GrowFromCenter(Text('Even')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 47: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+Animation 49: GrowFromCenter(MathTex('55')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 50: _MethodAnimation(MathTex('55')):   0%|          | 0/8 [00:00<?, ?it/s]
+                                                                                    
+
+Animation 52: FadeIn(Text('Is 55 Even or Odd?')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 53: Indicate(VMobjectFromSVGPath):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                   
+
+Animation 55: GrowFromCenter(Text('Odd')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                       
+
+Animation 57: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+Animation 59: GrowFromCenter(Text('Great job! You now understand Even and Odd Numbers!')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                                                 
+
+Animation 60: Flash(VGroup of 10 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                     
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/6ec7061c-d298-4ed1-a769-016 │
+│ c01fb294d/video.py:553 in construct                                                        │
+│                                                                                            │
+│   550 │   │   self.play(Flash(final_message, flash_radius=0.7, color=GREEN, line_length=0. │
+│   551 │   │                                                                                │
+│   552 │   │   # Add celebratory stars                                                      │
+│ ❱ 553 │   │   stars = VGroup(*[                                                            │
+│   554 │   │   │   Star(n_points=5, outer_radius=0.1, color=random_color(), fill_opacity=1) │
+│   555 │   │   │   for _ in range(15) # Increased number of stars for more impact           │
+│   556 │   │   ])                                                                           │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/6ec7061c-d298-4ed1-a769-016 │
+│ c01fb294d/video.py:554 in <listcomp>                                                       │
+│                                                                                            │
+│   551 │   │                                                                                │
+│   552 │   │   # Add celebratory stars                                                      │
+│   553 │   │   stars = VGroup(*[                                                            │
+│ ❱ 554 │   │   │   Star(n_points=5, outer_radius=0.1, color=random_color(), fill_opacity=1) │
+│   555 │   │   │   for _ in range(15) # Increased number of stars for more impact           │
+│   556 │   │   ])                                                                           │
+│   557 │   │   self.play(LaggedStart(*[FadeIn(star, scale=0.5) for star in stars], lag_rati │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/geometry/polygram.py:554 in __init__                                                  │
+│                                                                                            │
+│   551 │   │   for pair in zip(outer_vertices, inner_vertices):                             │
+│   552 │   │   │   vertices.extend(pair)                                                    │
+│   553 │   │                                                                                │
+│ ❱ 554 │   │   super().__init__(*vertices, **kwargs)                                        │
+│   555                                                                                      │
+│   556                                                                                      │
+│   557 class Triangle(RegularPolygon):                                                      │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/geometry/polygram.py:329 in __init__                                                  │
+│                                                                                            │
+│   326 │   """                                                                              │
+│   327 │                                                                                    │
+│   328 │   def __init__(self, *vertices: Point3DLike, **kwargs: Any) -> None:               │
+│ ❱ 329 │   │   super().__init__(vertices, **kwargs)                                         │
+│   330                                                                                      │
+│   331                                                                                      │
+│   332 class RegularPolygram(Polygram):                                                     │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/geometry/polygram.py:91 in __init__                                                   │
+│                                                                                            │
+│    88 │   │   color: ParsableManimColor = BLUE,                                            │
+│    89 │   │   **kwargs: Any,                                                               │
+│    90 │   ):                                                                               │
+│ ❱  91 │   │   super().__init__(color=color, **kwargs)                                      │
+│    92 │   │                                                                                │
+│    93 │   │   for vertices in vertex_groups:                                               │
+│    94 │   │   │   # The inferred type for *vertices is Any, but it should be               │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/mob │
+│ ject/types/vectorized_mobject.py:161 in __init__                                           │
+│                                                                                            │
+│    158 │   │   │   0, 1, n_points_per_cubic_curve                                          │
+│    159 │   │   )                                                                           │
+│    160 │   │   self.cap_style: CapStyleType = cap_style                                    │
+│ ❱  161 │   │   super().__init__(**kwargs)                                                  │
+│    162 │   │   self.submobjects: list[VMobject]                                            │
+│    163 │   │                                                                               │
+│    164 │   │   # TODO: Find where color overwrites are happening and remove the color doub │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+TypeError: Mobject.__init__() got an unexpected keyword argument 'n_points'
+
+	</STDERR>
+</EvenOddSummary>
+

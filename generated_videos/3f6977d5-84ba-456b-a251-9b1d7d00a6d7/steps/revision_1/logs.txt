@@ -1,0 +1,68 @@
+<GrowingCircle>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 04:18:53] INFO     Animation 0 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             1185818338_2009769307_1321                     
+                             674640)                                        
+                    INFO     Animation 1 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_1095054569_40514                     
+                             39425)                                         
+                    INFO     Animation 2 : Using cached cairo_renderer.py:89
+                             data (hash :                                   
+                             624642324_2884860403_40514                     
+                             39425)                                         
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: _MethodAnimation(Text('Growing Circle Animation')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                      
+
+Animation 1: _MethodAnimation(Circle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                            
+
+Animation 2: _MethodAnimation(Circle):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                            
+╭─────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/c │
+│ li/render/commands.py:125 in render                                      │
+│                                                                          │
+│   122 │   │   │   try:                                                   │
+│   123 │   │   │   │   with tempconfig({}):                               │
+│   124 │   │   │   │   │   scene = SceneClass()                           │
+│ ❱ 125 │   │   │   │   │   scene.render()                                 │
+│   126 │   │   │   except Exception:                                      │
+│   127 │   │   │   │   error_console.print_exception()                    │
+│   128 │   │   │   │   sys.exit(1)                                        │
+│                                                                          │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/s │
+│ cene/scene.py:237 in render                                              │
+│                                                                          │
+│    234 │   │   """                                                       │
+│    235 │   │   self.setup()                                              │
+│    236 │   │   try:                                                      │
+│ ❱  237 │   │   │   self.construct()                                      │
+│    238 │   │   except EndSceneEarlyException:                            │
+│    239 │   │   │   pass                                                  │
+│    240 │   │   except RerunSceneException:                               │
+│                                                                          │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/3f6977d5- │
+│ 84ba-456b-a251-9b1d7d00a6d7/video.py:26 in construct                     │
+│                                                                          │
+│   23 │   │                                                               │
+│   24 │   │   # Animation: Grow the circle with easing and color change   │
+│   25 │   │   final_circle = Circle(radius=3, color=BLUE, fill_opacity=0. │
+│ ❱ 26 │   │   self.play(circle.animate.become(final_circle), run_time=3,  │
+│   27 │   │   self.wait(1)                                                │
+│   28 │   │                                                               │
+│   29 │   │   # Fade out (simultaneous and shrinking)                     │
+╰──────────────────────────────────────────────────────────────────────────╯
+AttributeError: module 'manim.utils.rate_functions' has no attribute 
+'ease_in_out'
+
+	</STDERR>
+</GrowingCircle>
+

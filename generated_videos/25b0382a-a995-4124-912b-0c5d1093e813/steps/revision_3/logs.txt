@@ -1,0 +1,369 @@
+<Introduction>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:59:01] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_1597219261_223132457)                                 
+[11/09/25 14:59:02] INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_315712067)                                 
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4104605668_980212865)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_3037062734)                                
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1883192639_2910595875)                                
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_130319009)                                 
+                    INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_200524149_2369844626)                                 
+[11/09/25 14:59:03] INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_3130570829)                                
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1912453110_3947105744)                                
+                    INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4166842112_2289376591)                                
+                    INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             1545267351_458033921_358023142)                                  
+[11/09/25 14:59:04] INFO     Animation 11 : Using cached data (hash :     cairo_renderer.py:89
+                             1545267351_4166842112_2377070317)                                
+                    INFO     Animation 12 : Using cached data (hash :     cairo_renderer.py:89
+                             1545267351_3847314929_521643419)                                 
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+[11/09/25 14:59:05] INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /Introduction.mp4'                                               
+                                                                                              
+                    INFO     Rendered Introduction                                scene.py:255
+                             Played 13 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Calculus: Differentiation vs. Integration')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                            
+
+Animation 2: FadeIn(Text('Calculus is the mathematical study of continuous change.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                            
+
+Animation 4: Write(Text('It has two main branches:')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 6: FadeIn(Text('1. Differentiation')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 8: FadeIn(Text('Focuses on rates of change and slopes of curves.')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                          
+
+Animation 10: FadeIn(Text('Essentially, they are inverse operations of each other.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                            
+
+Animation 12: FadeOut(VGroup of 5 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                     
+
+	</STDERR>
+</Introduction>
+
+<DifferentiationBasics>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:59:05] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_864046885_223132457)                                  
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_1090320911)                                
+[11/09/25 14:59:06] INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_2948566440_2781629968)                                
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_2878388175)                                
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Differentiation: Measuring Change')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 2: FadeIn(Text('Differentiation helps us find the instantaneous rate of change of a function.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                 
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5 │
+│ d1093e813/video.py:83 in construct                                                         │
+│                                                                                            │
+│    80 │   │   │   y_range=[0, 9, 1],                                                       │
+│    81 │   │   │   x_length=6,                                                              │
+│    82 │   │   │   y_length=5,                                                              │
+│ ❱  83 │   │   │   axis_config={"color": BLUE_GRAY, "include_numbers": True},               │
+│    84 │   │   ).shift(UP * 0.5)                                                            │
+│    85 │   │   labels = axes.get_axis_labels(x_label="x", y_label="f(x)")                   │
+│    86 │   │   self.play(Create(axes), Create(labels))                                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+NameError: name 'BLUE_GRAY' is not defined
+
+	</STDERR>
+</DifferentiationBasics>
+
+<DifferentiationExample>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:59:06] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_1512319523_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_2962047644)                                
+[11/09/25 14:59:07] INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_939632755_4218292675)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_3032220359)                                
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Differentiation: Speed from Position')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                       
+
+Animation 2: FadeIn(Text("If we know an object's position over time, differentiation tells us its instantaneous speed.")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                                
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5 │
+│ d1093e813/video.py:155 in construct                                                        │
+│                                                                                            │
+│   152 │   │   │   y_range=[0, 25, 5],                                                      │
+│   153 │   │   │   x_length=7,                                                              │
+│   154 │   │   │   y_length=5,                                                              │
+│ ❱ 155 │   │   │   axis_config={"color": BLUE_GRAY, "include_numbers": True},               │
+│   156 │   │   │   x_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},                   │
+│   157 │   │   │   y_axis_config={"numbers_to_include": [5, 10, 15, 20, 25]},               │
+│   158 │   │   ).shift(UP * 0.5 + LEFT * 1.5)                                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+NameError: name 'BLUE_GRAY' is not defined
+
+	</STDERR>
+</DifferentiationExample>
+
+<IntegrationBasics>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:59:07] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_3279842164_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_2306684917)                                
+[11/09/25 14:59:08] INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1553593170_866837603)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_278756194)                                 
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Integration: Measuring Accumulation')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                      
+
+Animation 2: FadeIn(Text("Integration helps us find the total accumulation or the 'area under the curve'.")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                   
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5 │
+│ d1093e813/video.py:236 in construct                                                        │
+│                                                                                            │
+│   233 │   │   │   y_range=[0, 4, 1],                                                       │
+│   234 │   │   │   x_length=6,                                                              │
+│   235 │   │   │   y_length=4,                                                              │
+│ ❱ 236 │   │   │   axis_config={"color": BLUE_GRAY, "include_numbers": True},               │
+│   237 │   │   ).shift(UP * 0.5)                                                            │
+│   238 │   │   labels = axes.get_axis_labels(x_label="x", y_label="f(x)")                   │
+│   239 │   │   self.play(Create(axes), Create(labels))                                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+NameError: name 'BLUE_GRAY' is not defined
+
+	</STDERR>
+</IntegrationBasics>
+
+<IntegrationExample>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:59:08] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_2187950728_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_1534459398)                                
+[11/09/25 14:59:09] INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1087163339_2552848888)                                
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_1244866553)                                
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Integration: Position from Speed')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                   
+
+Animation 2: FadeIn(Text("If we know an object's speed over time, integration tells us its total displacement.")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                        
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5 │
+│ d1093e813/video.py:323 in construct                                                        │
+│                                                                                            │
+│   320 │   │   │   y_range=[0, 5, 1],                                                       │
+│   321 │   │   │   x_length=7,                                                              │
+│   322 │   │   │   y_length=5,                                                              │
+│ ❱ 323 │   │   │   axis_config={"color": BLUE_GRAY, "include_numbers": True},               │
+│   324 │   │   │   x_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},                   │
+│   325 │   │   │   y_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},                   │
+│   326 │   │   ).shift(UP * 0.5 + LEFT * 1.5)                                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+NameError: name 'BLUE_GRAY' is not defined
+
+	</STDERR>
+</IntegrationExample>
+
+<FundamentalTheorem>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:59:09] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_3997284488_223132457)                                 
+[11/09/25 14:59:10] INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_387927541)                                 
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_706006518_88749654)                                   
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_2127851439)                                
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_2023889091_106733519)                                 
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4166842112_2277265713)                                
+[11/09/25 14:59:11] INFO     Animation 6 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1119581216_1782027447)                                
+                    INFO     Animation 7 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_1673234037)                                
+                    INFO     Animation 8 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1650595642_546226573)                                 
+[11/09/25 14:59:12] INFO     Animation 9 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_3794933938_143253360)                                 
+                    INFO     Animation 10 : Using cached data (hash :     cairo_renderer.py:89
+                             1545267351_2935616019_74433004)                                  
+[11/09/25 14:59:13] INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /FundamentalTheorem.mp4'                                         
+                                                                                              
+                    INFO     Rendered FundamentalTheorem                          scene.py:255
+                             Played 11 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Fundamental Theorem: The Inverse Relationship')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                    
+
+Animation 2: FadeIn(Text('Differentiation:')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                          
+
+Animation 4: LaggedStart(Group), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                            
+
+Animation 6: Create(CurvedArrow), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                             
+
+Animation 8: FadeIn(Text('The Fundamental Theorem of Calculus states that differentiation and integration are inverse processes.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                                          
+
+Animation 10: FadeOut(VGroup of 8 submobjects):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                     
+
+	</STDERR>
+</FundamentalTheorem>
+

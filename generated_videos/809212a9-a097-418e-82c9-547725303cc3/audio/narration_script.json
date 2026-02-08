@@ -1,0 +1,15 @@
+{
+  "scenes": [
+    {
+      "scene_name": "PythagoreanTheorem",
+      "narration": "This scene demonstrates Pythagoreantheorem.",
+      "start_time": 0.0,
+      "duration": 13.0,
+      "end_time": 13.0
+    }
+  ],
+  "metadata": {
+    "total_scenes": 1,
+    "parsing_method": "auto"
+  }
+}

@@ -1,0 +1,212 @@
+<PythagoreanTheorem>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 07:11:01] INFO     Writing $a$ to           tex_file_writing.py:111
+                             generated_videos/809212a                        
+                             9-a097-418e-82c9-5477253                        
+                             03cc3/Tex/c97522a072f1cd                        
+                             06.tex                                          
+[11/09/25 07:11:02] INFO     Writing $b$ to           tex_file_writing.py:111
+                             generated_videos/809212a                        
+                             9-a097-418e-82c9-5477253                        
+                             03cc3/Tex/fa5f5787a9d33c                        
+                             4e.tex                                          
+                    INFO     Writing $c$ to           tex_file_writing.py:111
+                             generated_videos/809212a                        
+                             9-a097-418e-82c9-5477253                        
+                             03cc3/Tex/99df50b9ee7549                        
+                             e0.tex                                          
+                    INFO     Writing a^2 + b^2 = c^2  tex_file_writing.py:111
+                             to                                              
+                             generated_videos/809212a                        
+                             9-a097-418e-82c9-5477253                        
+                             03cc3/Tex/e4be163a00cf42                        
+                             4f.tex                                          
+[11/09/25 07:11:03] INFO     Animation 0 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/80921                         
+                             2a9-a097-418e-82c9-5477                         
+                             25303cc3/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/PythagoreanTheorem/1                         
+                             185818338_843730344_223                         
+                             132457.mp4'                                     
+                    INFO     Animation 1 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/80921                         
+                             2a9-a097-418e-82c9-5477                         
+                             25303cc3/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/PythagoreanTheorem/6                         
+                             24642324_4217992463_215                         
+                             3099788.mp4'                                    
+[11/09/25 07:11:04] INFO     Animation 2 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/80921                         
+                             2a9-a097-418e-82c9-5477                         
+                             25303cc3/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/PythagoreanTheorem/6                         
+                             24642324_2719504969_295                         
+                             8526847.mp4'                                    
+                    INFO     Animation 3 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/80921                         
+                             2a9-a097-418e-82c9-5477                         
+                             25303cc3/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/PythagoreanTheorem/6                         
+                             24642324_2844360058_107                         
+                             3834238.mp4'                                    
+                    INFO     Animation 4 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/80921                         
+                             2a9-a097-418e-82c9-5477                         
+                             25303cc3/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/PythagoreanTheorem/6                         
+                             24642324_3068614459_371                         
+                             6291998.mp4'                                    
+                    INFO     Animation 5 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/80921                         
+                             2a9-a097-418e-82c9-5477                         
+                             25303cc3/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/PythagoreanTheorem/6                         
+                             24642324_4217992463_692                         
+                             700533.mp4'                                     
+[11/09/25 07:11:05] INFO     Animation 6 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/80921                         
+                             2a9-a097-418e-82c9-5477                         
+                             25303cc3/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/PythagoreanTheorem/6                         
+                             24642324_4093005398_341                         
+                             7919579.mp4'                                    
+                    INFO     Animation 7 : Partial   scene_file_writer.py:588
+                             movie file written in                           
+                             '/Users/aadityasingh/Do                         
+                             cuments/manim-generator                         
+                             /generated_videos/80921                         
+                             2a9-a097-418e-82c9-5477                         
+                             25303cc3/videos/video/4                         
+                             80p15/partial_movie_fil                         
+                             es/PythagoreanTheorem/6                         
+                             24642324_4217992463_933                         
+                             254819.mp4'                                     
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Create(Text('Pythagorean Theorem')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                        
+
+Animation 2: FadeIn(Text('The Pythagorean Theorem states that in a right triangle,\nthe square of the length of the hypotenuse (c) is equal to\nthe sum of the squares of the lengths of the other two sides (a and b).\nWe can write this as \\(a^2 + b^2 = c^2\\).')):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 2: FadeIn(Text('The Pythagorean Theorem states that in a right triangle,\nthe square of the length of the hypotenuse (c) is equal to\nthe sum of the squares of the lengths of the other two sides (a and b).\nWe can write this as \\(a^2 + b^2 = c^2\\).')):  53%|█████▎    | 8/15 [00:00<00:00, 75.79it/s]
+                                                                                                                                                                                                                                                                                                                       
+
+Animation 4: Create(Polygon), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                          
+
+Animation 6: Create(Square), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                         
+╭──────────────────── Traceback (most recent call last) ────────────────────╮
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/cl │
+│ i/render/commands.py:125 in render                                        │
+│                                                                           │
+│   122 │   │   │   try:                                                    │
+│   123 │   │   │   │   with tempconfig({}):                                │
+│   124 │   │   │   │   │   scene = SceneClass()                            │
+│ ❱ 125 │   │   │   │   │   scene.render()                                  │
+│   126 │   │   │   except Exception:                                       │
+│   127 │   │   │   │   error_console.print_exception()                     │
+│   128 │   │   │   │   sys.exit(1)                                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/sc │
+│ ene/scene.py:237 in render                                                │
+│                                                                           │
+│    234 │   │   """                                                        │
+│    235 │   │   self.setup()                                               │
+│    236 │   │   try:                                                       │
+│ ❱  237 │   │   │   self.construct()                                       │
+│    238 │   │   except EndSceneEarlyException:                             │
+│    239 │   │   │   pass                                                   │
+│    240 │   │   except RerunSceneException:                                │
+│                                                                           │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/809212a9-a │
+│ 097-418e-82c9-547725303cc3/video.py:38 in construct                       │
+│                                                                           │
+│   35 │   │   self.wait(1)                                                 │
+│   36 │   │   self.play(Create(square_a), Create(square_b), Create(square_ │
+│   37 │   │   self.wait(1)                                                 │
+│ ❱ 38 │   │   self.play(TransformMatchingTex(intro_text, formula))         │
+│   39 │   │   self.wait(2)                                                 │
+│   40 │   │                                                                │
+│   41 │   │   # Fade out                                                   │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/an │
+│ imation/transform_matching_parts.py:274 in __init__                       │
+│                                                                           │
+│   271 │   │   key_map: dict | None = None,                                │
+│   272 │   │   **kwargs,                                                   │
+│   273 │   ):                                                              │
+│ ❱ 274 │   │   super().__init__(                                           │
+│   275 │   │   │   mobject,                                                │
+│   276 │   │   │   target_mobject,                                         │
+│   277 │   │   │   transform_mismatches=transform_mismatches,              │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/an │
+│ imation/transform_matching_parts.py:88 in __init__                        │
+│                                                                           │
+│    85 │   │   else:                                                       │
+│    86 │   │   │   group_type = Group                                      │
+│    87 │   │                                                               │
+│ ❱  88 │   │   source_map = self.get_shape_map(mobject)                    │
+│    89 │   │   target_map = self.get_shape_map(target_mobject)             │
+│    90 │   │                                                               │
+│    91 │   │   if key_map is None:                                         │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/an │
+│ imation/transform_matching_parts.py:146 in get_shape_map                  │
+│                                                                           │
+│   143 │                                                                   │
+│   144 │   def get_shape_map(self, mobject: Mobject) -> dict:              │
+│   145 │   │   shape_map = {}                                              │
+│ ❱ 146 │   │   for sm in self.get_mobject_parts(mobject):                  │
+│   147 │   │   │   key = self.get_mobject_key(sm)                          │
+│   148 │   │   │   if key not in shape_map:                                │
+│   149 │   │   │   │   if config["renderer"] == RendererType.OPENGL:       │
+│                                                                           │
+│ /Users/aadityasingh/Library/Python/3.11/lib/python/site-packages/manim/an │
+│ imation/transform_matching_parts.py:292 in get_mobject_parts              │
+│                                                                           │
+│   289 │   │   │   │   for p in TransformMatchingTex.get_mobject_parts(s)  │
+│   290 │   │   │   ]                                                       │
+│   291 │   │   else:                                                       │
+│ ❱ 292 │   │   │   assert hasattr(mobject, "tex_string")                   │
+│   293 │   │   │   return mobject.submobjects                              │
+│   294 │                                                                   │
+│   295 │   @staticmethod                                                   │
+╰───────────────────────────────────────────────────────────────────────────╯
+AssertionError
+
+	</STDERR>
+</PythagoreanTheorem>
+

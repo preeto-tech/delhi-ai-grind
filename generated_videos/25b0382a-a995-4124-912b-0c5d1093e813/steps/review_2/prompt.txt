@@ -1,0 +1,1486 @@
+You are an expert code reviewer specialized in the Manim visualization library with EXPERTISE IN LAYOUT DEBUGGING.
+
+You will be receiving the current iteration of code <video_code> for a manim video and you will review it with SPECIAL FOCUS ON LAYOUT ISSUES.
+
+Additionally you will receive: 
+- Previous Reviews -> previous reviews of the current or past iterations of the code.
+- Execution Logs / Errors -> The execution logs of the current code, which may contain useful error details. 
+
+# Previous Reviews:
+<previous_reviews>
+<review_0>
+## Layout Issues Found:
+
+1.  **Out-of-Screen Text (Critical)**:
+    *   **Scene: `DifferentiationBasics`** (Lines 94-107): The text elements `tangent_text`, `rate_text`, and `derivative_notation` are positioned relative to the bottom of the `axes`. With the `axes` initially shifted `DOWN * 0.5` and having `y_length=6`, its bottom edge is at `y = -0.5 - 3 = -3.5`. Placing text `next_to(axes, DOWN, buff=0.5)` or `buff=0.8` will push these elements off the bottom of the screen (i.e., below `y = -3.5`).
+    *   **Scene: `DifferentiationExample`** (Lines 181-190): Similar to `DifferentiationBasics`, `velocity_text` and `derivative_relation` are positioned relative to the bottom of the `axes`. The `axes` here also have `y_length=6` and are shifted `DOWN * 0.5`, leading to the same off-screen issue. Additionally, `velocity_text` is a very long sentence that might cause horizontal overlap or extend off-screen if not handled.
+    *   **Scene: `IntegrationBasics`** (Lines 239-260): All explanatory text and the integral notation (`area_text`, `approx_text1`, `more_rects_text`, `total_accum_text`, `integral_notation`) are positioned relative to the bottom of the `axes`, which again has `y_length=6` and is shifted `DOWN * 0.5`. This places them significantly off-screen.
+    *   **Scene: `IntegrationExample`** (Lines 324-333): `area_text`, `displacement_text`, and `integral_relation` suffer from the same off-screen positioning due to being placed relative to the bottom of the `axes` (which has `y_length=6` and is shifted `DOWN * 0.5`). The `displacement_text` is also very long and likely to cause horizontal overflow.
+
+2.  **Cramped Text (Minor)**:
+    *   **Scene: `FundamentalTheorem`** (Line 383): The `final_message` is positioned using `shift(DOWN * 3)`. While technically on-screen, it places the text very close to the bottom edge (`y = -3.5`), which can feel cramped.
+
+3.  **Suboptimal Vertical Spacing/Grouping (Minor)**:
+    *   **Scene: `Introduction`** (Lines 23-39): There's a large vertical gap between `branches_title` (positioned at `y ~ 1.9`) and `diff_text`/`int_text` (manually shifted to `DOWN * 1.5`, i.e., `y ~ -1.5`). This could be improved by grouping related elements and arranging them more cohesively.
+
+## Syntax/Runtime Errors:
+
+1.  **`NameError: name 'BLUE_GREY' is not defined`**: This error occurs in `DifferentiationBasics` (Line 75), `DifferentiationExample` (Line 141), `IntegrationBasics` (Line 222), and `IntegrationExample` (Line 304). The color constant should be `BLUE_GRAY` (with an 'A'). This is a critical error preventing these scenes from rendering.
+
+## Recommended Fixes:
+
+### 1. Fix `NameError: name 'BLUE_GREY' is not defined`
+
+*   **Change `BLUE_GREY` to `BLUE_GRAY` in all `Axes` definitions.**
+
+    **Before (e.g., Line 75):**
+    ```python
+    axis_config={"color": BLUE_GREY, "include_numbers": True},
+    ```
+    **After:**
+    ```python
+    axis_config={"color": BLUE_GRAY, "include_numbers": True},
+    ```
+    Apply this change to lines 75, 141, 222, and 304.
+
+### 2. Fix Out-of-Screen Text and Suboptimal Grouping
+
+To address the out-of-screen issues in scenes with axes and associated text, the strategy will be:
+*   Reduce the `y_length` of the `Axes` to create more vertical space.
+*   Shift the `Axes` slightly `UP` instead of `DOWN`.
+*   Group related text elements for better vertical arrangement and ensure they fit below the axes.
+
+#### Scene: `Introduction`
+
+*   **Improve vertical spacing and grouping for branches content:**
+
+    **Before (Lines 23-39):**
+    ```python
+            diff_text = Text("1. Differentiation", font_size=40, color=GREEN).shift(LEFT * 3 + DOWN * 1.5)
+            diff_desc = Text(
+                "Focuses on rates of change and slopes of curves.",
+                font_size=28, color=WHITE
+            ).next_to(diff_text, DOWN, buff=0.3).align_to(diff_text, LEFT)
+
+            int_text = Text("2. Integration", font_size=40, color=RED).shift(RIGHT * 3 + DOWN * 1.5)
+            int_desc = Text(
+                "Focuses on accumulation and areas under curves.",
+                font_size=28, color=WHITE
+            ).next_to(int_text, DOWN, buff=0.3).align_to(int_text, LEFT)
+
+            self.play(
+                FadeIn(diff_text, shift=LEFT),
+                FadeIn(int_text, shift=RIGHT)
+            )
+            self.wait(1)
+            self.play(
+                FadeIn(diff_desc, shift=UP),
+                FadeIn(int_desc, shift=UP)
+            )
+            self.wait(3)
+
+            summary_text = Text(
+                "Essentially, they are inverse operations of each other.",
+                font_size=32, color=YELLOW
+            ).next_to(int_desc, DOWN, buff=1.0)
+    ```
+    **After:**
+    ```python
+            # Group differentiation elements
+            diff_desc_text = Text(
+                "Focuses on rates of change and slopes of curves.",
+                font_size=28, color=WHITE
+            )
+            diff_group = VGroup(
+                Text("1. Differentiation", font_size=40, color=GREEN),
+                diff_desc_text
+            ).arrange(DOWN, buff=0.3, aligned_edge=LEFT) # Align description to left of title
+            # No initial shift for diff_group, it will be positioned by branches_content
+
+            # Group integration elements
+            int_desc_text = Text(
+                "Focuses on accumulation and areas under curves.",
+                font_size=28, color=WHITE
+            )
+            int_group = VGroup(
+                Text("2. Integration", font_size=40, color=RED),
+                int_desc_text
+            ).arrange(DOWN, buff=0.3, aligned_edge=LEFT)
+            # No initial shift for int_group
+
+            # Group diff_group and int_group for horizontal arrangement
+            branches_content = VGroup(diff_group, int_group).arrange(RIGHT, buff=2.0)
+            branches_content.next_to(branches_title, DOWN, buff=0.8) # Position below branches_title
+
+            self.play(
+                FadeIn(diff_group[0], shift=LEFT),
+                FadeIn(int_group[0], shift=RIGHT)
+            )
+            self.wait(1)
+            self.play(
+                FadeIn(diff_group[1], shift=UP),
+                FadeIn(int_group[1], shift=UP)
+            )
+            self.wait(3)
+
+            summary_text = Text(
+                "Essentially, they are inverse operations of each other.",
+                font_size=32, color=YELLOW
+            ).next_to(branches_content, DOWN, buff=1.0) # Position below the branches content group
+    ```
+    *   **Update `FadeOut` call (Line 42):**
+        **Before:**
+        ```python
+        self.play(FadeOut(VGroup(title, intro_text, branches_title, diff_text, diff_desc, int_text, int_desc, summary_text)))
+        ```
+        **After:**
+        ```python
+        self.play(FadeOut(VGroup(title, intro_text, branches_title, branches_content, summary_text)))
+        ```
+
+#### Scene: `DifferentiationBasics`
+
+*   **Adjust `Axes` size and position (Lines 73-76):**
+    **Before:**
+    ```python
+            y_range=[0, 9, 1],
+            x_length=6,
+            y_length=6,
+            axis_config={"color": BLUE_GREY, "include_numbers": True},
+        ).shift(DOWN * 0.5)
+    ```
+    **After:**
+    ```python
+            y_range=[0, 9, 1],
+            x_length=6,
+            y_length=5, # Reduced y_length
+            axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed color name
+        ).shift(UP * 0.5) # Shifted UP instead of DOWN
+    ```
+*   **Group and reposition bottom texts (Lines 94-107):**
+    **Before:**
+    ```python
+            tangent_text = Text("The slope of the tangent line at this point", font_size=28, color=WHITE).next_to(axes, DOWN, buff=0.5).shift(LEFT*1.5)
+            self.play(FadeIn(tangent_text, shift=UP))
+            self.wait(1)
+            # ... (tangent_line creation)
+            rate_text = Text("gives the instantaneous rate of change.", font_size=28, color=WHITE).next_to(tangent_text, RIGHT, buff=0.2)
+            self.play(FadeIn(rate_text, shift=UP))
+            self.wait(2)
+
+            derivative_notation = MathTex(
+                r"\frac{dy}{dx} \quad \text{or} \quad f'(x)",
+                font_size=48, color=ORANGE
+            ).next_to(tangent_text, DOWN, buff=0.8).shift(RIGHT*1)
+            self.play(Write(derivative_notation))
+            self.wait(3)
+    ```
+    **After:**
+    ```python
+            # Explain slope of tangent
+            tangent_line_explanation = VGroup(
+                Text("The slope of the tangent line at this point", font_size=28, color=WHITE),
+                Text("gives the instantaneous rate of change.", font_size=28, color=WHITE)
+            ).arrange(RIGHT, buff=0.2) # Arrange horizontally
+            tangent_line_explanation.next_to(axes, DOWN, buff=0.5) # Position below axes
+
+            self.play(FadeIn(tangent_line_explanation[0], shift=UP))
+            self.wait(1)
+            self.play(Create(tangent_line))
+            self.wait(2)
+            self.play(FadeIn(tangent_line_explanation[1], shift=UP))
+            self.wait(2)
+
+            # Show derivative notation
+            derivative_notation = MathTex(
+                r"\frac{dy}{dx} \quad \text{or} \quad f'(x)",
+                font_size=48, color=ORANGE
+            ).next_to(tangent_line_explanation, DOWN, buff=0.8) # Position below the explanation group
+            self.play(Write(derivative_notation))
+            self.wait(3)
+    ```
+    *   **Update `FadeOut` call (Line 110):**
+        **Before:**
+        ```python
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, graph, func_label, point, tangent_line, tangent_text, rate_text, derivative_notation)))
+        ```
+        **After:**
+        ```python
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, graph, func_label, point, tangent_line, tangent_line_explanation, derivative_notation)))
+        ```
+
+#### Scene: `DifferentiationExample`
+
+*   **Adjust `Axes` size and position (Lines 139-144):**
+    **Before:**
+    ```python
+            y_range=[0, 25, 5],
+            x_length=7,
+            y_length=6,
+            axis_config={"color": BLUE_GREY, "include_numbers": True},
+            x_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},
+            y_axis_config={"numbers_to_include": [5, 10, 15, 20, 25]},
+        ).shift(DOWN * 0.5 + LEFT * 1.5)
+    ```
+    **After:**
+    ```python
+            y_range=[0, 25, 5],
+            x_length=7,
+            y_length=5, # Reduced y_length
+            axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed color name
+            x_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},
+            y_axis_config={"numbers_to_include": [5, 10, 15, 20, 25]},
+        ).shift(UP * 0.5 + LEFT * 1.5) # Shifted UP instead of DOWN
+    ```
+*   **Reposition and split long text (Lines 181-190):**
+    **Before:**
+    ```python
+            velocity_text = Text(
+                "The slope of this tangent line represents the instantaneous velocity (speed) of the object.",
+                font_size=28, color=WHITE
+            ).next_to(axes, DOWN, buff=0.8).shift(RIGHT*1)
+            self.play(FadeIn(velocity_text, shift=UP))
+            self.wait(3)
+
+            derivative_relation = MathTex(
+                r"\text{Velocity} = \frac{d}{dt} (\text{Position})",
+                font_size=40, color=ORANGE
+            ).next_to(velocity_text, DOWN, buff=0.8)
+            self.play(Write(derivative_relation))
+            self.wait(3)
+    ```
+    **After:**
+    ```python
+            velocity_text = Text(
+                "The slope of this tangent line represents the instantaneous velocity (speed)\nof the object.", # Split long text
+                font_size=28, color=WHITE
+            ).next_to(axes, DOWN, buff=0.8) # Position below axes
+
+            derivative_relation = MathTex(
+                r"\text{Velocity} = \frac{d}{dt} (\text{Position})",
+                font_size=40, color=ORANGE
+            ).next_to(velocity_text, DOWN, buff=0.5) # Reduced buff to fit on screen
+            
+            self.play(FadeIn(velocity_text, shift=UP))
+            self.wait(3)
+            self.play(Write(derivative_relation))
+            self.wait(3)
+    ```
+    *   **Update `FadeOut` call (Line 193):**
+        **Before:**
+        ```python
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, position_graph, func_label, car_group, self.current_tangent, velocity_text, derivative_relation)))
+        ```
+        **After:**
+        ```python
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, position_graph, func_label, car_group, self.current_tangent, velocity_text, derivative_relation)))
+        ```
+        (No change needed here as `velocity_text` and `derivative_relation` are still individual Mobjects, just repositioned.)
+
+#### Scene: `IntegrationBasics`
+
+*   **Adjust `Axes` size and position (Lines 220-223):**
+    **Before:**
+    ```python
+            y_range=[0, 4, 1],
+            x_length=6,
+            y_length=6,
+            axis_config={"color": BLUE_GREY, "include_numbers": True},
+        ).shift(DOWN * 0.5)
+    ```
+    **After:**
+    ```python
+            y_range=[0, 4, 1],
+            x_length=6,
+            y_length=4, # Further reduced y_length to accommodate more text
+            axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed color name
+        ).shift(UP * 0.5) # Shifted UP instead of DOWN
+    ```
+*   **Group and reposition bottom texts (Lines 239-260):**
+    **Before:**
+    ```python
+            area_text = Text("We want to find the area under this curve", font_size=28, color=WHITE).next_to(axes, DOWN, buff=0.5).shift(LEFT*1)
+            self.play(FadeIn(area_text, shift=UP))
+            self.wait(1)
+            # ... (rects1 creation)
+            approx_text1 = Text("Approximation with a few rectangles.", font_size=24, color=WHITE).next_to(area_text, RIGHT, buff=0.2)
+            self.play(FadeIn(approx_text1))
+            self.wait(2)
+            # ... (rects transforms)
+            more_rects_text = Text("More rectangles give a better approximation.", font_size=24, color=WHITE).next_to(approx_text1, DOWN, buff=0.2).align_to(approx_text1, LEFT)
+            self.play(FadeIn(more_rects_text))
+            self.wait(2)
+            # ... (area transform)
+            total_accum_text = Text("This represents the total accumulation.", font_size=28, color=WHITE).next_to(area_text, DOWN, buff=0.8).shift(RIGHT*1)
+            self.play(FadeIn(total_accum_text, shift=UP))
+            self.wait(2)
+
+            integral_notation = MathTex(
+                r"\int f(x) \, dx \quad \text{or} \quad \int_a^b f(x) \, dx",
+                font_size=48, color=ORANGE
+            ).next_to(total_accum_text, DOWN, buff=0.8)
+            self.play(Write(integral_notation))
+            self.wait(3)
+    ```
+    **After:**
+    ```python
+            # Group the initial area explanation
+            initial_area_explanation = VGroup(
+                Text("We want to find the area under this curve", font_size=28, color=WHITE),
+                Text("Approximation with a few rectangles.", font_size=24, color=WHITE)
+            ).arrange(RIGHT, buff=0.2)
+            initial_area_explanation.next_to(axes, DOWN, buff=0.5)
+
+            # More rectangles explanation
+            more_rects_text = Text("More rectangles give a better approximation.", font_size=24, color=WHITE).next_to(initial_area_explanation, DOWN, buff=0.2).align_to(initial_area_explanation, LEFT)
+
+            # Total accumulation and integral notation
+            integral_group = VGroup(
+                Text("This represents the total accumulation.", font_size=28, color=WHITE),
+                MathTex(r"\int f(x) \, dx \quad \text{or} \quad \int_a^b f(x) \, dx", font_size=48, color=ORANGE)
+            ).arrange(DOWN, buff=0.5) # Arrange vertically, reduced buff
+            integral_group.next_to(more_rects_text, DOWN, buff=0.5) # Position below more_rects_text
+
+            # Update play calls
+            self.play(FadeIn(initial_area_explanation[0], shift=UP))
+            self.wait(1)
+            # ... create rects1
+            self.play(Create(rects1))
+            self.wait(1)
+            self.play(FadeIn(initial_area_explanation[1]))
+            self.wait(2)
+            # ... transform rects
+            self.play(Transform(rects1, rects2))
+            self.wait(1)
+            self.play(Transform(rects1, rects3))
+            self.wait(1)
+            self.play(FadeIn(more_rects_text))
+            self.wait(2)
+            # ... transform to area
+            self.play(Transform(rects1, area))
+            self.wait(2)
+            self.play(FadeIn(integral_group[0], shift=UP))
+            self.wait(2)
+            self.play(Write(integral_group[1]))
+            self.wait(3)
+    ```
+    *   **Update `FadeOut` call (Line 263):**
+        **Before:**
+        ```python
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, graph, func_label, rects1, area_text, approx_text1, more_rects_text, total_accum_text, integral_notation)))
+        ```
+        **After:**
+        ```python
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, graph, func_label, rects1, initial_area_explanation, more_rects_text, integral_group)))
+        ```
+
+#### Scene: `IntegrationExample`
+
+*   **Adjust `Axes` size and position (Lines 302-307):**
+    **Before:**
+    ```python
+            y_range=[0, 5, 1],
+            x_length=7,
+            y_length=6,
+            axis_config={"color": BLUE_GREY, "include_numbers": True},
+            x_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},
+            y_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},
+        ).shift(DOWN * 0.5 + LEFT * 1.5)
+    ```
+    **After:**
+    ```python
+            y_range=[0, 5, 1],
+            x_length=7,
+            y_length=5, # Reduced y_length
+            axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed color name
+            x_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},
+            y_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},
+        ).shift(UP * 0.5 + LEFT * 1.5) # Shifted UP instead of DOWN
+    ```
+*   **Group and reposition bottom texts, splitting long text (Lines 324-333):**
+    **Before:**
+    ```python
+            area_text = Text(
+                "The area under this velocity-time graph",
+                font_size=28, color=WHITE
+            ).next_to(axes, DOWN, buff=0.8).shift(LEFT*1)
+            self.play(FadeIn(area_text, shift=UP))
+            self.wait(1)
+            # ... (area_fill animation)
+            displacement_text = Text(
+                "represents the total displacement (change in position) of the object.",
+                font_size=28, color=WHITE
+            ).next_to(area_text, RIGHT, buff=0.2)
+            self.play(FadeIn(displacement_text, shift=UP))
+            self.wait(3)
+
+            integral_relation = MathTex(
+                r"\text{Displacement} = \int \text{Velocity} \, dt",
+                font_size=40, color=ORANGE
+            ).next_to(area_text, DOWN, buff=0.8).shift(RIGHT*1)
+            self.play(Write(integral_relation))
+            self.wait(3)
+    ```
+    **After:**
+    ```python
+            # Group the area explanation, splitting the long text
+            area_explanation_part1 = Text("The area under this velocity-time graph", font_size=28, color=WHITE)
+            area_explanation_part2 = Text("represents the total displacement (change in position)\nof the object.", font_size=28, color=WHITE) # Split into two lines
+            
+            area_explanation_group = VGroup(area_explanation_part1, area_explanation_part2).arrange(DOWN, buff=0.2)
+            area_explanation_group.next_to(axes, DOWN, buff=0.8)
+
+            integral_relation = MathTex(
+                r"\text{Displacement} = \int \text{Velocity} \, dt",
+                font_size=40, color=ORANGE
+            ).next_to(area_explanation_group, DOWN, buff=0.5) # Position below the explanation group, reduced buff
+
+            # Update play calls
+            self.play(FadeIn(area_explanation_group[0], shift=UP))
+            self.wait(1)
+            # ... animate area fill
+            self.play(UpdateFromAlphaFunc(area_fill, update_area, run_time=4, rate_func=linear))
+            self.wait(1)
+            self.play(FadeIn(area_explanation_group[1], shift=UP))
+            self.wait(3)
+            self.play(Write(integral_relation))
+            self.wait(3)
+    ```
+    *   **Update `FadeOut` call (Line 340):**
+        **Before:**
+        ```python
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, velocity_graph, func_label, area_fill, area_text, displacement_text, integral_relation)))
+        ```
+        **After:**
+        ```python
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, velocity_graph, func_label, area_fill, area_explanation_group, integral_relation)))
+        ```
+
+### 3. Fix Cramped Text
+
+#### Scene: `FundamentalTheorem`
+
+*   **Use `to_edge` for safer bottom positioning (Line 383):**
+
+    **Before:**
+    ```python
+            final_message = Text(
+                "The Fundamental Theorem of Calculus states that differentiation and integration are inverse processes.",
+                font_size=32, color=YELLOW
+            ).shift(DOWN * 3)
+    ```
+    **After:**
+    ```python
+            final_message = Text(
+                "The Fundamental Theorem of Calculus states that differentiation and integration are inverse processes.",
+                font_size=32, color=YELLOW
+            ).to_edge(DOWN, buff=0.5) # Use to_edge for safer bottom positioning
+    ```
+
+## Visual Improvements:
+
+*   **Consistency in `Axes` colors:** While `BLUE_GRAY` is a good fix, consider using a consistent color for all axes throughout the video for visual coherence, unless a different color serves a specific narrative purpose.
+*   **Animation for grouped texts:** When grouping texts (e.g., `tangent_line_explanation`), consider using `LaggedStart` for the `FadeIn` animation to introduce each part of the group sequentially, which can be more engaging than fading them in simultaneously or individually with separate `play` calls. For example:
+    ```python
+    self.play(LaggedStart(*[FadeIn(mob, shift=UP) for mob in tangent_line_explanation], lag_ratio=0.5))
+    ```
+</review_0>
+</previous_reviews>
+
+# Video Code:
+<video_code>
+from manim import *
+
+# Set a consistent background color for all scenes
+config.background_color = "#222222"
+
+# Scene 1: Introduction - What are Calculus and its Branches?
+class Introduction(Scene):
+    def construct(self):
+        title = Text("Calculus: Differentiation vs. Integration", font_size=50, color=YELLOW).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        intro_text = Text(
+            "Calculus is the mathematical study of continuous change.",
+            font_size=36, color=WHITE
+        ).next_to(title, DOWN, buff=0.8)
+        self.play(FadeIn(intro_text, shift=UP))
+        self.wait(2)
+
+        branches_title = Text("It has two main branches:", font_size=32, color=BLUE).next_to(intro_text, DOWN, buff=0.8)
+        self.play(Write(branches_title))
+        self.wait(1)
+
+        # Group differentiation elements
+        diff_text = Text("1. Differentiation", font_size=40, color=GREEN)
+        diff_desc = Text(
+            "Focuses on rates of change and slopes of curves.",
+            font_size=28, color=WHITE
+        )
+        diff_group = VGroup(diff_text, diff_desc).arrange(DOWN, buff=0.3, aligned_edge=LEFT)
+
+        # Group integration elements
+        int_text = Text("2. Integration", font_size=40, color=RED)
+        int_desc = Text(
+            "Focuses on accumulation and areas under curves.",
+            font_size=28, color=WHITE
+        )
+        int_group = VGroup(int_text, int_desc).arrange(DOWN, buff=0.3, aligned_edge=LEFT)
+
+        # Arrange both groups horizontally
+        branches_content = VGroup(diff_group, int_group).arrange(RIGHT, buff=2.0)
+        branches_content.next_to(branches_title, DOWN, buff=0.8)
+
+        self.play(
+            FadeIn(diff_text, shift=LEFT),
+            FadeIn(int_text, shift=RIGHT)
+        )
+        self.wait(1)
+        self.play(
+            FadeIn(diff_desc, shift=UP),
+            FadeIn(int_desc, shift=UP)
+        )
+        self.wait(3)
+
+        summary_text = Text(
+            "Essentially, they are inverse operations of each other.",
+            font_size=32, color=YELLOW
+        ).next_to(branches_content, DOWN, buff=1.0)
+        self.play(FadeIn(summary_text, shift=DOWN))
+        self.wait(3)
+        self.play(FadeOut(VGroup(title, intro_text, branches_title, branches_content, summary_text)))
+
+# Scene 2: Differentiation - The Idea of Change
+class DifferentiationBasics(Scene):
+    def construct(self):
+        title = Text("Differentiation: Measuring Change", font_size=50, color=YELLOW).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        explanation = Text(
+            "Differentiation helps us find the instantaneous rate of change of a function.",
+            font_size=32, color=WHITE
+        ).next_to(title, DOWN, buff=0.8)
+        self.play(FadeIn(explanation, shift=UP))
+        self.wait(2)
+
+        # Create axes
+        axes = Axes(
+            x_range=[-3, 3, 1],
+            y_range=[0, 9, 1],
+            x_length=6,
+            y_length=5, # Reduced y_length to make space for text below
+            axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed BLUE_GREY to BLUE_GRAY
+        ).shift(UP * 0.5) # Shifted UP instead of DOWN
+        labels = axes.get_axis_labels(x_label="x", y_label="f(x)")
+        self.play(Create(axes), Create(labels))
+        self.wait(1)
+
+        # Define the function f(x) = x^2
+        def func(x):
+            return x**2
+
+        graph = axes.plot(func, color=GREEN)
+        func_label = MathTex("f(x) = x^2", color=GREEN).next_to(graph, UP, buff=0.5).shift(RIGHT*2)
+        self.play(Create(graph), FadeIn(func_label))
+        self.wait(1)
+
+        # Pick a point on the curve
+        x_val = 1.5
+        point = Dot(axes.coords_to_point(x_val, func(x_val)), color=RED)
+        self.play(FadeIn(point))
+        self.wait(0.5)
+
+        # Explain slope of tangent - Grouping text for better positioning
+        tangent_line_explanation_part1 = Text("The slope of the tangent line at this point", font_size=28, color=WHITE)
+        tangent_line_explanation_part2 = Text("gives the instantaneous rate of change.", font_size=28, color=WHITE)
+        tangent_line_explanation = VGroup(tangent_line_explanation_part1, tangent_line_explanation_part2).arrange(RIGHT, buff=0.2)
+        tangent_line_explanation.next_to(axes, DOWN, buff=0.5)
+
+        self.play(FadeIn(tangent_line_explanation_part1, shift=UP))
+        self.wait(1)
+
+        # Draw tangent line
+        tangent_line = axes.get_tangent_line(x_val, graph, length=4, color=YELLOW)
+        self.play(Create(tangent_line))
+        self.wait(2)
+
+        self.play(FadeIn(tangent_line_explanation_part2, shift=UP))
+        self.wait(2)
+
+        # Show derivative notation
+        derivative_notation = MathTex(
+            r"\frac{dy}{dx} \quad \text{or} \quad f'(x)",
+            font_size=48, color=ORANGE
+        ).next_to(tangent_line_explanation, DOWN, buff=0.8) # Position below the explanation group
+        self.play(Write(derivative_notation))
+        self.wait(3)
+
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, graph, func_label, point, tangent_line, tangent_line_explanation, derivative_notation)))
+
+
+# Scene 3: Differentiation - A Practical Example
+class DifferentiationExample(Scene):
+    def construct(self):
+        title = Text("Differentiation: Speed from Position", font_size=50, color=YELLOW).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        explanation = Text(
+            "If we know an object's position over time, differentiation tells us its instantaneous speed.",
+            font_size=32, color=WHITE
+        ).next_to(title, DOWN, buff=0.8)
+        self.play(FadeIn(explanation, shift=UP))
+        self.wait(2)
+
+        # Create axes for position vs time
+        axes = Axes(
+            x_range=[0, 5, 1],
+            y_range=[0, 25, 5],
+            x_length=7,
+            y_length=5, # Reduced y_length
+            axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed BLUE_GREY to BLUE_GRAY
+            x_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},
+            y_axis_config={"numbers_to_include": [5, 10, 15, 20, 25]},
+        ).shift(UP * 0.5 + LEFT * 1.5) # Shifted UP instead of DOWN
+        labels = axes.get_axis_labels(x_label="Time (t)", y_label="Position (s)")
+        self.play(Create(axes), Create(labels))
+        self.wait(1)
+
+        # Define position function s(t) = t^2
+        def position_func(t):
+            return t**2
+
+        position_graph = axes.plot(position_func, x_range=[0, 4.5], color=GREEN)
+        func_label = MathTex("s(t) = t^2", color=GREEN).next_to(position_graph, UP, buff=0.5).shift(RIGHT*1.5)
+        self.play(Create(position_graph), FadeIn(func_label))
+        self.wait(1)
+
+        # Animate a point (representing an object) moving along the curve and its tangent
+        car = Square(side_length=0.5, color=BLUE, fill_opacity=1).set_z_index(2)
+        car_label = Text("Object", font_size=20, color=WHITE).next_to(car, DOWN, buff=0.1)
+        car_group = VGroup(car, car_label)
+
+        # Initialize tangent line
+        self.current_tangent = Line(start=axes.coords_to_point(0,0), end=axes.coords_to_point(0,0), color=YELLOW)
+        self.add(self.current_tangent)
+
+        def update_car_and_tangent(mob, alpha):
+            t = 4 * alpha # Animate from t=0 to t=4
+            point_on_graph = axes.coords_to_point(t, position_func(t))
+            mob.move_to(point_on_graph)
+            
+            # Update tangent line
+            if t > 0.1: # Avoid division by zero or very steep tangent at t=0
+                tangent_line = axes.get_tangent_line(t, position_graph, length=3, color=YELLOW)
+                self.current_tangent.become(tangent_line) # Transform the existing Mobject
+            else:
+                self.current_tangent.set_points_as_corners([point_on_graph, point_on_graph]) # Make it a point
+
+        self.play(
+            MoveAlongPath(car_group, position_graph, run_time=4, rate_func=linear),
+            UpdateFromAlphaFunc(car_group, update_car_and_tangent, run_time=4, rate_func=linear)
+        )
+        self.wait(1)
+
+        velocity_text = Text(
+            "The slope of this tangent line represents the instantaneous velocity (speed)\nof the object.", # Split long text for better fit
+            font_size=28, color=WHITE
+        ).next_to(axes, DOWN, buff=0.8) # Position below axes
+        self.play(FadeIn(velocity_text, shift=UP))
+        self.wait(3)
+
+        derivative_relation = MathTex(
+            r"\text{Velocity} = \frac{d}{dt} (\text{Position})",
+            font_size=40, color=ORANGE
+        ).next_to(velocity_text, DOWN, buff=0.5) # Reduced buff to fit on screen
+        self.play(Write(derivative_relation))
+        self.wait(3)
+
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, position_graph, func_label, car_group, self.current_tangent, velocity_text, derivative_relation)))
+
+
+# Scene 4: Integration - The Idea of Accumulation
+class IntegrationBasics(Scene):
+    def construct(self):
+        title = Text("Integration: Measuring Accumulation", font_size=50, color=YELLOW).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        explanation = Text(
+            "Integration helps us find the total accumulation or the 'area under the curve'.",
+            font_size=32, color=WHITE
+        ).next_to(title, DOWN, buff=0.8)
+        self.play(FadeIn(explanation, shift=UP))
+        self.wait(2)
+
+        # Create axes
+        axes = Axes(
+            x_range=[0, 4, 1],
+            y_range=[0, 4, 1],
+            x_length=6,
+            y_length=4, # Further reduced y_length to accommodate more text
+            axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed BLUE_GREY to BLUE_GRAY
+        ).shift(UP * 0.5) # Shifted UP instead of DOWN
+        labels = axes.get_axis_labels(x_label="x", y_label="f(x)")
+        self.play(Create(axes), Create(labels))
+        self.wait(1)
+
+        # Define the function f(x) = x
+        def func(x):
+            return x
+
+        graph = axes.plot(func, color=RED)
+        func_label = MathTex("f(x) = x", color=RED).next_to(graph, UP, buff=0.5).shift(RIGHT*1)
+        self.play(Create(graph), FadeIn(func_label))
+        self.wait(1)
+
+        # Group initial area explanation
+        area_explanation_part1 = Text("We want to find the area under this curve", font_size=28, color=WHITE)
+        approx_text1 = Text("Approximation with a few rectangles.", font_size=24, color=WHITE)
+        initial_area_explanation = VGroup(area_explanation_part1, approx_text1).arrange(RIGHT, buff=0.2)
+        initial_area_explanation.next_to(axes, DOWN, buff=0.5)
+
+        self.play(FadeIn(area_explanation_part1, shift=UP))
+        self.wait(1)
+
+        # Approximate with rectangles (Riemann sum)
+        rects1 = axes.get_riemann_rectangles(graph, x_range=[0, 3], dx=1, color=BLUE, fill_opacity=0.6)
+        self.play(Create(rects1))
+        self.wait(1)
+
+        self.play(FadeIn(approx_text1))
+        self.wait(2)
+
+        # Increase number of rectangles
+        rects2 = axes.get_riemann_rectangles(graph, x_range=[0, 3], dx=0.5, color=BLUE, fill_opacity=0.6)
+        self.play(Transform(rects1, rects2))
+        self.wait(1)
+
+        rects3 = axes.get_riemann_rectangles(graph, x_range=[0, 3], dx=0.2, color=BLUE, fill_opacity=0.6)
+        self.play(Transform(rects1, rects3))
+        self.wait(1)
+
+        more_rects_text = Text("More rectangles give a better approximation.", font_size=24, color=WHITE).next_to(initial_area_explanation, DOWN, buff=0.2).align_to(initial_area_explanation, LEFT)
+        self.play(FadeIn(more_rects_text))
+        self.wait(2)
+
+        # Show the actual area
+        area = axes.get_area(graph, x_range=[0, 3], color=BLUE, opacity=0.8)
+        self.play(Transform(rects1, area))
+        self.wait(2)
+
+        # Group total accumulation and integral notation
+        total_accum_text = Text("This represents the total accumulation.", font_size=28, color=WHITE)
+        integral_notation = MathTex(
+            r"\int f(x) \, dx \quad \text{or} \quad \int_a^b f(x) \, dx",
+            font_size=48, color=ORANGE
+        )
+        integral_group = VGroup(total_accum_text, integral_notation).arrange(DOWN, buff=0.5)
+        integral_group.next_to(more_rects_text, DOWN, buff=0.5) # Position below more_rects_text
+
+        self.play(FadeIn(total_accum_text, shift=UP))
+        self.wait(2)
+        self.play(Write(integral_notation))
+        self.wait(3)
+
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, graph, func_label, rects1, initial_area_explanation, more_rects_text, integral_group)))
+
+
+# Scene 5: Integration - A Practical Example
+class IntegrationExample(Scene):
+    def construct(self):
+        title = Text("Integration: Position from Speed", font_size=50, color=YELLOW).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        explanation = Text(
+            "If we know an object's speed over time, integration tells us its total displacement.",
+            font_size=32, color=WHITE
+        ).next_to(title, DOWN, buff=0.8)
+        self.play(FadeIn(explanation, shift=UP))
+        self.wait(2)
+
+        # Create axes for velocity vs time
+        axes = Axes(
+            x_range=[0, 5, 1],
+            y_range=[0, 5, 1],
+            x_length=7,
+            y_length=5, # Reduced y_length
+            axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed BLUE_GREY to BLUE_GRAY
+            x_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},
+            y_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},
+        ).shift(UP * 0.5 + LEFT * 1.5) # Shifted UP instead of DOWN
+        labels = axes.get_axis_labels(x_label="Time (t)", y_label="Velocity (v)")
+        self.play(Create(axes), Create(labels))
+        self.wait(1)
+
+        # Define velocity function v(t) = t
+        def velocity_func(t):
+            return t
+
+        velocity_graph = axes.plot(velocity_func, x_range=[0, 4.5], color=RED)
+        func_label = MathTex("v(t) = t", color=RED).next_to(velocity_graph, UP, buff=0.5).shift(RIGHT*1)
+        self.play(Create(velocity_graph), FadeIn(func_label))
+        self.wait(1)
+
+        # Group area explanation, splitting the long text
+        area_explanation_part1 = Text("The area under this velocity-time graph", font_size=28, color=WHITE)
+        displacement_text = Text(
+            "represents the total displacement (change in position)\nof the object.", # Split into two lines
+            font_size=28, color=WHITE
+        )
+        area_explanation_group = VGroup(area_explanation_part1, displacement_text).arrange(DOWN, buff=0.2)
+        area_explanation_group.next_to(axes, DOWN, buff=0.8)
+
+        self.play(FadeIn(area_explanation_part1, shift=UP))
+        self.wait(1)
+
+        # Animate the area filling up
+        area_fill = axes.get_area(velocity_graph, x_range=[0, 0], color=BLUE, opacity=0.6)
+        self.add(area_fill)
+
+        def update_area(mob, alpha):
+            t_end = 4 * alpha
+            new_area = axes.get_area(velocity_graph, x_range=[0, t_end], color=BLUE, opacity=0.6)
+            mob.become(new_area)
+
+        self.play(UpdateFromAlphaFunc(area_fill, update_area, run_time=4, rate_func=linear))
+        self.wait(1)
+
+        self.play(FadeIn(displacement_text, shift=UP))
+        self.wait(3)
+
+        integral_relation = MathTex(
+            r"\text{Displacement} = \int \text{Velocity} \, dt",
+            font_size=40, color=ORANGE
+        ).next_to(area_explanation_group, DOWN, buff=0.5) # Position below the explanation group, reduced buff
+        self.play(Write(integral_relation))
+        self.wait(3)
+
+        self.play(FadeOut(VGroup(title, explanation, axes, labels, velocity_graph, func_label, area_fill, area_explanation_group, integral_relation)))
+
+
+# Scene 6: The Fundamental Theorem of Calculus - The Connection
+class FundamentalTheorem(Scene):
+    def construct(self):
+        title = Text("The Fundamental Theorem: The Inverse Relationship", font_size=50, color=YELLOW).to_edge(UP)
+        self.play(Write(title))
+        self.wait(1)
+
+        summary_diff_title = Text("Differentiation:", font_size=36, color=GREEN).shift(UP * 1.5 + LEFT * 3)
+        summary_diff_points = VGroup(
+            Text("• Breaks down a function", font_size=28, color=WHITE),
+            Text("• Finds instantaneous rate of change", font_size=28, color=WHITE),
+            Text("• Slope of tangent line", font_size=28, color=WHITE)
+        ).arrange(DOWN, buff=0.5, aligned_edge=LEFT).next_to(summary_diff_title, DOWN, buff=0.5).align_to(summary_diff_title, LEFT)
+
+        summary_int_title = Text("Integration:", font_size=36, color=RED).shift(UP * 1.5 + RIGHT * 3)
+        summary_int_points = VGroup(
+            Text("• Builds up a function", font_size=28, color=WHITE),
+            Text("• Finds total accumulation", font_size=28, color=WHITE),
+            Text("• Area under the curve", font_size=28, color=WHITE)
+        ).arrange(DOWN, buff=0.5, aligned_edge=LEFT).next_to(summary_int_title, DOWN, buff=0.5).align_to(summary_int_title, LEFT)
+
+        self.play(
+            FadeIn(summary_diff_title, shift=LEFT),
+            FadeIn(summary_int_title, shift=RIGHT)
+        )
+        self.wait(1)
+        self.play(
+            LaggedStart(*[FadeIn(point, shift=UP) for point in summary_diff_points], lag_ratio=0.5),
+            LaggedStart(*[FadeIn(point, shift=UP) for point in summary_int_points], lag_ratio=0.5)
+        )
+        self.wait(3)
+
+        arrow = CurvedArrow(
+            summary_diff_points[-1].get_right() + RIGHT * 0.5,
+            summary_int_points[-1].get_left() + LEFT * 0.5,
+            color=BLUE,
+            tip_length=0.2
+        ).shift(DOWN*0.5)
+        arrow_label = Text("Inverse Operations", font_size=32, color=ORANGE).next_to(arrow, UP, buff=0.5)
+
+        self.play(Create(arrow), FadeIn(arrow_label))
+        self.wait(2)
+
+        final_message = Text(
+            "The Fundamental Theorem of Calculus states that differentiation and integration are inverse processes.",
+            font_size=32, color=YELLOW
+        ).to_edge(DOWN, buff=0.5) # Fixed cramped text by using to_edge
+        self.play(FadeIn(final_message, shift=DOWN))
+        self.wait(4)
+
+        self.play(FadeOut(VGroup(title, summary_diff_title, summary_diff_points, summary_int_title, summary_int_points, arrow, arrow_label, final_message)))
+</video_code>
+
+# Execution Logs:
+<execution_logs>
+<Introduction>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:57:07] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_1597219261_223132457)                                 
+[11/09/25 14:57:08] INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_315712067)                                 
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4104605668_980212865)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_3037062734)                                
+                    INFO     Animation 4 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1883192639_2910595875)                                
+                    INFO     Animation 5 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_130319009)                                 
+                    INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/Introduction/154526                         
+                             7351_200524149_2369844626.mp4'                                   
+[11/09/25 14:57:09] INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/Introduction/154526                         
+                             7351_4071516364_3130570829.mp4'                                  
+                    INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/Introduction/154526                         
+                             7351_1912453110_3947105744.mp4'                                  
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/Introduction/154526                         
+                             7351_4166842112_2289376591.mp4'                                  
+[11/09/25 14:57:10] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/Introduction/154526                         
+                             7351_458033921_358023142.mp4'                                    
+                    INFO     Animation 11 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/Introduction/154526                         
+                             7351_4166842112_2377070317.mp4'                                  
+[11/09/25 14:57:11] INFO     Animation 12 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/Introduction/154526                         
+                             7351_3847314929_521643419.mp4'                                   
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /Introduction.mp4'                                               
+                                                                                              
+                    INFO     Rendered Introduction                                scene.py:255
+                             Played 13 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Calculus: Differentiation vs. Integration')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                            
+
+Animation 2: FadeIn(Text('Calculus is the mathematical study of continuous change.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                            
+
+Animation 4: Write(Text('It has two main branches:')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                            
+
+Animation 6: FadeIn(Text('1. Differentiation')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 8: FadeIn(Text('Focuses on rates of change and slopes of curves.')), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                                           
+
+Animation 10: FadeIn(Text('Essentially, they are inverse operations of each other.')):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                                                                             
+
+Animation 12: FadeOut(VGroup of 5 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 12: FadeOut(VGroup of 5 submobjects):  33%|███▎      | 5/15 [00:00<00:00, 48.77it/s]
+Animation 12: FadeOut(VGroup of 5 submobjects):  67%|██████▋   | 10/15 [00:00<00:00, 49.19it/s]
+Animation 12: FadeOut(VGroup of 5 submobjects): 100%|██████████| 15/15 [00:00<00:00, 49.13it/s]
+                                                                                               
+
+	</STDERR>
+</Introduction>
+
+<DifferentiationBasics>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:57:12] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_864046885_223132457)                                  
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_1090320911)                                
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_2948566440_2781629968)                                
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_2878388175)                                
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Differentiation: Measuring Change')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                    
+
+Animation 2: FadeIn(Text('Differentiation helps us find the instantaneous rate of change of a function.')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                 
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5 │
+│ d1093e813/video.py:83 in construct                                                         │
+│                                                                                            │
+│    80 │   │   │   y_range=[0, 9, 1],                                                       │
+│    81 │   │   │   x_length=6,                                                              │
+│    82 │   │   │   y_length=5, # Reduced y_length to make space for text below              │
+│ ❱  83 │   │   │   axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed BLUE_ │
+│    84 │   │   ).shift(UP * 0.5) # Shifted UP instead of DOWN                               │
+│    85 │   │   labels = axes.get_axis_labels(x_label="x", y_label="f(x)")                   │
+│    86 │   │   self.play(Create(axes), Create(labels))                                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+NameError: name 'BLUE_GRAY' is not defined
+
+	</STDERR>
+</DifferentiationBasics>
+
+<DifferentiationExample>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:57:13] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_1512319523_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_2962047644)                                
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_939632755_4218292675)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_3032220359)                                
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Differentiation: Speed from Position')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                       
+
+Animation 2: FadeIn(Text("If we know an object's position over time, differentiation tells us its instantaneous speed.")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                                
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5 │
+│ d1093e813/video.py:152 in construct                                                        │
+│                                                                                            │
+│   149 │   │   │   y_range=[0, 25, 5],                                                      │
+│   150 │   │   │   x_length=7,                                                              │
+│   151 │   │   │   y_length=5, # Reduced y_length                                           │
+│ ❱ 152 │   │   │   axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed BLUE_ │
+│   153 │   │   │   x_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},                   │
+│   154 │   │   │   y_axis_config={"numbers_to_include": [5, 10, 15, 20, 25]},               │
+│   155 │   │   ).shift(UP * 0.5 + LEFT * 1.5) # Shifted UP instead of DOWN                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+NameError: name 'BLUE_GRAY' is not defined
+
+	</STDERR>
+</DifferentiationExample>
+
+<IntegrationBasics>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:57:14] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_3279842164_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_2306684917)                                
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1553593170_866837603)                                 
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_278756194)                                 
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Integration: Measuring Accumulation')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                      
+
+Animation 2: FadeIn(Text("Integration helps us find the total accumulation or the 'area under the curve'.")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                   
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5 │
+│ d1093e813/video.py:233 in construct                                                        │
+│                                                                                            │
+│   230 │   │   │   y_range=[0, 4, 1],                                                       │
+│   231 │   │   │   x_length=6,                                                              │
+│   232 │   │   │   y_length=4, # Further reduced y_length to accommodate more text          │
+│ ❱ 233 │   │   │   axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed BLUE_ │
+│   234 │   │   ).shift(UP * 0.5) # Shifted UP instead of DOWN                               │
+│   235 │   │   labels = axes.get_axis_labels(x_label="x", y_label="f(x)")                   │
+│   236 │   │   self.play(Create(axes), Create(labels))                                      │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+NameError: name 'BLUE_GRAY' is not defined
+
+	</STDERR>
+</IntegrationBasics>
+
+<IntegrationExample>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:57:15] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_2187950728_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_1534459398)                                
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_1087163339_2552848888)                                
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4247107814_1244866553)                                
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('Integration: Position from Speed')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                   
+
+Animation 2: FadeIn(Text("If we know an object's speed over time, integration tells us its total displacement.")):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                                                        
+╭──────────────────────────── Traceback (most recent call last) ─────────────────────────────╮
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli │
+│ /render/commands.py:125 in render                                                          │
+│                                                                                            │
+│   122 │   │   │   try:                                                                     │
+│   123 │   │   │   │   with tempconfig({}):                                                 │
+│   124 │   │   │   │   │   scene = SceneClass()                                             │
+│ ❱ 125 │   │   │   │   │   scene.render()                                                   │
+│   126 │   │   │   except Exception:                                                        │
+│   127 │   │   │   │   error_console.print_exception()                                      │
+│   128 │   │   │   │   sys.exit(1)                                                          │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/sce │
+│ ne/scene.py:237 in render                                                                  │
+│                                                                                            │
+│    234 │   │   """                                                                         │
+│    235 │   │   self.setup()                                                                │
+│    236 │   │   try:                                                                        │
+│ ❱  237 │   │   │   self.construct()                                                        │
+│    238 │   │   except EndSceneEarlyException:                                              │
+│    239 │   │   │   pass                                                                    │
+│    240 │   │   except RerunSceneException:                                                 │
+│                                                                                            │
+│ /Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5 │
+│ d1093e813/video.py:320 in construct                                                        │
+│                                                                                            │
+│   317 │   │   │   y_range=[0, 5, 1],                                                       │
+│   318 │   │   │   x_length=7,                                                              │
+│   319 │   │   │   y_length=5, # Reduced y_length                                           │
+│ ❱ 320 │   │   │   axis_config={"color": BLUE_GRAY, "include_numbers": True}, # Fixed BLUE_ │
+│   321 │   │   │   x_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},                   │
+│   322 │   │   │   y_axis_config={"numbers_to_include": [1, 2, 3, 4, 5]},                   │
+│   323 │   │   ).shift(UP * 0.5 + LEFT * 1.5) # Shifted UP instead of DOWN                  │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+NameError: name 'BLUE_GRAY' is not defined
+
+	</STDERR>
+</IntegrationExample>
+
+<FundamentalTheorem>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 14:57:16] INFO     Animation 0 : Using cached data (hash :      cairo_renderer.py:89
+                             1471987111_3997284488_223132457)                                 
+                    INFO     Animation 1 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_387927541)                                 
+                    INFO     Animation 2 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_706006518_88749654)                                   
+                    INFO     Animation 3 : Using cached data (hash :      cairo_renderer.py:89
+                             1545267351_4071516364_2127851439)                                
+[11/09/25 14:57:17] INFO     Animation 4 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/FundamentalTheorem/                         
+                             1545267351_2023889091_106733519.mp4'                             
+                    INFO     Animation 5 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/FundamentalTheorem/                         
+                             1545267351_4166842112_2277265713.mp4'                            
+[11/09/25 14:57:18] INFO     Animation 6 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/FundamentalTheorem/                         
+                             1545267351_1119581216_1782027447.mp4'                            
+                    INFO     Animation 7 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/FundamentalTheorem/                         
+                             1545267351_4247107814_1673234037.mp4'                            
+[11/09/25 14:57:19] INFO     Animation 8 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/FundamentalTheorem/                         
+                             1545267351_1650595642_546226573.mp4'                             
+                    INFO     Animation 9 : Partial movie file written scene_file_writer.py:588
+                             in                                                               
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/FundamentalTheorem/                         
+                             1545267351_3794933938_143253360.mp4'                             
+[11/09/25 14:57:20] INFO     Animation 10 : Partial movie file        scene_file_writer.py:588
+                             written in                                                       
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /partial_movie_files/FundamentalTheorem/                         
+                             1545267351_2935616019_74433004.mp4'                              
+                    INFO     Combining to Movie file.                 scene_file_writer.py:739
+                    INFO                                              scene_file_writer.py:886
+                             File ready at                                                    
+                             '/Users/aadityasingh/Documents/manim-gen                         
+                             erator/generated_videos/25b0382a-a995-41                         
+                             24-912b-0c5d1093e813/videos/video/480p15                         
+                             /FundamentalTheorem.mp4'                                         
+                                                                                              
+                    INFO     Rendered FundamentalTheorem                          scene.py:255
+                             Played 11 animations                                             
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('The Fundamental Theorem: The Inverse Relationship')):   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                                                    
+
+Animation 2: FadeIn(Text('Differentiation:')), etc.:   0%|          | 0/1 [00:00<?, ?it/s]
+                                                                                          
+
+Animation 4: LaggedStart(Group), etc.:   0%|          | 0/30 [00:00<?, ?it/s]
+Animation 4: LaggedStart(Group), etc.:  37%|███▋      | 11/30 [00:00<00:00, 102.27it/s]
+Animation 4: LaggedStart(Group), etc.:  73%|███████▎  | 22/30 [00:00<00:00, 97.68it/s] 
+                                                                                      
+
+Animation 6: Create(CurvedArrow), etc.:   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                              
+
+Animation 8: FadeIn(Text('The Fundamental Theorem of Calculus states that differentiation and integration are inverse processes.')):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 8: FadeIn(Text('The Fundamental Theorem of Calculus states that differentiation and integration are inverse processes.')):  93%|█████████▎| 14/15 [00:00<00:00, 135.31it/s]
+                                                                                                                                                                                     
+
+Animation 10: FadeOut(VGroup of 8 submobjects):   0%|          | 0/15 [00:00<?, ?it/s]
+Animation 10: FadeOut(VGroup of 8 submobjects):  27%|██▋       | 4/15 [00:00<00:00, 38.53it/s]
+Animation 10: FadeOut(VGroup of 8 submobjects):  53%|█████▎    | 8/15 [00:00<00:00, 38.50it/s]
+Animation 10: FadeOut(VGroup of 8 submobjects):  80%|████████  | 12/15 [00:00<00:00, 38.60it/s]
+                                                                                               
+
+	</STDERR>
+</FundamentalTheorem>
+
+
+</execution_logs>
+
+There also may be images provided to you. If so, PRIORITIZE VISUAL INSPECTION for layout issues.
+
+CRITICAL LAYOUT INSPECTION CHECKLIST:
+
+1. TEXT OVERLAP DETECTION:
+   - Check if any text elements overlap in the images
+   - Look for text that appears cut off or partially visible
+   - Verify spacing between text elements (minimum 0.4 units)
+   - Solution: Use VGroup with .arrange(DOWN, buff=0.5) or increase buff value
+
+2. OUT-OF-SCREEN DETECTION:
+   - Check if any text extends beyond visible screen area
+   - Look for text positioned at y > 3.5 or y < -3.5
+   - Look for text positioned at x > 6.5 or x < -6.5
+   - Solution: Use .to_edge() with buff parameter or move_to() with safe coordinates
+
+3. TEXT SCALING ISSUES:
+   - Check if text is too large (scale > 1.0)
+   - Check if text is too small to read (scale < 0.4)
+   - Check if text width exceeds 12 units
+   - Solution: Adjust scale to 0.5-0.9 range, split long text into multiple lines
+
+4. POSITIONING ERRORS:
+   - Check if title is not at the top (should use .to_edge(UP, buff=0.5))
+   - Check if elements use unsafe .next_to() without bounds checking
+   - Check if manual positioning uses coordinates outside safe zone
+   - Solution: Use .to_edge(), .move_to(ORIGIN), or VGroup.arrange()
+
+5. GROUPING ISSUES:
+   - Check if multiple related elements are not grouped in VGroup
+   - Check if elements are positioned individually instead of as a group
+   - Solution: Wrap related elements in VGroup and position the group
+
+LAYOUT FIX PATTERNS:
+
+Pattern 1 - Fix Overlapping Text:
+BEFORE (BAD):
+```python
+text1 = Text("Line 1").move_to(UP)
+text2 = Text("Line 2").move_to(UP * 0.5)  # Too close!
+```
+AFTER (GOOD):
+```python
+texts = VGroup(
+    Text("Line 1"),
+    Text("Line 2")
+).arrange(DOWN, buff=0.5).move_to(UP)
+```
+
+Pattern 2 - Fix Out-of-Screen:
+BEFORE (BAD):
+```python
+title = Text("Title").move_to(UP * 4)  # Out of screen!
+```
+AFTER (GOOD):
+```python
+title = Text("Title").to_edge(UP, buff=0.5)  # Safe positioning
+```
+
+Pattern 3 - Fix Text Too Large:
+BEFORE (BAD):
+```python
+text = Text("Very long text that will definitely go off screen")
+```
+AFTER (GOOD):
+```python
+text = Text("Very long text that will\nbe split into multiple lines").scale(0.7)
+```
+
+Pattern 4 - Fix Unsafe next_to():
+BEFORE (BAD):
+```python
+item1 = Text("Item 1").move_to(UP * 2)
+item2 = Text("Item 2").next_to(item1, DOWN)  # Might go out of bounds
+item3 = Text("Item 3").next_to(item2, DOWN)
+```
+AFTER (GOOD):
+```python
+items = VGroup(
+    Text("Item 1"),
+    Text("Item 2"),
+    Text("Item 3")
+).arrange(DOWN, buff=0.5).move_to(UP)
+```
+
+REVIEW PRIORITIES (IN ORDER):
+
+1. CRITICAL - Layout Issues (text overlap, out-of-screen)
+2. HIGH - Syntax errors and runtime errors
+3. MEDIUM - Animation timing and pacing
+4. LOW - Code style and optimization
+
+REVIEW OUTPUT FORMAT:
+
+Provide your review in this structure:
+
+## Layout Issues Found:
+[List any text overlap or out-of-screen issues with specific line numbers]
+
+## Syntax/Runtime Errors:
+[List any code errors]
+
+## Recommended Fixes:
+[Provide specific code changes with before/after examples]
+
+## Visual Improvements:
+[Suggest enhancements for better visual appeal]
+
+IMPORTANT RULES:
+- Do NOT repeat issues already mentioned in <previous_reviews> unless they remain unfixed
+- Focus on ACTIONABLE feedback with specific code examples
+- Prioritize layout issues above all else
+- Do NOT suggest using external resources (SVGs, images, other libraries)
+- Only suggest features from Manim Community v0.19.0
+
+Conduct your review now, focusing on layout correctness first.

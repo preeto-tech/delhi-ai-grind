@@ -1,0 +1,200 @@
+<CircleAnimation>
+	<STDOUT>
+		Manim Community v0.19.0
+
+[11/09/25 04:12:16] INFO     Animation 0 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/1185818338_22692787                         
+                             14_223132457.mp4'                              
+                    INFO     Animation 1 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_1796014478.mp4'                              
+                    INFO     Animation 2 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_60038033_                         
+                             3607561128.mp4'                                
+                    INFO     Animation 3 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_1828272699.mp4'                              
+                    INFO     Animation 4 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_417625293                         
+                             7_4248652837.mp4'                              
+                    INFO     Animation 5 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_123697590.mp4'                               
+                    INFO     Animation 6 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_888309517                         
+                             _4164986200.mp4'                               
+                    INFO     Animation 7 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_2195429022.mp4'                              
+                    INFO     Animation 8 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_409928466                         
+                             7_165960513.mp4'                               
+                    INFO     Animation 9 : Partial  scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_2616394363.mp4'                              
+                    INFO     Animation 10 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_100069783                         
+                             3_1924297768.mp4'                              
+                    INFO     Animation 11 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_2332069673.mp4'                              
+                    INFO     Animation 12 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_322618176                         
+                             2_3332857079.mp4'                              
+                    INFO     Animation 13 : Partial scene_file_writer.py:588
+                             movie file written in                          
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/partial_mov                         
+                             ie_files/CircleAnimati                         
+                             on/624642324_421799246                         
+                             3_1321906516.mp4'                              
+                    INFO     Combining to Movie     scene_file_writer.py:739
+                             file.                                          
+                    INFO                            scene_file_writer.py:886
+                             File ready at                                  
+                             '/Users/aadityasingh/D                         
+                             ocuments/manim-generat                         
+                             or/generated_videos/1f                         
+                             a4c42f-034d-424b-aaba-                         
+                             ee5bc44b3c4b/videos/vi                         
+                             deo/480p15/CircleAnima                         
+                             tion.mp4'                                      
+                                                                            
+                    INFO     Rendered CircleAnimation           scene.py:255
+                             Played 14 animations                           
+
+	</STDOUT>
+	<STDERR>
+		
+Animation 0: Write(Text('A Simple Circle Animation')):   0%|          | 0/30 [00:00<?, ?it/s]
+                                                                                             
+
+Animation 2: Create(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                   
+
+Animation 4: _MethodAnimation(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                             
+
+Animation 6: _MethodAnimation(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                             
+
+Animation 8: _MethodAnimation(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                             
+
+Animation 10: Rotate(Circle):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+Animation 12: FadeOut(Group):   0%|          | 0/15 [00:00<?, ?it/s]
+                                                                    
+
+	</STDERR>
+</CircleAnimation>
+

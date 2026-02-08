@@ -1,0 +1,159 @@
+{
+  "timestamp": "2025-11-10T10:10:44.180225",
+  "models": {
+    "manim_model": "gemini/gemini-2.5-flash",
+    "review_model": "gemini/gemini-2.5-flash"
+  },
+  "input": {
+    "video_data": "Explain explain projectile motion from absolute basics using clear visual animations. Focus on step-by-step understanding.",
+    "args": {
+      "manim_model": "gemini/gemini-2.5-flash",
+      "review_model": "gemini/gemini-2.5-flash",
+      "review_cycles": 5,
+      "output_dir": "generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153",
+      "manim_logs": false,
+      "streaming": false,
+      "temperature": 0.4,
+      "vision_enabled": true,
+      "reasoning": null,
+      "provider": null,
+      "success_threshold": 100,
+      "frame_extraction_mode": "highest_density",
+      "frame_count": 3,
+      "headless": true,
+      "scene_timeout": 120,
+      "enable_audio": true,
+      "tts_provider": "system",
+      "tts_voice": "Samantha",
+      "tts_model": "tts-1",
+      "audio_model": "gemini/gemini-2.5-flash",
+      "audio_temperature": 0.7,
+      "audio_speed": 1.0,
+      "max_retries": Infinity,
+      "retry_backoff": 1.5
+    }
+  },
+  "execution_stats": {
+    "review_cycles_completed": 5,
+    "total_executions": 6,
+    "successful_executions": 1,
+    "initial_success": false,
+    "final_success": true
+  },
+  "timing": {
+    "total_workflow_time_seconds": 56834.61354589462,
+    "total_workflow_time_human": "15h 47m 14.6s",
+    "llm_request_time_seconds": 291.48497319221497,
+    "rendering_and_other_time_seconds": 56543.12857270241
+  },
+  "usage": {
+    "total_prompt_tokens": 120229,
+    "total_completion_tokens": 64524,
+    "total_tokens": 184753,
+    "total_cost_usd": 0.19737870000000002,
+    "steps": [
+      {
+        "step": "Initial Code Generation",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "cost": 0.0,
+        "llm_time": 0.0
+      },
+      {
+        "step": "Review Cycle 1",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 1241,
+        "completion_tokens": 572,
+        "total_tokens": 1813,
+        "cost": 0.0018023000000000002,
+        "llm_time": 4.643626928329468
+      },
+      {
+        "step": "Code Revision 1",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 530,
+        "completion_tokens": 7732,
+        "total_tokens": 8262,
+        "cost": 0.019489,
+        "llm_time": 34.57695698738098
+      },
+      {
+        "step": "Review Cycle 2",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 24317,
+        "completion_tokens": 10206,
+        "total_tokens": 34523,
+        "cost": 0.0328101,
+        "llm_time": 47.41368794441223
+      },
+      {
+        "step": "Code Revision 2",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 9607,
+        "completion_tokens": 8437,
+        "total_tokens": 18044,
+        "cost": 0.0239746,
+        "llm_time": 34.64997577667236
+      },
+      {
+        "step": "Review Cycle 3",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 23596,
+        "completion_tokens": 10478,
+        "total_tokens": 34074,
+        "cost": 0.033273800000000006,
+        "llm_time": 56.90407180786133
+      },
+      {
+        "step": "Code Revision 3",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 12645,
+        "completion_tokens": 10204,
+        "total_tokens": 22849,
+        "cost": 0.029303500000000003,
+        "llm_time": 40.67285203933716
+      },
+      {
+        "step": "Review Cycle 4",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 35702,
+        "completion_tokens": 6810,
+        "total_tokens": 42512,
+        "cost": 0.0277356,
+        "llm_time": 32.40671181678772
+      },
+      {
+        "step": "Code Revision 4",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 12591,
+        "completion_tokens": 10085,
+        "total_tokens": 22676,
+        "cost": 0.028989800000000003,
+        "llm_time": 40.217089891433716
+      },
+      {
+        "step": "Review Cycle 5",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "cost": 0.0,
+        "llm_time": 0.0
+      },
+      {
+        "step": "Code Revision 5",
+        "model": "gemini/gemini-2.5-flash",
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "cost": 0.0,
+        "llm_time": 0.0
+      }
+    ]
+  },
+  "output": {
+    "video_path": "generated_videos/ab00fa4c-fe62-4466-8770-148a4f3f3153/final_video.mp4"
+  }
+}

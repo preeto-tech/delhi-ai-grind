@@ -1,0 +1,45 @@
+{
+  "scenes": [
+    {
+      "scene_name": "Intro",
+      "narration": "The Pythagorean theorem is a fundamental concept in geometry that relates the sides of a right triangle. For a right triangle with sides a, b, and hypotenuse c...",
+      "start_time": 0.0,
+      "duration": 11.5,
+      "end_time": 11.5,
+      "estimated_words": 26,
+      "speaking_rate_wpm": 136
+    },
+    {
+      "scene_name": "VisualProof",
+      "narration": "The theorem states that the square of the hypotenuse, c squared, is equal to the sum of the squares of the other two sides, a squared plus b squared. Let's visualize this relationship using areas.",
+      "start_time": 11.5,
+      "duration": 18.5,
+      "end_time": 30.0,
+      "estimated_words": 33,
+      "speaking_rate_wpm": 107
+    },
+    {
+      "scene_name": "AlternativeVisualProof",
+      "narration": "Here's another way to visually prove the theorem. By rearranging the areas, we can see how a squared plus b squared is indeed equal to c squared. This demonstrates the theorem's elegance.",
+      "start_time": 30.0,
+      "duration": 15.5,
+      "end_time": 45.5,
+      "estimated_words": 30,
+      "speaking_rate_wpm": 116
+    },
+    {
+      "scene_name": "Conclusion",
+      "narration": "In conclusion, the Pythagorean theorem is a fundamental concept in geometry. Its applications extend far beyond triangles, influencing many areas of mathematics and science.",
+      "start_time": 45.5,
+      "duration": 9.0,
+      "end_time": 54.5,
+      "estimated_words": 24,
+      "speaking_rate_wpm": 160
+    }
+  ],
+  "metadata": {
+    "total_duration": 54.5,
+    "speaking_style": "educational",
+    "tone": "clear and engaging"
+  }
+}

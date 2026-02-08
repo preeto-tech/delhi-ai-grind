@@ -1,0 +1,210 @@
+<Introduction>
+	<STDOUT>
+		Manim Community v0.19.0
+
+
+	</STDOUT>
+	<STDERR>
+		Traceback (most recent call last):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/bin/manim", line 10, in <module>
+    sys.exit(main())
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1462, in __call__
+    return self.main(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1383, in main
+    rv = self.invoke(ctx)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1850, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1246, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 814, in invoke
+    return callback(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli/render/commands.py", line 121, in render
+    for SceneClass in scene_classes_from_file(file):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 167, in scene_classes_from_file
+    module = get_module(file_path)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 67, in get_module
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5d1093e813/video.py", line 2, in <module>
+    from manim.constants import BLUE_GRAY # Explicitly import BLUE_GRAY
+ImportError: cannot import name 'BLUE_GRAY' from 'manim.constants' (/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/constants.py)
+
+	</STDERR>
+</Introduction>
+
+<DifferentiationBasics>
+	<STDOUT>
+		Manim Community v0.19.0
+
+
+	</STDOUT>
+	<STDERR>
+		Traceback (most recent call last):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/bin/manim", line 10, in <module>
+    sys.exit(main())
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1462, in __call__
+    return self.main(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1383, in main
+    rv = self.invoke(ctx)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1850, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1246, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 814, in invoke
+    return callback(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli/render/commands.py", line 121, in render
+    for SceneClass in scene_classes_from_file(file):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 167, in scene_classes_from_file
+    module = get_module(file_path)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 67, in get_module
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5d1093e813/video.py", line 2, in <module>
+    from manim.constants import BLUE_GRAY # Explicitly import BLUE_GRAY
+ImportError: cannot import name 'BLUE_GRAY' from 'manim.constants' (/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/constants.py)
+
+	</STDERR>
+</DifferentiationBasics>
+
+<DifferentiationExample>
+	<STDOUT>
+		Manim Community v0.19.0
+
+
+	</STDOUT>
+	<STDERR>
+		Traceback (most recent call last):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/bin/manim", line 10, in <module>
+    sys.exit(main())
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1462, in __call__
+    return self.main(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1383, in main
+    rv = self.invoke(ctx)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1850, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1246, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 814, in invoke
+    return callback(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli/render/commands.py", line 121, in render
+    for SceneClass in scene_classes_from_file(file):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 167, in scene_classes_from_file
+    module = get_module(file_path)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 67, in get_module
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5d1093e813/video.py", line 2, in <module>
+    from manim.constants import BLUE_GRAY # Explicitly import BLUE_GRAY
+ImportError: cannot import name 'BLUE_GRAY' from 'manim.constants' (/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/constants.py)
+
+	</STDERR>
+</DifferentiationExample>
+
+<IntegrationBasics>
+	<STDOUT>
+		Manim Community v0.19.0
+
+
+	</STDOUT>
+	<STDERR>
+		Traceback (most recent call last):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/bin/manim", line 10, in <module>
+    sys.exit(main())
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1462, in __call__
+    return self.main(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1383, in main
+    rv = self.invoke(ctx)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1850, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1246, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 814, in invoke
+    return callback(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli/render/commands.py", line 121, in render
+    for SceneClass in scene_classes_from_file(file):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 167, in scene_classes_from_file
+    module = get_module(file_path)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 67, in get_module
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5d1093e813/video.py", line 2, in <module>
+    from manim.constants import BLUE_GRAY # Explicitly import BLUE_GRAY
+ImportError: cannot import name 'BLUE_GRAY' from 'manim.constants' (/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/constants.py)
+
+	</STDERR>
+</IntegrationBasics>
+
+<IntegrationExample>
+	<STDOUT>
+		Manim Community v0.19.0
+
+
+	</STDOUT>
+	<STDERR>
+		Traceback (most recent call last):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/bin/manim", line 10, in <module>
+    sys.exit(main())
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1462, in __call__
+    return self.main(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1383, in main
+    rv = self.invoke(ctx)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1850, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1246, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 814, in invoke
+    return callback(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli/render/commands.py", line 121, in render
+    for SceneClass in scene_classes_from_file(file):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 167, in scene_classes_from_file
+    module = get_module(file_path)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 67, in get_module
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5d1093e813/video.py", line 2, in <module>
+    from manim.constants import BLUE_GRAY # Explicitly import BLUE_GRAY
+ImportError: cannot import name 'BLUE_GRAY' from 'manim.constants' (/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/constants.py)
+
+	</STDERR>
+</IntegrationExample>
+
+<FundamentalTheorem>
+	<STDOUT>
+		Manim Community v0.19.0
+
+
+	</STDOUT>
+	<STDERR>
+		Traceback (most recent call last):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/bin/manim", line 10, in <module>
+    sys.exit(main())
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1462, in __call__
+    return self.main(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1383, in main
+    rv = self.invoke(ctx)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1850, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 1246, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/click/core.py", line 814, in invoke
+    return callback(*args, **kwargs)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/cli/render/commands.py", line 121, in render
+    for SceneClass in scene_classes_from_file(file):
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 167, in scene_classes_from_file
+    module = get_module(file_path)
+  File "/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/utils/module_ops.py", line 67, in get_module
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/Users/aadityasingh/Documents/manim-generator/generated_videos/25b0382a-a995-4124-912b-0c5d1093e813/video.py", line 2, in <module>
+    from manim.constants import BLUE_GRAY # Explicitly import BLUE_GRAY
+ImportError: cannot import name 'BLUE_GRAY' from 'manim.constants' (/Users/aadityasingh/Documents/manim-generator/.venv/lib/python3.10/site-packages/manim/constants.py)
+
+	</STDERR>
+</FundamentalTheorem>
+
